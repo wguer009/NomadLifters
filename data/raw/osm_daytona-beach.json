@@ -1,0 +1,410 @@
+{
+ "version": 0.6,
+ "generator": "Overpass API 0.7.62.11 87bfad18",
+ "osm3s": {
+  "timestamp_osm_base": "2026-12-02T06:39:03Z",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+ },
+ "elements": [
+  {
+   "type": "node",
+   "id": 4733181642,
+   "lat": 29.2852844,
+   "lon": -81.0564743,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Lotus Yoga & Fitness",
+    "sport": "yoga"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4733251771,
+   "lat": 29.2835363,
+   "lon": -81.0595258,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "We are Yoga",
+    "sport": "yoga"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4733251800,
+   "lat": 29.2823781,
+   "lon": -81.0658602,
+   "tags": {
+    "addr:city": "Ormond Beach",
+    "addr:housenumber": "333",
+    "addr:postcode": "32174",
+    "addr:state": "FL",
+    "addr:street": "Granada Boulevard",
+    "brand": "Gold's Gym",
+    "brand:wikidata": "Q1536234",
+    "email": "rkremer@goldsgymfl.com",
+    "leisure": "fitness_centre",
+    "name": "Gold's Gym",
+    "opening_hours": "Mo-Fr 05:00-21:00, Sa 07:00-17:00, Su 08:00-17:00",
+    "phone": "+1 386 677 4949",
+    "website": "https://www.goldsgym.com/ormondbeachfl/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4733322887,
+   "lat": 29.278439,
+   "lon": -81.0601736,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Revive Fitness & Lifestyle Management"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4733394336,
+   "lat": 29.2825989,
+   "lon": -81.0738411,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Ormond Beach YMCA"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4733394371,
+   "lat": 29.2783615,
+   "lon": -81.0797081,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Varsity Physical Therapy"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5261367931,
+   "lat": 29.292239,
+   "lon": -81.0409773,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Cloud9 Nails"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8032544205,
+   "lat": 29.2095193,
+   "lon": -81.0182822,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Renew Yoga Studio & Boutique",
+    "sport": "yoga"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8630133320,
+   "lat": 29.1478766,
+   "lon": -80.9677657,
+   "tags": {
+    "addr:city": "Daytona Beach Shores",
+    "addr:postcode": "32118",
+    "addr:state": "FL",
+    "addr:street": "South Atlantic Avenue",
+    "leisure": "fitness_centre",
+    "name": "Fitness"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8641452762,
+   "lat": 29.172585,
+   "lon": -81.0044582,
+   "tags": {
+    "addr:city": "South Daytona",
+    "addr:housenumber": "2014",
+    "addr:postcode": "32119",
+    "addr:street": "South Ridgewood Avenue",
+    "brand": "Club Fitness",
+    "brand:wikidata": "Q123014490",
+    "leisure": "fitness_centre",
+    "name": "Club Fitness",
+    "opening_hours": "Mo-Fr 05:00-22:00, Sa 08:00-20:00, Su 10:00-18:00",
+    "phone": "+1 386 763 9250",
+    "website": "https://daytona.goclubfitness.com/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8857621719,
+   "lat": 29.1944038,
+   "lon": -81.0682413,
+   "tags": {
+    "addr:city": "Daytona Beach",
+    "addr:housenumber": "1808",
+    "addr:postcode": "32114",
+    "addr:state": "FL",
+    "addr:street": "West International Speedway Boulevard",
+    "addr:unit": "601",
+    "brand": "Gold's Gym",
+    "brand:wikidata": "Q1536234",
+    "leisure": "fitness_centre",
+    "name": "Gold's Gym",
+    "opening_hours": "Mo-Fr 05:00-22:00, Sa-Su 07:00-19:00",
+    "phone": "+1 386 281 5959",
+    "website": "https://goldsgym.com/daytona-beach-fl"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9355723933,
+   "lat": 29.1098046,
+   "lon": -81.0318962,
+   "tags": {
+    "addr:city": "Port Orange",
+    "addr:housenumber": "5537",
+    "addr:postcode": "32128",
+    "addr:state": "FL",
+    "addr:street": "South Williamson Boulevard",
+    "addr:unit": "753",
+    "leisure": "fitness_centre",
+    "name": "Kula Yoga Studio",
+    "opening_hours": "Tu 05:30-20:30, We 05:30-17:00, Th-Fr 05:30-20:30, Sa-Mo 09:00-18:30",
+    "phone": "+1 386 872 3569",
+    "sport": "yoga",
+    "website": "https://www.thepavilionatportorange.com/store/kula_yoga_studio"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9383718337,
+   "lat": 29.1313551,
+   "lon": -81.0059092,
+   "tags": {
+    "addr:city": "Port Orange",
+    "addr:housenumber": "3761",
+    "addr:postcode": "32129",
+    "addr:state": "FL",
+    "addr:street": "South Nova Road",
+    "addr:unit": "E",
+    "branch": "Port Orange",
+    "brand": "Anytime Fitness",
+    "brand:wikidata": "Q4778364",
+    "leisure": "fitness_centre",
+    "name": "Anytime Fitness",
+    "opening_hours": "24/7",
+    "phone": "+1 386-243-5640",
+    "ref": "3296",
+    "website": "https://www.anytimefitness.com/gyms/3296/port-orange-fl-32129/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10538341413,
+   "lat": 29.1785448,
+   "lon": -81.0270422,
+   "tags": {
+    "brand": "Planet Fitness",
+    "brand:wikidata": "Q7201095",
+    "leisure": "fitness_centre",
+    "name": "Planet Fitness",
+    "phone": "+1-386-253-4300",
+    "website": "https://www.planetfitness.com/gyms/daytona-beach-fl-454"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11134558077,
+   "lat": 29.1481609,
+   "lon": -81.0258125,
+   "tags": {
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11894603108,
+   "lat": 29.2127498,
+   "lon": -81.0199362,
+   "tags": {
+    "addr:city": "Daytona Beach",
+    "addr:housenumber": "124",
+    "addr:postcode": "32114",
+    "addr:state": "FL",
+    "addr:street": "North Beach Street",
+    "leisure": "fitness_centre",
+    "name": "Sharper Edge Fitness"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12105840773,
+   "lat": 29.1382799,
+   "lon": -80.9984422,
+   "tags": {
+    "addr:city": "Port Orange",
+    "addr:housenumber": "725",
+    "addr:postcode": "32129",
+    "addr:state": "FL",
+    "addr:street": "Dunlawton Avenue",
+    "addr:unit": "290936",
+    "email": "anthony@volusiaweightmanagement.com",
+    "leisure": "fitness_centre",
+    "name": "Volusia Weight Management",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "phone": "+1-386-222-2997",
+    "website": "https://volusiaweightmanagement.com/"
+   }
+  },
+  {
+   "type": "way",
+   "id": 476332606,
+   "center": {
+    "lat": 29.1721303,
+    "lon": -81.0412702
+   },
+   "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "type": "way",
+   "id": 556089325,
+   "center": {
+    "lat": 29.2679711,
+    "lon": -81.0292986
+   },
+   "tags": {
+    "addr:city": "Ormond Beach",
+    "addr:housenumber": "910",
+    "addr:postcode": "32176",
+    "addr:state": "FL",
+    "addr:street": "South Atlantic Avenue",
+    "brand": "Planet Fitness",
+    "brand:wikidata": "Q7201095",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "Planet Fitness"
+   }
+  },
+  {
+   "type": "way",
+   "id": 697512757,
+   "center": {
+    "lat": 29.1829557,
+    "lon": -81.009275
+   },
+   "tags": {
+    "addr:city": "South Daytona",
+    "addr:housenumber": "333",
+    "addr:postcode": "32119",
+    "addr:state": "FL",
+    "addr:street": "Beville Road",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "G Fitness"
+   }
+  },
+  {
+   "type": "way",
+   "id": 940170952,
+   "center": {
+    "lat": 29.2700243,
+    "lon": -81.0977705
+   },
+   "tags": {
+    "addr:city": "Ormond Beach",
+    "addr:housenumber": "1140",
+    "addr:postcode": "32174",
+    "addr:state": "FL",
+    "addr:street": "West Granada Boulevard",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "Bodez Fitness"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1023706749,
+   "center": {
+    "lat": 29.1546458,
+    "lon": -80.9954778
+   },
+   "tags": {
+    "addr:city": "South Daytona",
+    "addr:housenumber": "3000",
+    "addr:postcode": "32119",
+    "addr:state": "FL",
+    "addr:street": "Opportunity Court",
+    "branch": "Port Orange",
+    "brand": "CrossFit",
+    "brand:wikidata": "Q2072840",
+    "building": "yes",
+    "fee": "yes",
+    "leisure": "fitness_centre",
+    "name": "CrossFit",
+    "website": "https://crossfit-portorange.com/group-training/"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1170981981,
+   "center": {
+    "lat": 29.1896592,
+    "lon": -81.0496181
+   },
+   "tags": {
+    "building": "university",
+    "building:levels": "2",
+    "height": "11",
+    "leisure": "fitness_centre",
+    "name": "Eagle Fitness Center",
+    "website": "https://daytonabeach.erau.edu/campus-life/eagle-fitness"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 12541428,
+   "center": {
+    "lat": 29.1247596,
+    "lon": -81.0054326
+   },
+   "tags": {
+    "addr:city": "Port Orange",
+    "addr:housenumber": "3840",
+    "addr:postcode": "32127",
+    "addr:state": "FL",
+    "addr:street": "South Nova Road",
+    "addr:unit": "C",
+    "building": "yes",
+    "email": "portorange@workoutanytime.com",
+    "leisure": "fitness_centre",
+    "opening_hours": "24/7",
+    "phone": "+1 386 238 9902",
+    "type": "multipolygon",
+    "website": "https://workoutanytime.com/port-orange/"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 14692660,
+   "center": {
+    "lat": 29.1083057,
+    "lon": -81.0238574
+   },
+   "tags": {
+    "addr:city": "Port Orange",
+    "addr:housenumber": "1810",
+    "addr:postcode": "32127",
+    "addr:street": "Dunlawton Avenue",
+    "brand": "LA Fitness",
+    "brand:wikidata": "Q6457180",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "LA Fitness",
+    "type": "multipolygon"
+   }
+  }
+ ],
+ "nomadlifters_radius_m": 18000
+}

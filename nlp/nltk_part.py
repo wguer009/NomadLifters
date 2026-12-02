@@ -54,7 +54,11 @@ def _stopwords():
 def _vader():
     if "vader" not in _CACHE:
         from nltk.sentiment.vader import SentimentIntensityAnalyzer
-        _CACHE["vader"] = SentimentIntensityAnalyzer()
+        sia = SentimentIntensityAnalyzer()
+        # Gym-domain lexicon patch (nlp-evaluator finding): these words are neutral in gym copy
+        # ("free weights", "killer workout", "no pain no gain").
+        sia.lexicon.update({"free": 0.0, "killer": 0.0, "pain": -0.5, "beast": 0.0, "crush": 0.0, "burn": 0.0})
+        _CACHE["vader"] = sia
     return _CACHE["vader"]
 
 

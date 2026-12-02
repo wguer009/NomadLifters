@@ -1,0 +1,384 @@
+{
+ "la-fitness-miami": {
+  "day_pass_price": null,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "lockers",
+   "sauna",
+   "pool",
+   "hot tub",
+   "free weights",
+   "cardio",
+   "group classes",
+   "personal training",
+   "wifi",
+   "basketball court",
+   "childcare",
+   "boxing",
+   "yoga",
+   "smoothie bar"
+  ]
+ },
+ "equinox-miami": {
+  "day_pass_price": null,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "lockers",
+   "towels",
+   "sauna",
+   "steam room",
+   "pool",
+   "free weights",
+   "cardio",
+   "group classes",
+   "personal training",
+   "basketball court",
+   "childcare",
+   "boxing",
+   "yoga",
+   "smoothie bar",
+   "recovery"
+  ]
+ },
+ "synergy-yoga-center-miami": {
+  "day_pass_price": 30,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "towels",
+   "group classes",
+   "yoga"
+  ]
+ },
+ "thunder-gym-miami": {
+  "day_pass_price": null,
+  "has_day_pass_mention": false,
+  "amenities": [
+   "free weights",
+   "cardio",
+   "personal training"
+  ]
+ },
+ "arena-combat-sports-miami": {
+  "day_pass_price": null,
+  "has_day_pass_mention": false,
+  "amenities": [
+   "group classes",
+   "personal training",
+   "boxing"
+  ]
+ },
+ "world-famous-5th-street-gym-miami": {
+  "day_pass_price": null,
+  "has_day_pass_mention": false,
+  "amenities": [
+   "parking",
+   "boxing"
+  ]
+ },
+ "life-time-miami": {
+  "day_pass_price": null,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "showers",
+   "lockers",
+   "towels",
+   "sauna",
+   "steam room",
+   "pool",
+   "hot tub",
+   "group classes",
+   "personal training",
+   "wifi",
+   "yoga",
+   "smoothie bar",
+   "recovery"
+  ]
+ },
+ "central-rock-gym-miami": {
+  "day_pass_price": null,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "group classes",
+   "yoga",
+   "recovery"
+  ]
+ },
+ "velocity-climbing-miami": {
+  "day_pass_price": 30,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "group classes"
+  ]
+ },
+ "south-beach-boxing-miami": {
+  "day_pass_price": 25,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "cardio",
+   "group classes",
+   "boxing"
+  ]
+ },
+ "crossfit-armed-miami": {
+  "day_pass_price": null,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "sauna",
+   "group classes",
+   "crossfit",
+   "recovery"
+  ]
+ },
+ "crunch-fitness-miami": {
+  "day_pass_price": null,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "showers",
+   "lockers",
+   "towels",
+   "free weights",
+   "cardio",
+   "group classes",
+   "personal training",
+   "wifi",
+   "tanning",
+   "yoga",
+   "recovery"
+  ]
+ },
+ "hiperfit-miami": {
+  "day_pass_price": null,
+  "has_day_pass_mention": false,
+  "amenities": [
+   "personal training"
+  ]
+ },
+ "cf-fitness-orlando-dr-phillips-orlando": {
+  "day_pass_price": null,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "free weights",
+   "cardio",
+   "group classes",
+   "personal training",
+   "tanning",
+   "childcare",
+   "yoga",
+   "recovery"
+  ]
+ },
+ "roper-ymca-fitness-orlando": {
+  "day_pass_price": null,
+  "has_day_pass_mention": false,
+  "amenities": [
+   "sauna",
+   "steam room",
+   "pool",
+   "free weights",
+   "cardio",
+   "group classes",
+   "personal training",
+   "childcare",
+   "yoga"
+  ]
+ },
+ "la-fitness-orlando-2": {
+  "day_pass_price": null,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "lockers",
+   "sauna",
+   "pool",
+   "hot tub",
+   "free weights",
+   "cardio",
+   "group classes",
+   "personal training",
+   "wifi",
+   "basketball court",
+   "childcare",
+   "boxing",
+   "yoga",
+   "smoothie bar"
+  ]
+ },
+ "iron-religion-gym-orlando": {
+  "day_pass_price": 18,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "showers",
+   "lockers",
+   "free weights",
+   "cardio",
+   "group classes",
+   "personal training",
+   "24-hour access"
+  ]
+ },
+ "youfit-health-clubs-orlando": {
+  "day_pass_price": null,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "lockers",
+   "sauna",
+   "steam room",
+   "free weights",
+   "cardio",
+   "group classes",
+   "personal training",
+   "yoga"
+  ]
+ },
+ "orlando-brazilian-jiu-jitsu-orlando": {
+  "day_pass_price": 20,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "group classes",
+   "parking"
+  ]
+ },
+ "all-inclusive-crossfit-orlando": {
+  "day_pass_price": null,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "sauna",
+   "group classes",
+   "personal training",
+   "crossfit",
+   "recovery"
+  ]
+ },
+ "f45-training-orlando": {
+  "day_pass_price": null,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "group classes",
+   "personal training"
+  ]
+ },
+ "central-rock-boulder-gym-orlando": {
+  "day_pass_price": null,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "group classes",
+   "personal training",
+   "parking",
+   "yoga",
+   "recovery"
+  ]
+ },
+ "hotworx-orlando-2": {
+  "day_pass_price": null,
+  "has_day_pass_mention": false,
+  "amenities": [
+   "sauna",
+   "free weights",
+   "cardio",
+   "24-hour access",
+   "yoga"
+  ]
+ },
+ "crunch-fitness-orlando-2": {
+  "day_pass_price": 15,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "showers",
+   "lockers",
+   "sauna",
+   "steam room",
+   "pool",
+   "hot tub",
+   "free weights",
+   "cardio",
+   "group classes",
+   "personal training",
+   "wifi",
+   "tanning",
+   "yoga",
+   "recovery"
+  ]
+ },
+ "revive-fitness-and-lifestyle-management-daytona-beach": {
+  "day_pass_price": null,
+  "has_day_pass_mention": false,
+  "amenities": [
+   "group classes",
+   "personal training"
+  ]
+ },
+ "ormond-beach-ymca-daytona-beach": {
+  "day_pass_price": null,
+  "has_day_pass_mention": false,
+  "amenities": [
+   "pool",
+   "free weights",
+   "cardio",
+   "group classes",
+   "personal training",
+   "24-hour access",
+   "wifi",
+   "basketball court",
+   "childcare",
+   "yoga"
+  ]
+ },
+ "club-fitness-daytona-beach": {
+  "day_pass_price": 20,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "sauna",
+   "free weights",
+   "group classes",
+   "personal training",
+   "24-hour access",
+   "yoga",
+   "crossfit",
+   "recovery"
+  ]
+ },
+ "anytime-fitness-daytona-beach": {
+  "day_pass_price": null,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "showers",
+   "lockers",
+   "free weights",
+   "squat racks",
+   "cardio",
+   "group classes",
+   "personal training",
+   "24-hour access",
+   "parking",
+   "wifi"
+  ]
+ },
+ "sharper-edge-fitness-daytona-beach": {
+  "day_pass_price": null,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "group classes",
+   "personal training",
+   "24-hour access"
+  ]
+ },
+ "la-fitness-daytona-beach": {
+  "day_pass_price": null,
+  "has_day_pass_mention": true,
+  "amenities": [
+   "lockers",
+   "sauna",
+   "pool",
+   "hot tub",
+   "free weights",
+   "cardio",
+   "group classes",
+   "personal training",
+   "wifi",
+   "basketball court",
+   "childcare",
+   "boxing",
+   "yoga",
+   "smoothie bar"
+  ]
+ }
+}

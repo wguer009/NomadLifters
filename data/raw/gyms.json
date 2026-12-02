@@ -1,0 +1,3027 @@
+[
+ {
+  "id": "la-fitness-miami",
+  "osm_type": "node",
+  "osm_id": 3151932161,
+  "name": "LA Fitness",
+  "brand": "LA Fitness",
+  "city": "Miami",
+  "lat": 25.8901148,
+  "lon": -80.1618682,
+  "address": "1801 Northeast 123rd Street #200, North Miami, FL 33181",
+  "osm_opening_hours": "Mo-Th 05:00-23:00; Fr 05:00-22:00; Sa-Su 08:00-19:00",
+  "phone": "+17867181789",
+  "website": "https://www.lafitness.com/Pages/clubhome.aspx?clubid=502",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.lafitness.com/Pages/clubhome.aspx?clubid=502",
+    "status": 200,
+    "chars": 3327
+   },
+   {
+    "url": "https://www.lafitness.com/Pages/MembershipSignUpSearch.aspx",
+    "status": 200,
+    "chars": 20000
+   },
+   {
+    "url": "https://www.lafitness.com/Pages/CorporateSignup.aspx",
+    "status": 200,
+    "chars": 1416
+   }
+  ],
+  "text_file": "data/raw/pages/la-fitness-miami.txt",
+  "text_chars": 24743
+ },
+ {
+  "id": "fitness-first-miami",
+  "osm_type": "node",
+  "osm_id": 4384958755,
+  "name": "Fitness First",
+  "brand": "Fitness First",
+  "city": "Miami",
+  "lat": 25.763778,
+  "lon": -80.2881389,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "equinox-miami",
+  "osm_type": "node",
+  "osm_id": 5083897122,
+  "name": "Equinox",
+  "brand": "Equinox",
+  "city": "Miami",
+  "lat": 25.7751779,
+  "lon": -80.1330325,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://www.equinox.com/clubs/florida/southbeach",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://www.equinox.com/clubs/florida/southbeach",
+    "status": 200,
+    "chars": 3161
+   },
+   {
+    "url": "https://www.equinox.com/memberbenefits",
+    "status": 200,
+    "chars": 4968
+   },
+   {
+    "url": "https://www.equinox.com/membership",
+    "status": 200,
+    "chars": 54
+   }
+  ],
+  "text_file": "data/raw/pages/equinox-miami.txt",
+  "text_chars": 8183
+ },
+ {
+  "id": "nobe-yoga-miami",
+  "osm_type": "node",
+  "osm_id": 5164365321,
+  "name": "Nobe Yoga",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.8503954,
+  "lon": -80.1207065,
+  "address": "214 67th Street, Miami Beach, FL 33141",
+  "osm_opening_hours": "Mo-Fr 09:00-20:00; Sa-Su 09:00-14:00",
+  "phone": "+1-305-720-2077",
+  "website": "https://www.nobeyoga.com/",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://nobeyoga.com/",
+    "status": 200,
+    "chars": 620
+   }
+  ],
+  "text_file": "data/raw/pages/nobe-yoga-miami.txt",
+  "text_chars": 620
+ },
+ {
+  "id": "synergy-yoga-center-miami",
+  "osm_type": "node",
+  "osm_id": 5720036979,
+  "name": "Synergy Yoga Center",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.7790711,
+  "lon": -80.1411048,
+  "address": "844 Alton Road, Miami Beach, FL 33139",
+  "osm_opening_hours": "Mo, We 09:15-19:30; Tu, Th 09:15-21:00, Fr 09:15-20:00; Sa 09:15-13:00; Su 09:30-12:30",
+  "phone": "+1-305-538-7073",
+  "website": "https://synergyyoga.org",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://synergyyoga.org/",
+    "status": 200,
+    "chars": 7186
+   },
+   {
+    "url": "https://synergyyoga.org/products/in-person-yoga-classes-miami-beach",
+    "status": 200,
+    "chars": 7179
+   }
+  ],
+  "text_file": "data/raw/pages/synergy-yoga-center-miami.txt",
+  "text_chars": 14365
+ },
+ {
+  "id": "yoga-pilates-miami",
+  "osm_type": "node",
+  "osm_id": 6027563591,
+  "name": "Yoga Pilates",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.8920942,
+  "lon": -80.1623293,
+  "address": "12583 Biscayne Boulevard, North Miami, FL 33181",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "tenthirtythree-miami",
+  "osm_type": "node",
+  "osm_id": 6027891744,
+  "name": "tenthirtythree",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.8869529,
+  "lon": -80.1301865,
+  "address": "1033 Kane Concourse, Bay Harbor Islands, FL 33154",
+  "osm_opening_hours": null,
+  "phone": "+1-786-540-2024",
+  "website": "https://tenthirtythreewellnesscollective.com/",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://tenthirtythreewellnesscollective.com/",
+    "status": 200,
+    "chars": 5341
+   },
+   {
+    "url": "https://tenthirtythreewellnesscollective.com/pricing",
+    "status": 200,
+    "chars": 2510
+   },
+   {
+    "url": "https://tenthirtythreewellnesscollective.com/massage",
+    "status": 200,
+    "chars": 2461
+   }
+  ],
+  "text_file": "data/raw/pages/tenthirtythree-miami.txt",
+  "text_chars": 10312
+ },
+ {
+  "id": "the-only-studio-miami",
+  "osm_type": "node",
+  "osm_id": 6027892097,
+  "name": "The Only Studio",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.8869773,
+  "lon": -80.1296935,
+  "address": "1015 Kane Concourse, Bay Harbor Islands, FL 33154",
+  "osm_opening_hours": null,
+  "phone": "+1-786-624-9421",
+  "website": "https://www.mindbodyonline.com/explore/locations/the-only-studio",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.mindbodyonline.com/explore/locations/the-only-studio",
+    "status": 200,
+    "chars": 72
+   }
+  ],
+  "text_file": "data/raw/pages/the-only-studio-miami.txt",
+  "text_chars": 72
+ },
+ {
+  "id": "crossfit-miami",
+  "osm_type": "node",
+  "osm_id": 6032653682,
+  "name": "CrossFit",
+  "brand": "CrossFit",
+  "city": "Miami",
+  "lat": 25.7656691,
+  "lon": -80.2118396,
+  "address": "1010 Southwest 8th Street, Miami, FL 33130",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "thunder-gym-miami",
+  "osm_type": "node",
+  "osm_id": 6082730999,
+  "name": "Thunder Gym",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.773095,
+  "lon": -80.2203199,
+  "address": "1524 West Flagler Street, Miami, FL 33135",
+  "osm_opening_hours": "Mo-We 07:00-22:00; Th-Fr 07:00-21:00; Sa 08:30-15:00; Su 08:30-14:00",
+  "phone": "+1-305-642-0413",
+  "website": "https://miamithundergym.com",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://miamithundergym.com/",
+    "status": 200,
+    "chars": 1663
+   },
+   {
+    "url": "https://miamithundergym.com/membership/",
+    "status": 200,
+    "chars": 618
+   }
+  ],
+  "text_file": "data/raw/pages/thunder-gym-miami.txt",
+  "text_chars": 2281
+ },
+ {
+  "id": "la-fitness-miami-2",
+  "osm_type": "node",
+  "osm_id": 6092920228,
+  "name": "LA Fitness",
+  "brand": "LA Fitness",
+  "city": "Miami",
+  "lat": 25.8655746,
+  "lon": -80.2958679,
+  "address": "630 West 49th Street, Hialeah, FL 33012",
+  "osm_opening_hours": "Mo-Th 05:00-23:00; Fr 05:00-22:00; Sa, Su 08:00-19:00",
+  "phone": null,
+  "website": "https://www.lafitness.com/Pages/clubhome.aspx?clubid=631",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.lafitness.com/Pages/clubhome.aspx?clubid=631",
+    "status": 200,
+    "chars": 4272
+   },
+   {
+    "url": "https://www.lafitness.com/Pages/MembershipSignUpSearch.aspx",
+    "status": 200,
+    "chars": 20000
+   },
+   {
+    "url": "https://www.lafitness.com/Pages/CorporateSignup.aspx",
+    "status": 200,
+    "chars": 1416
+   }
+  ],
+  "text_file": "data/raw/pages/la-fitness-miami-2.txt",
+  "text_chars": 25688
+ },
+ {
+  "id": "planet-fitness-miami",
+  "osm_type": "node",
+  "osm_id": 6092920237,
+  "name": "Planet Fitness",
+  "brand": "Planet Fitness",
+  "city": "Miami",
+  "lat": 25.8654943,
+  "lon": -80.2935878,
+  "address": "502 West 49th Street, Hialeah, FL 33012",
+  "osm_opening_hours": "Mo 05:00-24:00; Tu-Th 00:00-24:00; Fr 00:00-21:00; Sa, Su 07:00-21:00",
+  "phone": null,
+  "website": "https://www.planetfitness.com/gyms/hialeah-49th-street-fl/",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.planetfitness.com/gyms/hialeah-49th-street-fl/",
+    "status": "robots_disallowed",
+    "chars": 0
+   }
+  ],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "ahana-yoga-studio-miami",
+  "osm_type": "node",
+  "osm_id": 6096702858,
+  "name": "AHANA YOGA STUDIO",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.8119231,
+  "lon": -80.1944682,
+  "address": "43 Northeast 38th Street, Miami, FL 33137",
+  "osm_opening_hours": null,
+  "phone": "+1-305-456-5339",
+  "website": "https://ahanayoga.com/",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://ahanayoga.com/",
+    "status": 200,
+    "chars": 4689
+   },
+   {
+    "url": "https://ahanayoga.com/pages/packages-memberships",
+    "status": 200,
+    "chars": 2419
+   }
+  ],
+  "text_file": "data/raw/pages/ahana-yoga-studio-miami.txt",
+  "text_chars": 7108
+ },
+ {
+  "id": "orangetheory-fitness-miami",
+  "osm_type": "node",
+  "osm_id": 6096702866,
+  "name": "Orangetheory Fitness",
+  "brand": "Orangetheory Fitness",
+  "city": "Miami",
+  "lat": 25.8119289,
+  "lon": -80.1938013,
+  "address": "89 Northeast 38th Street, Miami, FL 33137",
+  "osm_opening_hours": null,
+  "phone": "+1 786-667-3757",
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "rise-nation-miami",
+  "osm_type": "node",
+  "osm_id": 6096704986,
+  "name": "Rise Nation",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.8122492,
+  "lon": -80.1935777,
+  "address": "3814 Northeast 1st Avenue, Miami, FL 33137",
+  "osm_opening_hours": null,
+  "phone": "+1-305-409-7614",
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "exhale-miami-miami",
+  "osm_type": "node",
+  "osm_id": 6264280022,
+  "name": "Exhale Miami",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.770549,
+  "lon": -80.1891131,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "arena-combat-sports-miami",
+  "osm_type": "node",
+  "osm_id": 6407970641,
+  "name": "Arena Combat Sports",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.765401,
+  "lon": -80.2255704,
+  "address": "1852 Southwest 8th Street",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://www.arenacombatsports.com/",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://www.arenacombatsports.com/",
+    "status": 200,
+    "chars": 10412
+   }
+  ],
+  "text_file": "data/raw/pages/arena-combat-sports-miami.txt",
+  "text_chars": 10412
+ },
+ {
+  "id": "anatomy-miami",
+  "osm_type": "node",
+  "osm_id": 6479592373,
+  "name": "Anatomy",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.8087733,
+  "lon": -80.1909976,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "orangetheory-fitness-miami-2",
+  "osm_type": "node",
+  "osm_id": 6580864187,
+  "name": "Orangetheory Fitness",
+  "brand": "Orangetheory Fitness",
+  "city": "Miami",
+  "lat": 25.7746236,
+  "lon": -80.1401076,
+  "address": "1111 5th Street, Miami Beach, FL 33139",
+  "osm_opening_hours": null,
+  "phone": "+1 305-695-0085",
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "sobe-fit-body-miami",
+  "osm_type": "node",
+  "osm_id": 7134771526,
+  "name": "SoBe Fit Body",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.7896585,
+  "lon": -80.1413836,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "world-famous-5th-street-gym-miami",
+  "osm_type": "node",
+  "osm_id": 7195450520,
+  "name": "World Famous 5th Street Gym",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.7865461,
+  "lon": -80.1412811,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://5thstgym.com/",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://5thstgym.com/",
+    "status": 200,
+    "chars": 886
+   },
+   {
+    "url": "https://5thstgym.com/pricing",
+    "status": 200,
+    "chars": 282
+   }
+  ],
+  "text_file": "data/raw/pages/world-famous-5th-street-gym-miami.txt",
+  "text_chars": 1168
+ },
+ {
+  "id": "dbc-fitness-miami",
+  "osm_type": "node",
+  "osm_id": 8063293342,
+  "name": "DBC FITNESS",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.8127406,
+  "lon": -80.1910272,
+  "address": "3841 Northeast 2nd Avenue #103, Miami, FL 33137",
+  "osm_opening_hours": null,
+  "phone": "+1-786-452-8964",
+  "website": "https://www.dbcfitness.com/",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://www.dbcfitness.com/",
+    "status": 200,
+    "chars": 2550
+   }
+  ],
+  "text_file": "data/raw/pages/dbc-fitness-miami.txt",
+  "text_chars": 2550
+ },
+ {
+  "id": "aviva-pilates-miami",
+  "osm_type": "node",
+  "osm_id": 8075407951,
+  "name": "AVIVA PILATES",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.8141853,
+  "lon": -80.1906799,
+  "address": "4141 Northeast 2nd Avenue #203A, Miami, FL 33137",
+  "osm_opening_hours": null,
+  "phone": "+1-305-372-4161",
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "life-time-miami",
+  "osm_type": "node",
+  "osm_id": 9002885278,
+  "name": "Life Time",
+  "brand": "Life Time",
+  "city": "Miami",
+  "lat": 25.7280256,
+  "lon": -80.2600677,
+  "address": "237 South Dixie Highway, Coral Gables, FL 33133",
+  "osm_opening_hours": "12:00-23:59",
+  "phone": "+1-786-437-4388",
+  "website": "https://www.lifetime.life/life-time-locations/fl-coral-gables.html",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.lifetime.life/locations/fl/coral-gables.html",
+    "status": 200,
+    "chars": 8004
+   },
+   {
+    "url": "https://www.lifetime.life/locations/fl/coral-gables/memberships.html",
+    "status": 200,
+    "chars": 1457
+   },
+   {
+    "url": "https://www.lifetime.life/locations/fl/coral-gables/amenities.html",
+    "status": 200,
+    "chars": 4052
+   }
+  ],
+  "text_file": "data/raw/pages/life-time-miami.txt",
+  "text_chars": 13513
+ },
+ {
+  "id": "punch-elite-fitness-miami-miami",
+  "osm_type": "node",
+  "osm_id": 9972092163,
+  "name": "Punch Elite Fitness Miami",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.7946675,
+  "lon": -80.1956079,
+  "address": "1911 Northwest Miami Court, Miami, FL 33136",
+  "osm_opening_hours": "Mo-Fr 06:30-21:30; Sa 09:00-16:00; Su 10:00-14:00",
+  "phone": "+1-305-381-0325",
+  "website": "https://punchelitefitnessmiami.com",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.punchelitefitnessmiami.com/",
+    "status": 200,
+    "chars": 4638
+   }
+  ],
+  "text_file": "data/raw/pages/punch-elite-fitness-miami-miami.txt",
+  "text_chars": 4638
+ },
+ {
+  "id": "jetset-pilates-miami",
+  "osm_type": "node",
+  "osm_id": 10127166229,
+  "name": "JETSET Pilates",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.7709601,
+  "lon": -80.1351678,
+  "address": "110 Washington Avenue #CU 8, Miami Beach, FL 33139",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://jetsetpilates.com",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://jetsetpilates.com/",
+    "status": 200,
+    "chars": 1354
+   }
+  ],
+  "text_file": "data/raw/pages/jetset-pilates-miami.txt",
+  "text_chars": 1354
+ },
+ {
+  "id": "la-fitness-miami-3",
+  "osm_type": "node",
+  "osm_id": 10231489150,
+  "name": "LA Fitness",
+  "brand": "LA Fitness",
+  "city": "Miami",
+  "lat": 25.7323943,
+  "lon": -80.3299294,
+  "address": null,
+  "osm_opening_hours": "Mo-Su 07:00-23:00",
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "the-sobe-life-miami",
+  "osm_type": "node",
+  "osm_id": 10232512926,
+  "name": "The SoBe Life",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.7658757,
+  "lon": -80.134111,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "youfit-miami",
+  "osm_type": "node",
+  "osm_id": 10612824198,
+  "name": "YouFit",
+  "brand": "YouFit",
+  "city": "Miami",
+  "lat": 25.7726674,
+  "lon": -80.3310605,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "proof-of-work-fitness-miami",
+  "osm_type": "node",
+  "osm_id": 12025637369,
+  "name": "Proof of Work Fitness",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.7749065,
+  "lon": -80.1852126,
+  "address": "Miami, FL 33131",
+  "osm_opening_hours": "Mo-Su 10:00-21:00",
+  "phone": "+1-954-418-2545",
+  "website": "https://www.proofofwork.fit/",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.proofofwork.fit/",
+    "status": "robots_disallowed",
+    "chars": 0
+   }
+  ],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "orangetheory-fitness-miami-3",
+  "osm_type": "node",
+  "osm_id": 12058198665,
+  "name": "Orangetheory Fitness",
+  "brand": "Orangetheory Fitness",
+  "city": "Miami",
+  "lat": 25.7508653,
+  "lon": -80.2610702,
+  "address": "2300 Salzedo Street, Coral Gables, FL 33134",
+  "osm_opening_hours": null,
+  "phone": "+1 305-460-6006",
+  "website": "https://www.orangetheory.com/en-us/locations/coral-gables-florida-0077",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://www.orangetheory.com/en-us/locations/coral-gables-florida-0077",
+    "status": 200,
+    "chars": 20000
+   },
+   {
+    "url": "https://www.orangetheory.com/en-us/memberships",
+    "status": 200,
+    "chars": 4043
+   },
+   {
+    "url": "https://www.orangetheory.com/en-us/cancellation-information",
+    "status": 200,
+    "chars": 2086
+   }
+  ],
+  "text_file": "data/raw/pages/orangetheory-fitness-miami-3.txt",
+  "text_chars": 26129
+ },
+ {
+  "id": "orangetheory-fitness-miami-4",
+  "osm_type": "node",
+  "osm_id": 12173836112,
+  "name": "Orangetheory Fitness",
+  "brand": "Orangetheory Fitness",
+  "city": "Miami",
+  "lat": 25.765954,
+  "lon": -80.191765,
+  "address": "800 Brickell Avenue #202, Brickell, FL 33131",
+  "osm_opening_hours": null,
+  "phone": "+1 786-558-4422",
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "central-rock-gym-miami",
+  "osm_type": "node",
+  "osm_id": 12335925701,
+  "name": "Central Rock Gym",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.8042594,
+  "lon": -80.1953519,
+  "address": "2916 Northwest 29th Street",
+  "osm_opening_hours": "Su-Th 14:00-22:00; Fr-Sa 11:00-20:00",
+  "phone": null,
+  "website": "https://centralrockgym.com/wynwood/",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://centralrockgym.com/locations/",
+    "status": 200,
+    "chars": 5739
+   },
+   {
+    "url": "https://centralrockgym.com/day-pass/",
+    "status": 200,
+    "chars": 5940
+   },
+   {
+    "url": "https://centralrockgym.com/membership/",
+    "status": 200,
+    "chars": 15404
+   }
+  ],
+  "text_file": "data/raw/pages/central-rock-gym-miami.txt",
+  "text_chars": 27083
+ },
+ {
+  "id": "velocity-climbing-miami",
+  "osm_type": "node",
+  "osm_id": 12335926701,
+  "name": "Velocity Climbing",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.8128398,
+  "lon": -80.2339466,
+  "address": "2280 Northwest 41st Street",
+  "osm_opening_hours": "Su-Th 15:00-22:00; Fr-Sa 09:00-20:00",
+  "phone": "+1-786-542-5005",
+  "website": "https://www.velocityclimbing.com/",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.velocityclimbing.com/",
+    "status": 200,
+    "chars": 2777
+   },
+   {
+    "url": "https://www.velocityclimbing.com/first-time-visitors/",
+    "status": 200,
+    "chars": 3127
+   },
+   {
+    "url": "https://www.velocityclimbing.com/prices/",
+    "status": 200,
+    "chars": 1467
+   }
+  ],
+  "text_file": "data/raw/pages/velocity-climbing-miami.txt",
+  "text_chars": 7371
+ },
+ {
+  "id": "reforming-pilates-miami",
+  "osm_type": "node",
+  "osm_id": 12943723300,
+  "name": "Reforming Pilates",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.8865915,
+  "lon": -80.1307531,
+  "address": "1072 Kane Concourse, Bay Harbor Islands, FL 33154",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://reformingpilates.com/",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://reformingpilates.com/",
+    "status": 200,
+    "chars": 309
+   },
+   {
+    "url": "https://reformingpilates.com/pricing/",
+    "status": 200,
+    "chars": 11149
+   }
+  ],
+  "text_file": "data/raw/pages/reforming-pilates-miami.txt",
+  "text_chars": 11458
+ },
+ {
+  "id": "la-fitness-miami-4",
+  "osm_type": "node",
+  "osm_id": 13226575245,
+  "name": "LA Fitness",
+  "brand": "LA Fitness",
+  "city": "Miami",
+  "lat": 25.7061622,
+  "lon": -80.2863291,
+  "address": "5701 Sunset Drive #134, South Miami, FL 33143",
+  "osm_opening_hours": "Mo-Fr 05:00-22:00; Sa-Su 08:00-19:00",
+  "phone": "+1 305-665-7846",
+  "website": "https://lafitness.com/Pages/clubhome.aspx?clubid=263&South+Miami-Florida+GYM",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://lafitness.com/Pages/findclub.aspx",
+    "status": 200,
+    "chars": 20000
+   },
+   {
+    "url": "https://lafitness.com/Pages/MembershipSignUpSearch.aspx",
+    "status": 200,
+    "chars": 20000
+   },
+   {
+    "url": "https://lafitness.com/Pages/CorporateSignup.aspx",
+    "status": 200,
+    "chars": 1416
+   }
+  ],
+  "text_file": "data/raw/pages/la-fitness-miami-4.txt",
+  "text_chars": 41416
+ },
+ {
+  "id": "bpm-wellness-miami",
+  "osm_type": "node",
+  "osm_id": 13272287624,
+  "name": "BPM Wellness",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.8327729,
+  "lon": -80.1889153,
+  "address": "363 Northeast 61st Street, Miami, FL 33137",
+  "osm_opening_hours": null,
+  "phone": "+1-786-953-8967",
+  "website": "https://www.bpm-wellness.com/",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.bpm-wellness.com/",
+    "status": 200,
+    "chars": 1115
+   },
+   {
+    "url": "https://www.bpm-wellness.com/pages/pricing",
+    "status": 200,
+    "chars": 103
+   }
+  ],
+  "text_file": "data/raw/pages/bpm-wellness-miami.txt",
+  "text_chars": 1218
+ },
+ {
+  "id": "kung-fu-connection-miami",
+  "osm_type": "node",
+  "osm_id": 13454380447,
+  "name": "Kung Fu Connection",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.8942333,
+  "lon": -80.1619543,
+  "address": "12739 Biscayne Boulevard, North Miami, FL 33181",
+  "osm_opening_hours": null,
+  "phone": "+13058958326",
+  "website": "https://www.kungfuconnection.com/",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.kungfuconnection.com/",
+    "status": 200,
+    "chars": 427
+   }
+  ],
+  "text_file": "data/raw/pages/kung-fu-connection-miami.txt",
+  "text_chars": 427
+ },
+ {
+  "id": "rumble-boxing-miami",
+  "osm_type": "node",
+  "osm_id": 13525456251,
+  "name": "Rumble Boxing",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.7453846,
+  "lon": -80.2572736,
+  "address": "111",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "la-fitness-miami-5",
+  "osm_type": "node",
+  "osm_id": 13583984801,
+  "name": "LA Fitness",
+  "brand": "LA Fitness",
+  "city": "Miami",
+  "lat": 25.7504489,
+  "lon": -80.2489138,
+  "address": "3301 Southwest 22nd Street, Miami, FL 33145",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "amped-fitness-miami",
+  "osm_type": "node",
+  "osm_id": 13596869257,
+  "name": "Amped Fitness",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.7831906,
+  "lon": -80.3268729,
+  "address": "8181 Northwest 12th Street, Doral, FL 33126",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://ampedfitness.com/",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://ampedfitness.com/",
+    "status": 200,
+    "chars": 3574
+   },
+   {
+    "url": "https://ampedfitness.com/attractions/",
+    "status": 200,
+    "chars": 3345
+   },
+   {
+    "url": "https://ampedfitness.com/free-pass/",
+    "status": 200,
+    "chars": 1760
+   }
+  ],
+  "text_file": "data/raw/pages/amped-fitness-miami.txt",
+  "text_chars": 8679
+ },
+ {
+  "id": "la-fitness-miami-6",
+  "osm_type": "node",
+  "osm_id": 13606526501,
+  "name": "LA Fitness",
+  "brand": "LA Fitness",
+  "city": "Miami",
+  "lat": 25.7650054,
+  "lon": -80.1940151,
+  "address": "900 South Miami Avenue #236, Miami, FL 33130",
+  "osm_opening_hours": "Mo-Fr 05:00-22:00; Sa-Su 08:00-19:00",
+  "phone": "+1-786-718-1750",
+  "website": "https://www.lafitness.com/Pages/clubhome.aspx?clubid=553",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.lafitness.com/Pages/clubhome.aspx?clubid=553",
+    "status": 200,
+    "chars": 2357
+   },
+   {
+    "url": "https://www.lafitness.com/Pages/MembershipSignUpSearch.aspx",
+    "status": 200,
+    "chars": 20000
+   },
+   {
+    "url": "https://www.lafitness.com/Pages/CorporateSignup.aspx",
+    "status": 200,
+    "chars": 1416
+   }
+  ],
+  "text_file": "data/raw/pages/la-fitness-miami-6.txt",
+  "text_chars": 23773
+ },
+ {
+  "id": "ignite-fit-training-miami",
+  "osm_type": "node",
+  "osm_id": 13686331496,
+  "name": "Ignite Fit Training",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.7444315,
+  "lon": -80.260343,
+  "address": "3009 Salzedo Street, Coral Gables, FL 33134",
+  "osm_opening_hours": "Mo-Fr 05:00-21:00; Sa 06:30-16:00",
+  "phone": "+1-786-873-6007",
+  "website": "https://ignitefittraining.com/",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://ignitefittraining.com/",
+    "status": "error:SSLError",
+    "chars": 0
+   }
+  ],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "stretch-zone-miami",
+  "osm_type": "node",
+  "osm_id": 14051631591,
+  "name": "Stretch Zone",
+  "brand": "Stretch Zone",
+  "city": "Miami",
+  "lat": 25.7747561,
+  "lon": -80.1357955,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "planet-fitness-miami-2",
+  "osm_type": "node",
+  "osm_id": 14051985870,
+  "name": "Planet Fitness",
+  "brand": "Planet Fitness",
+  "city": "Miami",
+  "lat": 25.78556,
+  "lon": -80.2197305,
+  "address": "1440 Northwest North River Drive #440, Miami, FL 33125",
+  "osm_opening_hours": null,
+  "phone": "+13055046980",
+  "website": "https://www.planetfitness.com/gyms/miami-allapattah-fl",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.planetfitness.com/gyms/miami-allapattah-fl",
+    "status": "robots_disallowed",
+    "chars": 0
+   }
+  ],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "planet-fitness-miami-3",
+  "osm_type": "node",
+  "osm_id": 14052142025,
+  "name": "Planet Fitness",
+  "brand": "Planet Fitness",
+  "city": "Miami",
+  "lat": 25.8488351,
+  "lon": -80.2445218,
+  "address": "7900 Northwest 27th Avenue #200, Miami, FL 33147",
+  "osm_opening_hours": null,
+  "phone": "+13053571685",
+  "website": "https://www.planetfitness.com/gyms/miami-northside-fl",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.planetfitness.com/gyms/miami-northside-fl",
+    "status": "robots_disallowed",
+    "chars": 0
+   }
+  ],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "studio-three-brickell-miami",
+  "osm_type": "node",
+  "osm_id": 14306754680,
+  "name": "Studio Three Brickell",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.766059,
+  "lon": -80.1924017,
+  "address": "96 Southeast 8th Street, Miami, FL 33131",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://studiothree.com/studio/brickell/",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://studiothree.com/studio/brickell/",
+    "status": 200,
+    "chars": 4049
+   },
+   {
+    "url": "https://studiothree.com/perks/",
+    "status": 200,
+    "chars": 20000
+   }
+  ],
+  "text_file": "data/raw/pages/studio-three-brickell-miami.txt",
+  "text_chars": 24049
+ },
+ {
+  "id": "south-beach-boxing-miami",
+  "osm_type": "way",
+  "osm_id": 350186367,
+  "name": "South Beach Boxing",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.7774652,
+  "lon": -80.1331672,
+  "address": "723;715 Washington Avenue, Miami Beach, FL 33139",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://southbeachboxing.com/",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://southbeachboxing.com/",
+    "status": 200,
+    "chars": 2169
+   },
+   {
+    "url": "https://southbeachboxing.com/visitors/",
+    "status": 200,
+    "chars": 898
+   },
+   {
+    "url": "https://southbeachboxing.com/about-us/our-history-famous-visitors/",
+    "status": 200,
+    "chars": 5276
+   }
+  ],
+  "text_file": "data/raw/pages/south-beach-boxing-miami.txt",
+  "text_chars": 8343
+ },
+ {
+  "id": "planet-fitness-miami-4",
+  "osm_type": "way",
+  "osm_id": 435234364,
+  "name": "Planet Fitness",
+  "brand": "Planet Fitness",
+  "city": "Miami",
+  "lat": 25.8902802,
+  "lon": -80.1800407,
+  "address": "900 Northeast 125th Street, North Miami, FL 33161",
+  "osm_opening_hours": "Mo 05:00-24:00; Tu-Th 00:00-24:00; Fr 00:00-21:00; Sa-Su 07:00-21:00",
+  "phone": "+13058849771",
+  "website": "https://www.planetfitness.com/gyms/north-miami-fl",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.planetfitness.com/gyms/north-miami-fl",
+    "status": "robots_disallowed",
+    "chars": 0
+   }
+  ],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "crossfit-armed-miami",
+  "osm_type": "way",
+  "osm_id": 435379002,
+  "name": "CrossFit ARMED",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.8900599,
+  "lon": -80.1705164,
+  "address": "1400 Northeast 125th Street, North Miami, 33161",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://invictusfitnessmiami.com/",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://invictusfitnessmiami.com/",
+    "status": 200,
+    "chars": 4108
+   },
+   {
+    "url": "https://invictusfitnessmiami.com/get-started/",
+    "status": 200,
+    "chars": 1409
+   },
+   {
+    "url": "https://invictusfitnessmiami.com/memberships/",
+    "status": 200,
+    "chars": 838
+   }
+  ],
+  "text_file": "data/raw/pages/crossfit-armed-miami.txt",
+  "text_chars": 6355
+ },
+ {
+  "id": "planet-fitness-miami-5",
+  "osm_type": "way",
+  "osm_id": 435807592,
+  "name": "Planet Fitness",
+  "brand": "Planet Fitness",
+  "city": "Miami",
+  "lat": 25.7662963,
+  "lon": -80.20688,
+  "address": "775 Southwest 8th Street, Miami, FL 33130",
+  "osm_opening_hours": null,
+  "phone": "+13058582249",
+  "website": "https://www.planetfitness.com/gyms/little-havana-fl",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.planetfitness.com/gyms/little-havana-fl",
+    "status": "robots_disallowed",
+    "chars": 0
+   }
+  ],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "crossfit-miami-2",
+  "osm_type": "way",
+  "osm_id": 444351428,
+  "name": "CrossFit",
+  "brand": "CrossFit",
+  "city": "Miami",
+  "lat": 25.7872237,
+  "lon": -80.1921108,
+  "address": "1311 Northeast 1st Avenue, Miami, 33132",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "us-1-fitness-miami",
+  "osm_type": "way",
+  "osm_id": 736627162,
+  "name": "US 1 Fitness",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.8956678,
+  "lon": -80.1635797,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "rumble-miami",
+  "osm_type": "way",
+  "osm_id": 1178446536,
+  "name": "Rumble",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.7918004,
+  "lon": -80.1417592,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "yoga-lab-miami",
+  "osm_type": "way",
+  "osm_id": 1178550293,
+  "name": "Yoga Lab",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.7764027,
+  "lon": -80.1328414,
+  "address": "644 Collins Avenue, Miami Beach, FL 33139",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "crunch-fitness-miami",
+  "osm_type": "way",
+  "osm_id": 1180472158,
+  "name": "Crunch Fitness",
+  "brand": "Crunch Fitness",
+  "city": "Miami",
+  "lat": 25.7838156,
+  "lon": -80.1318353,
+  "address": "1259 Washington Avenue, Miami Beach, FL 33139",
+  "osm_opening_hours": "Mo-Th 05:30-23:00; Fr 05:30-22:00; Sa-Su 08:00-21:00",
+  "phone": "+1-305-674-8222",
+  "website": "https://www.crunch.com/locations/south-beach",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.crunch.com/locations/south-beach",
+    "status": 200,
+    "chars": 12760
+   },
+   {
+    "url": "https://www.crunch.com/corporate-memberships",
+    "status": 200,
+    "chars": 4807
+   },
+   {
+    "url": "https://info.crunch.com/healthcare",
+    "status": 200,
+    "chars": 20000
+   }
+  ],
+  "text_file": "data/raw/pages/crunch-fitness-miami.txt",
+  "text_chars": 37567
+ },
+ {
+  "id": "prototype-gym-miami",
+  "osm_type": "way",
+  "osm_id": 1209768489,
+  "name": "Prototype Gym",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.813684,
+  "lon": -80.1347211,
+  "address": "923 West 41st Street, Miami Beach, FL 33140",
+  "osm_opening_hours": "24/7",
+  "phone": "+13056193908",
+  "website": "https://prototypegym.co/",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://prototypegym.co/",
+    "status": 200,
+    "chars": 4661
+   }
+  ],
+  "text_file": "data/raw/pages/prototype-gym-miami.txt",
+  "text_chars": 4661
+ },
+ {
+  "id": "hiperfit-miami",
+  "osm_type": "way",
+  "osm_id": 1297375221,
+  "name": "Hiperfit",
+  "brand": null,
+  "city": "Miami",
+  "lat": 25.8141075,
+  "lon": -80.1288823,
+  "address": "465 West 41st Street, Miami Beach, FL 33140",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://hiperfitmiamibeach.com/",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://hiperfitmiamibeach.com/",
+    "status": 200,
+    "chars": 12459
+   }
+  ],
+  "text_file": "data/raw/pages/hiperfit-miami.txt",
+  "text_chars": 12459
+ },
+ {
+  "id": "cf-fitness-orlando-dr-phillips-orlando",
+  "osm_type": "node",
+  "osm_id": 1548363041,
+  "name": "CF Fitness - Orlando Dr Phillips",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.4526169,
+  "lon": -81.4766799,
+  "address": "7733 Turkey Lake Road, Orlando, FL 32819",
+  "osm_opening_hours": null,
+  "phone": "+1-407-226-9996",
+  "website": "https://fitnesscfgyms.com/orlandofl/",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://fitnesscfgyms.com/orlandofl/",
+    "status": 200,
+    "chars": 2355
+   },
+   {
+    "url": "https://fitnesscfgyms.com/orlandofl/amenities/",
+    "status": 200,
+    "chars": 2901
+   },
+   {
+    "url": "https://fitnesscfgyms.com/orlandofl/amenities/childcare/",
+    "status": 200,
+    "chars": 2013
+   }
+  ],
+  "text_file": "data/raw/pages/cf-fitness-orlando-dr-phillips-orlando.txt",
+  "text_chars": 7269
+ },
+ {
+  "id": "la-fitness-orlando",
+  "osm_type": "node",
+  "osm_id": 2843255960,
+  "name": "LA Fitness",
+  "brand": "LA Fitness",
+  "city": "Orlando",
+  "lat": 28.5551055,
+  "lon": -81.3467417,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "crossfit-taino-orlando",
+  "osm_type": "node",
+  "osm_id": 5323192121,
+  "name": "Crossfit Taino",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.3966902,
+  "lon": -81.4030333,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "roper-ymca-fitness-orlando",
+  "osm_type": "node",
+  "osm_id": 5446332155,
+  "name": "Roper YMCA Fitness",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.543736,
+  "lon": -81.5593945,
+  "address": "100 Windermere Road",
+  "osm_opening_hours": "Mo-Th 05:00-21:30; Fr 05:00-20:30; Sa 07:00-17:00; Su 13:00-18:00",
+  "phone": "+1-407-656-6430",
+  "website": "https://ymcacentralflorida.com",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://ymcacf.org",
+    "status": 200,
+    "chars": 3840
+   },
+   {
+    "url": "https://ymcacf.org/membership/join/",
+    "status": 200,
+    "chars": 6482
+   },
+   {
+    "url": "https://ymcacf.org/membership/",
+    "status": 200,
+    "chars": 9775
+   }
+  ],
+  "text_file": "data/raw/pages/roper-ymca-fitness-orlando.txt",
+  "text_chars": 20097
+ },
+ {
+  "id": "nismos-gym-orlando",
+  "osm_type": "node",
+  "osm_id": 5473310503,
+  "name": "Nismo's Gym",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.6712741,
+  "lon": -81.3405657,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "legacy-gymnastics-center-orlando",
+  "osm_type": "node",
+  "osm_id": 5536645393,
+  "name": "Legacy Gymnastics Center",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.6460752,
+  "lon": -81.3539576,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "box-hit-fitness-forma-orlando",
+  "osm_type": "node",
+  "osm_id": 5536645396,
+  "name": "Box Hit Fitness Forma",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.6460664,
+  "lon": -81.3541474,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "fitness-spa-orlando",
+  "osm_type": "node",
+  "osm_id": 5733961193,
+  "name": "Fitness Spa",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.4259927,
+  "lon": -81.4339622,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "planet-fitness-orlando",
+  "osm_type": "node",
+  "osm_id": 6418280612,
+  "name": "Planet Fitness",
+  "brand": "Planet Fitness",
+  "city": "Orlando",
+  "lat": 28.5171972,
+  "lon": -81.4615651,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "jack-lalanne-physical-fitness-studio-orlando",
+  "osm_type": "node",
+  "osm_id": 6468723567,
+  "name": "Jack LaLanne Physical Fitness Studio",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.4658458,
+  "lon": -81.4738491,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "kalina-health-and-fitness-orlando",
+  "osm_type": "node",
+  "osm_id": 6512156973,
+  "name": "Kalina Health & Fitness",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.4668256,
+  "lon": -81.4708964,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "la-fitness-orlando-2",
+  "osm_type": "node",
+  "osm_id": 6960738569,
+  "name": "LA Fitness",
+  "brand": "LA Fitness",
+  "city": "Orlando",
+  "lat": 28.5567944,
+  "lon": -81.2025932,
+  "address": "815 Alafaya Trail, Orlando, FL 32828",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://www.lafitness.com/pages/clubhome.aspx?clubid=248",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://www.lafitness.com/pages/clubhome.aspx?clubid=248",
+    "status": 200,
+    "chars": 3451
+   },
+   {
+    "url": "https://www.lafitness.com/Pages/MembershipSignUpSearch.aspx",
+    "status": 200,
+    "chars": 20000
+   },
+   {
+    "url": "https://www.lafitness.com/Pages/CorporateSignup.aspx",
+    "status": 200,
+    "chars": 1416
+   }
+  ],
+  "text_file": "data/raw/pages/la-fitness-orlando-2.txt",
+  "text_chars": 24867
+ },
+ {
+  "id": "esporta-fitness-orlando",
+  "osm_type": "node",
+  "osm_id": 7835750846,
+  "name": "Esporta Fitness",
+  "brand": "Esporta Fitness",
+  "city": "Orlando",
+  "lat": 28.6245639,
+  "lon": -81.3132156,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "la-fitness-orlando-3",
+  "osm_type": "node",
+  "osm_id": 8450963237,
+  "name": "LA Fitness",
+  "brand": "LA Fitness",
+  "city": "Orlando",
+  "lat": 28.4916587,
+  "lon": -81.5108868,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://www.lafitness.com/pages/clubhome.aspx?clubid=696",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://www.lafitness.com/pages/clubhome.aspx?clubid=696",
+    "status": 200,
+    "chars": 3836
+   },
+   {
+    "url": "https://www.lafitness.com/Pages/MembershipSignUpSearch.aspx",
+    "status": 200,
+    "chars": 20000
+   },
+   {
+    "url": "https://www.lafitness.com/Pages/CorporateSignup.aspx",
+    "status": 200,
+    "chars": 1416
+   }
+  ],
+  "text_file": "data/raw/pages/la-fitness-orlando-3.txt",
+  "text_chars": 25252
+ },
+ {
+  "id": "iron-religion-gym-orlando",
+  "osm_type": "node",
+  "osm_id": 8693675258,
+  "name": "Iron Religion Gym",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.4689239,
+  "lon": -81.4534348,
+  "address": "International Drive, Orlando, FL 32819",
+  "osm_opening_hours": "Mo-Th 11:00-20:00, Fr-Sa 10:00-21:00, Su 11:00-19:00",
+  "phone": "+1 407 530 9009",
+  "website": "https://www.ironreligiongym.com/",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://www.ironreligiongym.com/",
+    "status": 200,
+    "chars": 8491
+   },
+   {
+    "url": "https://www.ironreligiongym.com/membership",
+    "status": 200,
+    "chars": 2040
+   }
+  ],
+  "text_file": "data/raw/pages/iron-religion-gym-orlando.txt",
+  "text_chars": 10531
+ },
+ {
+  "id": "fitness-center-orlando",
+  "osm_type": "node",
+  "osm_id": 8943127711,
+  "name": "Fitness Center",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.5196219,
+  "lon": -81.4645048,
+  "address": null,
+  "osm_opening_hours": "Mo-Fr 13:00-19:00",
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "youfit-health-clubs-orlando",
+  "osm_type": "node",
+  "osm_id": 9054969927,
+  "name": "YouFit Health Clubs",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.6632472,
+  "lon": -81.3859912,
+  "address": "140 Cranes Roost Boulevard, Altamonte Springs, FL 32701",
+  "osm_opening_hours": null,
+  "phone": "+1-407-571-1748",
+  "website": "https://youfit.com/gym/altamonte-cranes-roost-blvd-7460",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://youfit.com/locations/florida/altamonte-springs",
+    "status": 200,
+    "chars": 10034
+   },
+   {
+    "url": "https://youfit.com/memberships",
+    "status": 200,
+    "chars": 7058
+   }
+  ],
+  "text_file": "data/raw/pages/youfit-health-clubs-orlando.txt",
+  "text_chars": 17092
+ },
+ {
+  "id": "orlando-brazilian-jiu-jitsu-orlando",
+  "osm_type": "node",
+  "osm_id": 12288919201,
+  "name": "Orlando Brazilian Jiu-Jitsu",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.5127011,
+  "lon": -81.3775594,
+  "address": "28 Michigan Street, 32806",
+  "osm_opening_hours": "Mo-Fr 06:30-21:00; Sa 08:30-13:00; Su 09:30-12:00",
+  "phone": "+1-407-694-9727",
+  "website": "https://www.orlandobjj.com/",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.orlandobjj.com/",
+    "status": 200,
+    "chars": 8139
+   },
+   {
+    "url": "https://www.orlandobjj.com/memberships",
+    "status": 200,
+    "chars": 1375
+   },
+   {
+    "url": "https://www.orlandobjj.com/directionsandhours",
+    "status": 200,
+    "chars": 810
+   }
+  ],
+  "text_file": "data/raw/pages/orlando-brazilian-jiu-jitsu-orlando.txt",
+  "text_chars": 10324
+ },
+ {
+  "id": "power-strength-gym-orlando",
+  "osm_type": "node",
+  "osm_id": 12677519601,
+  "name": "Power Strength Gym",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.4472614,
+  "lon": -81.3884907,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "all-inclusive-crossfit-orlando",
+  "osm_type": "node",
+  "osm_id": 13022495545,
+  "name": "All Inclusive Crossfit",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.5855228,
+  "lon": -81.3642208,
+  "address": "1152 Harmon Avenue, Winter Park, FL 32789",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://www.allinclusivecrossfit.com/",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://www.allinclusivecrossfit.com/",
+    "status": 200,
+    "chars": 5090
+   },
+   {
+    "url": "https://www.allinclusivecrossfit.com/drop-ins",
+    "status": 200,
+    "chars": 1504
+   },
+   {
+    "url": "https://www.allinclusivecrossfit.com/pricing",
+    "status": 200,
+    "chars": 2908
+   }
+  ],
+  "text_file": "data/raw/pages/all-inclusive-crossfit-orlando.txt",
+  "text_chars": 9502
+ },
+ {
+  "id": "9round-orlando",
+  "osm_type": "node",
+  "osm_id": 13107850992,
+  "name": "9Round",
+  "brand": "9Round",
+  "city": "Orlando",
+  "lat": 28.4623518,
+  "lon": -81.2740816,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "amped-fitness-orlando",
+  "osm_type": "node",
+  "osm_id": 13115425101,
+  "name": "Amped Fitness",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.6732478,
+  "lon": -81.4509113,
+  "address": "480 Hunt Club Boulevard, 32703",
+  "osm_opening_hours": "24/7",
+  "phone": "+1-321-972-5989",
+  "website": "https://ampedfitness.com/",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://ampedfitness.com/",
+    "status": 200,
+    "chars": 3574
+   },
+   {
+    "url": "https://ampedfitness.com/attractions/",
+    "status": 200,
+    "chars": 3345
+   },
+   {
+    "url": "https://ampedfitness.com/free-pass/",
+    "status": 200,
+    "chars": 1760
+   }
+  ],
+  "text_file": "data/raw/pages/amped-fitness-orlando.txt",
+  "text_chars": 8679
+ },
+ {
+  "id": "ashtanga-orlando-orlando",
+  "osm_type": "node",
+  "osm_id": 13585484536,
+  "name": "Ashtanga Orlando",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.5226118,
+  "lon": -81.3520666,
+  "address": "1700 South Bumby Avenue, Orlando, FL 32806-3202",
+  "osm_opening_hours": "Tu,Th 06:15-08:15; Sa 07:00-08:45",
+  "phone": "+1-507-400-0775",
+  "website": "https://ashtangaorlando.square.site",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.ashtangaorlando.com/",
+    "status": 200,
+    "chars": 23
+   }
+  ],
+  "text_file": "data/raw/pages/ashtanga-orlando-orlando.txt",
+  "text_chars": 23
+ },
+ {
+  "id": "crunch-fitness-orlando",
+  "osm_type": "node",
+  "osm_id": 13784038785,
+  "name": "Crunch Fitness",
+  "brand": "Crunch Fitness",
+  "city": "Orlando",
+  "lat": 28.4546128,
+  "lon": -81.490384,
+  "address": "7506 Doctor Phillips Boulevard, Orlando, FL 32819",
+  "osm_opening_hours": null,
+  "phone": "+1-407-309-3950",
+  "website": "https://crunch.com",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.crunch.com/",
+    "status": 200,
+    "chars": 7306
+   },
+   {
+    "url": "https://www.crunch.com/corporate-memberships",
+    "status": 200,
+    "chars": 4807
+   },
+   {
+    "url": "https://info.crunch.com/healthcare",
+    "status": 200,
+    "chars": 20000
+   }
+  ],
+  "text_file": "data/raw/pages/crunch-fitness-orlando.txt",
+  "text_chars": 32113
+ },
+ {
+  "id": "planet-fitness-orlando-2",
+  "osm_type": "node",
+  "osm_id": 13784053701,
+  "name": "Planet Fitness",
+  "brand": "Planet Fitness",
+  "city": "Orlando",
+  "lat": 28.4441045,
+  "lon": -81.4756623,
+  "address": "8956 Turkey Lake Road #1000, Orlando, Fl 32819",
+  "osm_opening_hours": null,
+  "phone": "+1-407-608-7700",
+  "website": "https://www.planetfitness.com/gyms/orlando-dr-phillips-fl/",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://www.planetfitness.com/gyms/orlando-dr-phillips-fl/",
+    "status": "robots_disallowed",
+    "chars": 0
+   }
+  ],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "youfit-orlando",
+  "osm_type": "node",
+  "osm_id": 13903140040,
+  "name": "YouFit",
+  "brand": "YouFit",
+  "city": "Orlando",
+  "lat": 28.5961592,
+  "lon": -81.2837197,
+  "address": null,
+  "osm_opening_hours": "Mo-Th 05:00-23:00; Fr 05:00-22:00; Sa,Su 08:00-19:00",
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "f45-training-orlando",
+  "osm_type": "node",
+  "osm_id": 13947648608,
+  "name": "F45 Training",
+  "brand": "F45 Training",
+  "city": "Orlando",
+  "lat": 28.5672751,
+  "lon": -81.3274945,
+  "address": "4841 New Broad Street, Orlando, FL 32814",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://f45training.com/studio/baldwinparkfl/",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://f45training.com/studio/baldwinparkfl/",
+    "status": 200,
+    "chars": 12065
+   },
+   {
+    "url": "https://f45training.com/",
+    "status": 200,
+    "chars": 11641
+   },
+   {
+    "url": "https://f45training.com/ae/",
+    "status": 200,
+    "chars": 11741
+   }
+  ],
+  "text_file": "data/raw/pages/f45-training-orlando.txt",
+  "text_chars": 35447
+ },
+ {
+  "id": "la-fitness-orlando-4",
+  "osm_type": "node",
+  "osm_id": 13970326101,
+  "name": "LA Fitness",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.4770154,
+  "lon": -81.2873281,
+  "address": "5915 South Goldenrod Road, 32822",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://www.lafitness.com/pages/clubhome.aspx?clubid=925",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://www.lafitness.com/pages/clubhome.aspx?clubid=925",
+    "status": 200,
+    "chars": 3175
+   },
+   {
+    "url": "https://www.lafitness.com/Pages/MembershipSignUpSearch.aspx",
+    "status": 200,
+    "chars": 20000
+   },
+   {
+    "url": "https://www.lafitness.com/Pages/CorporateSignup.aspx",
+    "status": 200,
+    "chars": 1416
+   }
+  ],
+  "text_file": "data/raw/pages/la-fitness-orlando-4.txt",
+  "text_chars": 24591
+ },
+ {
+  "id": "orangetheory-fitness-orlando",
+  "osm_type": "node",
+  "osm_id": 14089975915,
+  "name": "Orangetheory Fitness",
+  "brand": "Orangetheory Fitness",
+  "city": "Orlando",
+  "lat": 28.4341988,
+  "lon": -81.2563626,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://www.orangetheory.com/en-us/locations/orlando-florida-1509",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://www.orangetheory.com/en-us/locations/orlando-florida-1509",
+    "status": 200,
+    "chars": 20000
+   },
+   {
+    "url": "https://www.orangetheory.com/en-us/memberships",
+    "status": 200,
+    "chars": 4043
+   },
+   {
+    "url": "https://www.orangetheory.com/en-us/cancellation-information",
+    "status": 200,
+    "chars": 2086
+   }
+  ],
+  "text_file": "data/raw/pages/orangetheory-fitness-orlando.txt",
+  "text_chars": 26129
+ },
+ {
+  "id": "hotworx-orlando",
+  "osm_type": "node",
+  "osm_id": 14089983637,
+  "name": "Hotworx",
+  "brand": "Hotworx",
+  "city": "Orlando",
+  "lat": 28.4355328,
+  "lon": -81.256388,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://www.hotworx.net/studio/orlando-lakenona",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://www.hotworx.net/studio/orlando-lakenona",
+    "status": 200,
+    "chars": 6922
+   },
+   {
+    "url": "https://www.hotworx.net/memberships",
+    "status": 200,
+    "chars": 3405
+   }
+  ],
+  "text_file": "data/raw/pages/hotworx-orlando.txt",
+  "text_chars": 10327
+ },
+ {
+  "id": "sasaki-judo-orlando",
+  "osm_type": "node",
+  "osm_id": 14134267808,
+  "name": "Sasaki Judo",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.677933,
+  "lon": -81.3347589,
+  "address": "3385 South US Highway 17/92, Casselberry, FL 32707",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://www.sasakimartialarts.com/",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://www.sasakimartialarts.com/",
+    "status": 200,
+    "chars": 165
+   },
+   {
+    "url": "https://www.sasakimartialarts.com/memberships",
+    "status": 200,
+    "chars": 1015
+   }
+  ],
+  "text_file": "data/raw/pages/sasaki-judo-orlando.txt",
+  "text_chars": 1180
+ },
+ {
+  "id": "devotion-yoga-orlando",
+  "osm_type": "node",
+  "osm_id": 14372807401,
+  "name": "Devotion Yoga",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.5421532,
+  "lon": -81.3718427,
+  "address": "426 East Central Boulevard, 32801",
+  "osm_opening_hours": null,
+  "phone": "+1-855-338-9642",
+  "website": "https://devotion-yoga.com/",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://devotion-yoga.com/",
+    "status": 200,
+    "chars": 2251
+   },
+   {
+    "url": "https://devotion-yoga.com/pages/membership",
+    "status": 200,
+    "chars": 5245
+   }
+  ],
+  "text_file": "data/raw/pages/devotion-yoga-orlando.txt",
+  "text_chars": 7496
+ },
+ {
+  "id": "central-rock-boulder-gym-orlando",
+  "osm_type": "node",
+  "osm_id": 14390752001,
+  "name": "Central Rock Boulder Gym",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.4485971,
+  "lon": -81.4044384,
+  "address": "1766 Sand Lake Road, 32809",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://centralrockgym.com/orlando/",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://centralrockgym.com/orlando/",
+    "status": 200,
+    "chars": 5400
+   },
+   {
+    "url": "https://centralrockgym.com/day-pass/",
+    "status": 200,
+    "chars": 5940
+   },
+   {
+    "url": "https://centralrockgym.com/membership/",
+    "status": 200,
+    "chars": 15404
+   }
+  ],
+  "text_file": "data/raw/pages/central-rock-boulder-gym-orlando.txt",
+  "text_chars": 26744
+ },
+ {
+  "id": "la-fitness-orlando-5",
+  "osm_type": "way",
+  "osm_id": 238143082,
+  "name": "LA Fitness",
+  "brand": "LA Fitness",
+  "city": "Orlando",
+  "lat": 28.4923057,
+  "lon": -81.4607078,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "wellness-center-orlando",
+  "osm_type": "way",
+  "osm_id": 531184542,
+  "name": "Wellness Center",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.5594782,
+  "lon": -81.4015704,
+  "address": "1602 Country Club Drive, Orlando, FL 32804",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "hotworx-orlando-2",
+  "osm_type": "way",
+  "osm_id": 547672491,
+  "name": "Hotworx",
+  "brand": "Hotworx",
+  "city": "Orlando",
+  "lat": 28.5970812,
+  "lon": -81.2185058,
+  "address": "11650 University Boulevard, Orlando, FL 32817",
+  "osm_opening_hours": null,
+  "phone": "+1-407-376-6773",
+  "website": "https://www.hotworx.net/studio/orlando-universityblvd",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.hotworx.net/studio/orlando-universityblvd",
+    "status": 200,
+    "chars": 7144
+   },
+   {
+    "url": "https://www.hotworx.net/memberships",
+    "status": 200,
+    "chars": 3405
+   }
+  ],
+  "text_file": "data/raw/pages/hotworx-orlando-2.txt",
+  "text_chars": 10549
+ },
+ {
+  "id": "race-athletic-center-orlando",
+  "osm_type": "way",
+  "osm_id": 548391007,
+  "name": "Race Athletic Center",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.6117196,
+  "lon": -81.27207,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "crunch-fitness-orlando-2",
+  "osm_type": "way",
+  "osm_id": 784809676,
+  "name": "Crunch Fitness",
+  "brand": "Crunch Fitness",
+  "city": "Orlando",
+  "lat": 28.5681173,
+  "lon": -81.1994487,
+  "address": "12187 East Colonial Drive, Orlando, FL 32826",
+  "osm_opening_hours": "24/7",
+  "phone": "+1-321-332-9704",
+  "website": "https://www.crunch.com/locations/orlando-park",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.crunch.com/locations/orlando-park",
+    "status": 200,
+    "chars": 17492
+   },
+   {
+    "url": "https://www.crunch.com/corporate-memberships",
+    "status": 200,
+    "chars": 4807
+   },
+   {
+    "url": "https://info.crunch.com/healthcare",
+    "status": 200,
+    "chars": 20000
+   }
+  ],
+  "text_file": "data/raw/pages/crunch-fitness-orlando-2.txt",
+  "text_chars": 42299
+ },
+ {
+  "id": "crunch-fitness-orlando-3",
+  "osm_type": "way",
+  "osm_id": 794603349,
+  "name": "Crunch Fitness",
+  "brand": "Crunch Fitness",
+  "city": "Orlando",
+  "lat": 28.6822388,
+  "lon": -81.4168708,
+  "address": "951 North State Road, Altamonte Springs, FL 32714",
+  "osm_opening_hours": "Mo-Th 05:00-23:00, Fr 05:00-22:00, Sa-Su 07:00-19:00",
+  "phone": "+1-407-449-7500",
+  "website": "https://www.crunch.com/locations/altamonte-springs",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.crunch.com/locations/altamonte-springs",
+    "status": 200,
+    "chars": 18563
+   },
+   {
+    "url": "https://www.crunch.com/corporate-memberships",
+    "status": 200,
+    "chars": 4807
+   },
+   {
+    "url": "https://info.crunch.com/healthcare",
+    "status": 200,
+    "chars": 20000
+   }
+  ],
+  "text_file": "data/raw/pages/crunch-fitness-orlando-3.txt",
+  "text_chars": 43370
+ },
+ {
+  "id": "crunch-fitness-orlando-4",
+  "osm_type": "way",
+  "osm_id": 832051562,
+  "name": "Crunch Fitness",
+  "brand": "Crunch Fitness",
+  "city": "Orlando",
+  "lat": 28.4790865,
+  "lon": -81.3323031,
+  "address": "4400 Hoffner Avenue, Orlando, FL 32812",
+  "osm_opening_hours": null,
+  "phone": "+1 407 278 7044",
+  "website": "https://www.crunch.com/locations/belle-isle",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.crunch.com/locations/belle-isle",
+    "status": 200,
+    "chars": 16491
+   },
+   {
+    "url": "https://www.crunch.com/corporate-memberships",
+    "status": 200,
+    "chars": 4807
+   },
+   {
+    "url": "https://info.crunch.com/healthcare",
+    "status": 200,
+    "chars": 20000
+   }
+  ],
+  "text_file": "data/raw/pages/crunch-fitness-orlando-4.txt",
+  "text_chars": 41298
+ },
+ {
+  "id": "esporta-fitness-orlando-2",
+  "osm_type": "way",
+  "osm_id": 870398947,
+  "name": "Esporta Fitness",
+  "brand": "Esporta Fitness",
+  "city": "Orlando",
+  "lat": 28.5424439,
+  "lon": -81.2840816,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "crunch-fitness-orlando-5",
+  "osm_type": "way",
+  "osm_id": 942924204,
+  "name": "Crunch Fitness",
+  "brand": "Crunch Fitness",
+  "city": "Orlando",
+  "lat": 28.5266751,
+  "lon": -81.4616946,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "adele-place-crossfit-gym-orlando",
+  "osm_type": "way",
+  "osm_id": 961795833,
+  "name": "Adele Place Crossfit Gym",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.5562294,
+  "lon": -81.2875637,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "burn-boot-camp-orlando",
+  "osm_type": "way",
+  "osm_id": 1088278385,
+  "name": "Burn Boot Camp",
+  "brand": "Burn Boot Camp",
+  "city": "Orlando",
+  "lat": 28.6720755,
+  "lon": -81.4511868,
+  "address": "528 S Hunt Club Boulevard, Apopka, 32703",
+  "osm_opening_hours": "Mo-Th 05:00-10:30,15:00-19:30; Fr 05:00-10:30,15:00-18:30; Sa 08:15-10:30",
+  "phone": "+1-407-840-0432",
+  "website": "https://burnbootcamp.com/locations/apopka-fl/",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://locations.burnbootcamp.com/locations/apopka-fl/",
+    "status": 200,
+    "chars": 16221
+   }
+  ],
+  "text_file": "data/raw/pages/burn-boot-camp-orlando.txt",
+  "text_chars": 16221
+ },
+ {
+  "id": "planet-fitness-orlando-3",
+  "osm_type": "way",
+  "osm_id": 1299088196,
+  "name": "Planet Fitness",
+  "brand": "Planet Fitness",
+  "city": "Orlando",
+  "lat": 28.6435327,
+  "lon": -81.3209052,
+  "address": "204 Sausalito Boulevard, Casselberry, FL 32707",
+  "osm_opening_hours": "Mo-Th 00:00-00:00; Fr 12:00-21:00; Sa, Su 07:00-19:00",
+  "phone": "+1-407-755-6740",
+  "website": "https://www.planetfitness.com/gyms/casselberry-fl",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.planetfitness.com/gyms/casselberry-fl",
+    "status": "robots_disallowed",
+    "chars": 0
+   }
+  ],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "wellness-center-orlando-2",
+  "osm_type": "way",
+  "osm_id": 1382021287,
+  "name": "Wellness Center",
+  "brand": null,
+  "city": "Orlando",
+  "lat": 28.6107437,
+  "lon": -81.3213863,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "lotus-yoga-and-fitness-daytona-beach",
+  "osm_type": "node",
+  "osm_id": 4733181642,
+  "name": "Lotus Yoga & Fitness",
+  "brand": null,
+  "city": "Daytona Beach",
+  "lat": 29.2852844,
+  "lon": -81.0564743,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "we-are-yoga-daytona-beach",
+  "osm_type": "node",
+  "osm_id": 4733251771,
+  "name": "We are Yoga",
+  "brand": null,
+  "city": "Daytona Beach",
+  "lat": 29.2835363,
+  "lon": -81.0595258,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "golds-gym-daytona-beach",
+  "osm_type": "node",
+  "osm_id": 4733251800,
+  "name": "Gold's Gym",
+  "brand": "Gold's Gym",
+  "city": "Daytona Beach",
+  "lat": 29.2823781,
+  "lon": -81.0658602,
+  "address": "333 Granada Boulevard, Ormond Beach, FL 32174",
+  "osm_opening_hours": "Mo-Fr 05:00-21:00, Sa 07:00-17:00, Su 08:00-17:00",
+  "phone": "+1 386 677 4949",
+  "website": "https://www.goldsgym.com/ormondbeachfl/",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.goldsgym.com/locations/",
+    "status": 200,
+    "chars": 56
+   }
+  ],
+  "text_file": "data/raw/pages/golds-gym-daytona-beach.txt",
+  "text_chars": 56
+ },
+ {
+  "id": "revive-fitness-and-lifestyle-management-daytona-beach",
+  "osm_type": "node",
+  "osm_id": 4733322887,
+  "name": "Revive Fitness & Lifestyle Management",
+  "brand": null,
+  "city": "Daytona Beach",
+  "lat": 29.278439,
+  "lon": -81.0601736,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://revivefitnesslife.com/",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://revivefitnesslife.com/",
+    "status": 200,
+    "chars": 20000
+   }
+  ],
+  "text_file": "data/raw/pages/revive-fitness-and-lifestyle-management-daytona-beach.txt",
+  "text_chars": 20000
+ },
+ {
+  "id": "ormond-beach-ymca-daytona-beach",
+  "osm_type": "node",
+  "osm_id": 4733394336,
+  "name": "Ormond Beach YMCA",
+  "brand": null,
+  "city": "Daytona Beach",
+  "lat": 29.2825989,
+  "lon": -81.0738411,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://vfymca.org/locations/lydecker-family-ymca/",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://vfymca.org/locations/lydecker-family-ymca/",
+    "status": 200,
+    "chars": 3249
+   },
+   {
+    "url": "https://vfymca.org/membership/",
+    "status": 200,
+    "chars": 4737
+   }
+  ],
+  "text_file": "data/raw/pages/ormond-beach-ymca-daytona-beach.txt",
+  "text_chars": 7986
+ },
+ {
+  "id": "renew-yoga-studio-and-boutique-daytona-beach",
+  "osm_type": "node",
+  "osm_id": 8032544205,
+  "name": "Renew Yoga Studio & Boutique",
+  "brand": null,
+  "city": "Daytona Beach",
+  "lat": 29.2095193,
+  "lon": -81.0182822,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "fitness-daytona-beach",
+  "osm_type": "node",
+  "osm_id": 8630133320,
+  "name": "Fitness",
+  "brand": null,
+  "city": "Daytona Beach",
+  "lat": 29.1478766,
+  "lon": -80.9677657,
+  "address": "South Atlantic Avenue, Daytona Beach Shores, FL 32118",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "club-fitness-daytona-beach",
+  "osm_type": "node",
+  "osm_id": 8641452762,
+  "name": "Club Fitness",
+  "brand": "Club Fitness",
+  "city": "Daytona Beach",
+  "lat": 29.172585,
+  "lon": -81.0044582,
+  "address": "2014 South Ridgewood Avenue, South Daytona, 32119",
+  "osm_opening_hours": "Mo-Fr 05:00-22:00, Sa 08:00-20:00, Su 10:00-18:00",
+  "phone": "+1 386 763 9250",
+  "website": "http://daytonafitnessclub.com/",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "http://daytonafitnessclub.com/",
+    "status": 200,
+    "chars": 10787
+   }
+  ],
+  "text_file": "data/raw/pages/club-fitness-daytona-beach.txt",
+  "text_chars": 10787
+ },
+ {
+  "id": "golds-gym-daytona-beach-2",
+  "osm_type": "node",
+  "osm_id": 8857621719,
+  "name": "Gold's Gym",
+  "brand": "Gold's Gym",
+  "city": "Daytona Beach",
+  "lat": 29.1944038,
+  "lon": -81.0682413,
+  "address": "1808 West International Speedway Boulevard #601, Daytona Beach, FL 32114",
+  "osm_opening_hours": "Mo-Fr 05:00-22:00, Sa-Su 07:00-19:00",
+  "phone": "+1 386 281 5959",
+  "website": "https://goldsgym.com/daytona-beach-fl",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://goldsgym.com/daytona-beach-fl",
+    "status": 404,
+    "chars": 0
+   }
+  ],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "kula-yoga-studio-daytona-beach",
+  "osm_type": "node",
+  "osm_id": 9355723933,
+  "name": "Kula Yoga Studio",
+  "brand": null,
+  "city": "Daytona Beach",
+  "lat": 29.1098046,
+  "lon": -81.0318962,
+  "address": "5537 South Williamson Boulevard #753, Port Orange, FL 32128",
+  "osm_opening_hours": "Tu 05:30-20:30, We 05:30-17:00, Th-Fr 05:30-20:30, Sa-Mo 09:00-18:30",
+  "phone": "+1 386 872 3569",
+  "website": "https://www.thepavilionatportorange.com/store/kula_yoga_studio",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.thepavilionatportorange.com/store/kula_yoga_studio",
+    "status": 404,
+    "chars": 0
+   }
+  ],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "anytime-fitness-daytona-beach",
+  "osm_type": "node",
+  "osm_id": 9383718337,
+  "name": "Anytime Fitness",
+  "brand": "Anytime Fitness",
+  "city": "Daytona Beach",
+  "lat": 29.1313551,
+  "lon": -81.0059092,
+  "address": "3761 South Nova Road #E, Port Orange, FL 32129",
+  "osm_opening_hours": "24/7",
+  "phone": "+1 386-243-5640",
+  "website": "https://www.anytimefitness.com/gyms/3296/port-orange-fl-32129/",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.anytimefitness.com/locations/port-orange-florida-3296",
+    "status": 200,
+    "chars": 9683
+   },
+   {
+    "url": "https://www.anytimefitness.com/membership",
+    "status": 200,
+    "chars": 12110
+   },
+   {
+    "url": "https://www.anytimefitness.com/membership-inquiry",
+    "status": 200,
+    "chars": 561
+   }
+  ],
+  "text_file": "data/raw/pages/anytime-fitness-daytona-beach.txt",
+  "text_chars": 22354
+ },
+ {
+  "id": "planet-fitness-daytona-beach",
+  "osm_type": "node",
+  "osm_id": 10538341413,
+  "name": "Planet Fitness",
+  "brand": "Planet Fitness",
+  "city": "Daytona Beach",
+  "lat": 29.1785448,
+  "lon": -81.0270422,
+  "address": null,
+  "osm_opening_hours": null,
+  "phone": "+1-386-253-4300",
+  "website": "https://www.planetfitness.com/gyms/daytona-beach-fl-454",
+  "website_source": "osm",
+  "pages": [
+   {
+    "url": "https://www.planetfitness.com/gyms/daytona-beach-fl-454",
+    "status": "robots_disallowed",
+    "chars": 0
+   }
+  ],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "sharper-edge-fitness-daytona-beach",
+  "osm_type": "node",
+  "osm_id": 11894603108,
+  "name": "Sharper Edge Fitness",
+  "brand": null,
+  "city": "Daytona Beach",
+  "lat": 29.2127498,
+  "lon": -81.0199362,
+  "address": "124 North Beach Street, Daytona Beach, FL 32114",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://www.sharperedgefitness.org/",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://www.sharperedgefitness.org/",
+    "status": 200,
+    "chars": 914
+   },
+   {
+    "url": "https://www.sharperedgefitness.org/membership",
+    "status": 200,
+    "chars": 834
+   }
+  ],
+  "text_file": "data/raw/pages/sharper-edge-fitness-daytona-beach.txt",
+  "text_chars": 1748
+ },
+ {
+  "id": "planet-fitness-daytona-beach-2",
+  "osm_type": "way",
+  "osm_id": 556089325,
+  "name": "Planet Fitness",
+  "brand": "Planet Fitness",
+  "city": "Daytona Beach",
+  "lat": 29.2679711,
+  "lon": -81.0292986,
+  "address": "910 South Atlantic Avenue, Ormond Beach, FL 32176",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://www.planetfitness.com/gyms/ormond-beach-fl/",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://www.planetfitness.com/gyms/ormond-beach-fl/",
+    "status": "robots_disallowed",
+    "chars": 0
+   }
+  ],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "g-fitness-daytona-beach",
+  "osm_type": "way",
+  "osm_id": 697512757,
+  "name": "G Fitness",
+  "brand": null,
+  "city": "Daytona Beach",
+  "lat": 29.1829557,
+  "lon": -81.009275,
+  "address": "333 Beville Road, South Daytona, FL 32119",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "bodez-fitness-daytona-beach",
+  "osm_type": "way",
+  "osm_id": 940170952,
+  "name": "Bodez Fitness",
+  "brand": null,
+  "city": "Daytona Beach",
+  "lat": 29.2700243,
+  "lon": -81.0977705,
+  "address": "1140 West Granada Boulevard, Ormond Beach, FL 32174",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": null,
+  "website_source": null,
+  "pages": [],
+  "text_file": null,
+  "text_chars": 0
+ },
+ {
+  "id": "crossfit-daytona-beach",
+  "osm_type": "way",
+  "osm_id": 1023706749,
+  "name": "CrossFit",
+  "brand": "CrossFit",
+  "city": "Daytona Beach",
+  "lat": 29.1546458,
+  "lon": -80.9954778,
+  "address": "3000 Opportunity Court, South Daytona, FL 32119",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://crossfit-portorange.com/",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://crossfit-portorange.com/",
+    "status": 200,
+    "chars": 481
+   }
+  ],
+  "text_file": "data/raw/pages/crossfit-daytona-beach.txt",
+  "text_chars": 481
+ },
+ {
+  "id": "la-fitness-daytona-beach",
+  "osm_type": "relation",
+  "osm_id": 14692660,
+  "name": "LA Fitness",
+  "brand": "LA Fitness",
+  "city": "Daytona Beach",
+  "lat": 29.1083057,
+  "lon": -81.0238574,
+  "address": "1810 Dunlawton Avenue, Port Orange, 32127",
+  "osm_opening_hours": null,
+  "phone": null,
+  "website": "https://www.lafitness.com/pages/clubhome.aspx?clubid=1067",
+  "website_source": "search",
+  "pages": [
+   {
+    "url": "https://www.lafitness.com/pages/clubhome.aspx?clubid=1067",
+    "status": 200,
+    "chars": 3596
+   },
+   {
+    "url": "https://www.lafitness.com/Pages/MembershipSignUpSearch.aspx",
+    "status": 200,
+    "chars": 20000
+   },
+   {
+    "url": "https://www.lafitness.com/Pages/CorporateSignup.aspx",
+    "status": 200,
+    "chars": 1416
+   }
+  ],
+  "text_file": "data/raw/pages/la-fitness-daytona-beach.txt",
+  "text_chars": 25012
+ }
+]

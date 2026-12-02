@@ -1,0 +1,2167 @@
+{
+ "stats": {
+  "Miami": {
+   "osm_found": 63,
+   "kept": 58,
+   "dropped": {
+    "non-public name": 2,
+    "unnamed": 2,
+    "university/school website": 1
+   }
+  },
+  "Orlando": {
+   "osm_found": 64,
+   "kept": 46,
+   "dropped": {
+    "unnamed": 12,
+    "non-public name": 5,
+    "access=private": 1
+   }
+  },
+  "Daytona Beach": {
+   "osm_found": 25,
+   "kept": 18,
+   "dropped": {
+    "non-public name": 3,
+    "unnamed": 3,
+    "university/school website": 1
+   }
+  }
+ },
+ "gyms": [
+  {
+   "osm_type": "node",
+   "osm_id": 3151932161,
+   "city": "Miami",
+   "lat": 25.8901148,
+   "lon": -80.1618682,
+   "tags": {
+    "addr:city": "North Miami",
+    "addr:housenumber": "1801",
+    "addr:postcode": "33181",
+    "addr:state": "FL",
+    "addr:street": "Northeast 123rd Street",
+    "addr:unit": "200",
+    "brand": "LA Fitness",
+    "brand:wikidata": "Q6457180",
+    "image": "https://images.fitnessintl.com/images/ClubPhoto/502/1.jpg",
+    "leisure": "fitness_centre",
+    "name": "LA Fitness",
+    "opening_hours": "Mo-Th 05:00-23:00; Fr 05:00-22:00; Sa-Su 08:00-19:00",
+    "phone": "+17867181789",
+    "website": "https://www.lafitness.com/Pages/clubhome.aspx?clubid=502"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 4384958755,
+   "city": "Miami",
+   "lat": 25.763778,
+   "lon": -80.2881389,
+   "tags": {
+    "brand": "Fitness First",
+    "brand:wikidata": "Q127120",
+    "leisure": "fitness_centre",
+    "name": "Fitness First"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 5083897122,
+   "city": "Miami",
+   "lat": 25.7751779,
+   "lon": -80.1330325,
+   "tags": {
+    "brand": "Equinox",
+    "brand:wikidata": "Q5384535",
+    "leisure": "fitness_centre",
+    "name": "Equinox"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 5164365321,
+   "city": "Miami",
+   "lat": 25.8503954,
+   "lon": -80.1207065,
+   "tags": {
+    "addr:city": "Miami Beach",
+    "addr:housenumber": "214",
+    "addr:postcode": "33141",
+    "addr:state": "FL",
+    "addr:street": "67th Street",
+    "leisure": "fitness_centre",
+    "name": "Nobe Yoga",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa-Su 09:00-14:00",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:cheque": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+1-305-720-2077",
+    "sport": "yoga",
+    "website": "https://www.nobeyoga.com/"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 5720036979,
+   "city": "Miami",
+   "lat": 25.7790711,
+   "lon": -80.1411048,
+   "tags": {
+    "addr:city": "Miami Beach",
+    "addr:housenumber": "844",
+    "addr:postcode": "33139",
+    "addr:state": "FL",
+    "addr:street": "Alton Road",
+    "description": "Synergy is the oldest and first Yoga Studio in Miami Beach, having served the community for over 20 years with a variety of traditional Yoga styles.",
+    "leisure": "fitness_centre",
+    "level": "2",
+    "name": "Synergy Yoga Center",
+    "opening_hours": "Mo, We 09:15-19:30; Tu, Th 09:15-21:00, Fr 09:15-20:00; Sa 09:15-13:00; Su 09:30-12:30",
+    "payment:american_express": "yes",
+    "payment:discover_card": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+1-305-538-7073",
+    "sport": "yoga",
+    "website": "https://synergyyoga.org"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 6027563591,
+   "city": "Miami",
+   "lat": 25.8920942,
+   "lon": -80.1623293,
+   "tags": {
+    "addr:city": "North Miami",
+    "addr:housenumber": "12583",
+    "addr:postcode": "33181",
+    "addr:state": "FL",
+    "addr:street": "Biscayne Boulevard",
+    "leisure": "fitness_centre",
+    "name": "Yoga Pilates",
+    "sport": "yoga"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 6027891744,
+   "city": "Miami",
+   "lat": 25.8869529,
+   "lon": -80.1301865,
+   "tags": {
+    "addr:city": "Bay Harbor Islands",
+    "addr:housenumber": "1033",
+    "addr:postcode": "33154",
+    "addr:state": "FL",
+    "addr:street": "Kane Concourse",
+    "contact:facebook": "https://www.facebook.com/438803195982402",
+    "contact:instagram": "https://www.instagram.com/tenthirtythreecollective/",
+    "email": "tenthirtythreecollective@gmail.com",
+    "leisure": "fitness_centre",
+    "name": "tenthirtythree",
+    "official_name": "tenthirtythree a wellness collective",
+    "phone": "+1-786-540-2024",
+    "sport": "pilates;contrology",
+    "website": "https://tenthirtythreewellnesscollective.com/"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 6027892097,
+   "city": "Miami",
+   "lat": 25.8869773,
+   "lon": -80.1296935,
+   "tags": {
+    "addr:city": "Bay Harbor Islands",
+    "addr:housenumber": "1015",
+    "addr:postcode": "33154",
+    "addr:state": "FL",
+    "addr:street": "Kane Concourse",
+    "leisure": "fitness_centre",
+    "name": "The Only Studio",
+    "phone": "+1-786-624-9421",
+    "sport": "yoga;barre",
+    "website": "https://www.mindbodyonline.com/explore/locations/the-only-studio"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 6032653682,
+   "city": "Miami",
+   "lat": 25.7656691,
+   "lon": -80.2118396,
+   "tags": {
+    "addr:city": "Miami",
+    "addr:housenumber": "1010",
+    "addr:postcode": "33130",
+    "addr:state": "FL",
+    "addr:street": "Southwest 8th Street",
+    "branch": "Shazam Little Havana",
+    "brand": "CrossFit",
+    "brand:wikidata": "Q2072840",
+    "leisure": "fitness_centre",
+    "name": "CrossFit"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 6082730999,
+   "city": "Miami",
+   "lat": 25.773095,
+   "lon": -80.2203199,
+   "tags": {
+    "addr:city": "Miami",
+    "addr:housenumber": "1524",
+    "addr:postcode": "33135",
+    "addr:state": "FL",
+    "addr:street": "West Flagler Street",
+    "leisure": "fitness_centre",
+    "name": "Thunder Gym",
+    "opening_hours": "Mo-We 07:00-22:00; Th-Fr 07:00-21:00; Sa 08:30-15:00; Su 08:30-14:00",
+    "phone": "+1-305-642-0413",
+    "website": "https://miamithundergym.com"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 6092920228,
+   "city": "Miami",
+   "lat": 25.8655746,
+   "lon": -80.2958679,
+   "tags": {
+    "addr:city": "Hialeah",
+    "addr:housenumber": "630",
+    "addr:postcode": "33012",
+    "addr:state": "FL",
+    "addr:street": "West 49th Street",
+    "brand": "LA Fitness",
+    "brand:wikidata": "Q6457180",
+    "leisure": "fitness_centre",
+    "name": "LA Fitness",
+    "opening_hours": "Mo-Th 05:00-23:00; Fr 05:00-22:00; Sa, Su 08:00-19:00",
+    "ref": "631",
+    "website": "https://www.lafitness.com/Pages/clubhome.aspx?clubid=631"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 6092920237,
+   "city": "Miami",
+   "lat": 25.8654943,
+   "lon": -80.2935878,
+   "tags": {
+    "addr:city": "Hialeah",
+    "addr:housenumber": "502",
+    "addr:postcode": "33012",
+    "addr:state": "FL",
+    "addr:street": "West 49th Street",
+    "brand": "Planet Fitness",
+    "brand:wikidata": "Q7201095",
+    "leisure": "fitness_centre",
+    "name": "Planet Fitness",
+    "opening_hours": "Mo 05:00-24:00; Tu-Th 00:00-24:00; Fr 00:00-21:00; Sa, Su 07:00-21:00",
+    "website": "https://www.planetfitness.com/gyms/hialeah-49th-street-fl/"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 6096702858,
+   "city": "Miami",
+   "lat": 25.8119231,
+   "lon": -80.1944682,
+   "tags": {
+    "addr:city": "Miami",
+    "addr:housenumber": "43",
+    "addr:postcode": "33137",
+    "addr:state": "FL",
+    "addr:street": "Northeast 38th Street",
+    "leisure": "fitness_centre",
+    "name": "AHANA YOGA STUDIO",
+    "phone": "+1-305-456-5339",
+    "sport": "yoga",
+    "website": "https://ahanayoga.com/"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 6096702866,
+   "city": "Miami",
+   "lat": 25.8119289,
+   "lon": -80.1938013,
+   "tags": {
+    "addr:city": "Miami",
+    "addr:housenumber": "89",
+    "addr:postcode": "33137",
+    "addr:state": "FL",
+    "addr:street": "Northeast 38th Street",
+    "brand": "Orangetheory Fitness",
+    "brand:wikidata": "Q25005163",
+    "leisure": "fitness_centre",
+    "name": "Orangetheory Fitness",
+    "phone": "+1 786-667-3757",
+    "ref": "2230"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 6096704986,
+   "city": "Miami",
+   "lat": 25.8122492,
+   "lon": -80.1935777,
+   "tags": {
+    "addr:city": "Miami",
+    "addr:housenumber": "3814",
+    "addr:postcode": "33137",
+    "addr:state": "FL",
+    "addr:street": "Northeast 1st Avenue",
+    "leisure": "fitness_centre",
+    "name": "Rise Nation",
+    "phone": "+1-305-409-7614"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 6264280022,
+   "city": "Miami",
+   "lat": 25.770549,
+   "lon": -80.1891131,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Exhale Miami"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 6407970641,
+   "city": "Miami",
+   "lat": 25.765401,
+   "lon": -80.2255704,
+   "tags": {
+    "addr:housenumber": "1852",
+    "addr:street": "Southwest 8th Street",
+    "leisure": "fitness_centre",
+    "name": "Arena Combat Sports"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 6479592373,
+   "city": "Miami",
+   "lat": 25.8087733,
+   "lon": -80.1909976,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Anatomy"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 6580864187,
+   "city": "Miami",
+   "lat": 25.7746236,
+   "lon": -80.1401076,
+   "tags": {
+    "addr:city": "Miami Beach",
+    "addr:housenumber": "1111",
+    "addr:postcode": "33139",
+    "addr:state": "FL",
+    "addr:street": "5th Street",
+    "brand": "Orangetheory Fitness",
+    "brand:wikidata": "Q25005163",
+    "leisure": "fitness_centre",
+    "name": "Orangetheory Fitness",
+    "phone": "+1 305-695-0085",
+    "ref": "1650"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 7134771526,
+   "city": "Miami",
+   "lat": 25.7896585,
+   "lon": -80.1413836,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "SoBe Fit Body",
+    "sport": "pilates;yoga"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 7195450520,
+   "city": "Miami",
+   "lat": 25.7865461,
+   "lon": -80.1412811,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "World Famous 5th Street Gym"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 8063293342,
+   "city": "Miami",
+   "lat": 25.8127406,
+   "lon": -80.1910272,
+   "tags": {
+    "addr:city": "Miami",
+    "addr:housenumber": "3841",
+    "addr:postcode": "33137",
+    "addr:state": "FL",
+    "addr:street": "Northeast 2nd Avenue",
+    "addr:unit": "103",
+    "leisure": "fitness_centre",
+    "name": "DBC FITNESS",
+    "phone": "+1-786-452-8964"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 8075407951,
+   "city": "Miami",
+   "lat": 25.8141853,
+   "lon": -80.1906799,
+   "tags": {
+    "addr:city": "Miami",
+    "addr:housenumber": "4141",
+    "addr:postcode": "33137",
+    "addr:state": "FL",
+    "addr:street": "Northeast 2nd Avenue",
+    "addr:unit": "203A",
+    "leisure": "fitness_centre",
+    "name": "AVIVA PILATES",
+    "phone": "+1-305-372-4161"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 9002885278,
+   "city": "Miami",
+   "lat": 25.7280256,
+   "lon": -80.2600677,
+   "tags": {
+    "addr:city": "Coral Gables",
+    "addr:housenumber": "237",
+    "addr:postcode": "33133",
+    "addr:state": "FL",
+    "addr:street": "South Dixie Highway",
+    "brand": "Life Time",
+    "brand:wikidata": "Q6545004",
+    "leisure": "fitness_centre",
+    "name": "Life Time",
+    "opening_hours": "12:00-23:59",
+    "phone": "+1-786-437-4388",
+    "website": "https://www.lifetime.life/life-time-locations/fl-coral-gables.html"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 9972092163,
+   "city": "Miami",
+   "lat": 25.7946675,
+   "lon": -80.1956079,
+   "tags": {
+    "addr:city": "Miami",
+    "addr:housenumber": "1911",
+    "addr:postcode": "33136",
+    "addr:state": "FL",
+    "addr:street": "Northwest Miami Court",
+    "leisure": "fitness_centre",
+    "name": "Punch Elite Fitness Miami",
+    "opening_hours": "Mo-Fr 06:30-21:30; Sa 09:00-16:00; Su 10:00-14:00",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:cheque": "yes",
+    "payment:discover_card": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+1-305-381-0325",
+    "website": "https://punchelitefitnessmiami.com"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 10127166229,
+   "city": "Miami",
+   "lat": 25.7709601,
+   "lon": -80.1351678,
+   "tags": {
+    "addr:city": "Miami Beach",
+    "addr:housenumber": "110",
+    "addr:postcode": "33139",
+    "addr:state": "FL",
+    "addr:street": "Washington Avenue",
+    "addr:unit": "CU 8",
+    "leisure": "fitness_centre",
+    "name": "JETSET Pilates",
+    "website": "https://jetsetpilates.com"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 10231489150,
+   "city": "Miami",
+   "lat": 25.7323943,
+   "lon": -80.3299294,
+   "tags": {
+    "brand": "LA Fitness",
+    "brand:wikidata": "Q6457180",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "leisure": "fitness_centre",
+    "name": "LA Fitness",
+    "opening_hours": "Mo-Su 07:00-23:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 10232512926,
+   "city": "Miami",
+   "lat": 25.7658757,
+   "lon": -80.134111,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "The SoBe Life",
+    "sport": "yoga"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 10612824198,
+   "city": "Miami",
+   "lat": 25.7726674,
+   "lon": -80.3310605,
+   "tags": {
+    "brand": "YouFit",
+    "brand:wikidata": "Q16908569",
+    "check_date": "2026-07-11",
+    "leisure": "fitness_centre",
+    "level": "0",
+    "name": "YouFit"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 12025637369,
+   "city": "Miami",
+   "lat": 25.7749065,
+   "lon": -80.1852126,
+   "tags": {
+    "addr:city": "Miami",
+    "addr:postcode": "33131",
+    "addr:state": "FL",
+    "currency:XBT": "yes",
+    "description": "Better Money, Better Bodies. Meet the stronger, faster, and more confident version of yourself. Online and Personal Fitness Training and Mindset Coaching.",
+    "leisure": "fitness_centre",
+    "name": "Proof of Work Fitness",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "payment:cash": "yes",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "phone": "+1-954-418-2545",
+    "sport": "fitness;multi;exercise",
+    "survey:date": "2024-07-01",
+    "website": "https://www.proofofwork.fit/"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 12058198665,
+   "city": "Miami",
+   "lat": 25.7508653,
+   "lon": -80.2610702,
+   "tags": {
+    "addr:city": "Coral Gables",
+    "addr:housenumber": "2300",
+    "addr:postcode": "33134",
+    "addr:state": "FL",
+    "addr:street": "Salzedo Street",
+    "brand": "Orangetheory Fitness",
+    "brand:wikidata": "Q25005163",
+    "leisure": "fitness_centre",
+    "name": "Orangetheory Fitness",
+    "phone": "+1 305-460-6006",
+    "ref": "1078"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 12173836112,
+   "city": "Miami",
+   "lat": 25.765954,
+   "lon": -80.191765,
+   "tags": {
+    "addr:city": "Brickell",
+    "addr:housenumber": "800",
+    "addr:postcode": "33131",
+    "addr:state": "FL",
+    "addr:street": "Brickell Avenue",
+    "addr:unit": "202",
+    "brand": "Orangetheory Fitness",
+    "brand:wikidata": "Q25005163",
+    "leisure": "fitness_centre",
+    "name": "Orangetheory Fitness",
+    "phone": "+1 786-558-4422",
+    "ref": "48497"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 12335925701,
+   "city": "Miami",
+   "lat": 25.8042594,
+   "lon": -80.1953519,
+   "tags": {
+    "addr:housenumber": "2916",
+    "addr:street": "Northwest 29th Street",
+    "leisure": "fitness_centre",
+    "name": "Central Rock Gym",
+    "opening_hours": "Su-Th 14:00-22:00; Fr-Sa 11:00-20:00",
+    "website": "https://centralrockgym.com/wynwood/"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 12335926701,
+   "city": "Miami",
+   "lat": 25.8128398,
+   "lon": -80.2339466,
+   "tags": {
+    "addr:housenumber": "2280",
+    "addr:street": "Northwest 41st Street",
+    "leisure": "fitness_centre",
+    "name": "Velocity Climbing",
+    "opening_hours": "Su-Th 15:00-22:00; Fr-Sa 09:00-20:00",
+    "phone": "+1-786-542-5005",
+    "website": "https://www.velocityclimbing.com/"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 12943723300,
+   "city": "Miami",
+   "lat": 25.8865915,
+   "lon": -80.1307531,
+   "tags": {
+    "addr:city": "Bay Harbor Islands",
+    "addr:housenumber": "1072",
+    "addr:postcode": "33154",
+    "addr:state": "FL",
+    "addr:street": "Kane Concourse",
+    "branch": "Reforming Pilates",
+    "contact:sms": "+1 305-905-7444",
+    "description": "No entry after 10 mins\nGrip Socks Required",
+    "email": "info@reformingpilates.com",
+    "leisure": "fitness_centre",
+    "name": "Reforming Pilates",
+    "sport": "pilates",
+    "website": "https://reformingpilates.com/",
+    "website:booking": "https://reformingpilates.com/bay-harbor-islands/"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 13226575245,
+   "city": "Miami",
+   "lat": 25.7061622,
+   "lon": -80.2863291,
+   "tags": {
+    "addr:city": "South Miami",
+    "addr:housenumber": "5701",
+    "addr:postcode": "33143",
+    "addr:state": "FL",
+    "addr:street": "Sunset Drive",
+    "addr:unit": "134",
+    "brand": "LA Fitness",
+    "brand:wikidata": "Q6457180",
+    "check_date": "2026-03-01",
+    "leisure": "fitness_centre",
+    "level": "0;1;2",
+    "name": "LA Fitness",
+    "note": "entrance on the level above ground",
+    "opening_hours": "Mo-Fr 05:00-22:00; Sa-Su 08:00-19:00",
+    "phone": "+1 305-665-7846",
+    "website": "https://lafitness.com/Pages/clubhome.aspx?clubid=263&South+Miami-Florida+GYM"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 13272287624,
+   "city": "Miami",
+   "lat": 25.8327729,
+   "lon": -80.1889153,
+   "tags": {
+    "addr:city": "Miami",
+    "addr:housenumber": "363",
+    "addr:postcode": "33137",
+    "addr:state": "FL",
+    "addr:street": "Northeast 61st Street",
+    "leisure": "fitness_centre",
+    "name": "BPM Wellness",
+    "phone": "+1-786-953-8967",
+    "website": "https://www.bpm-wellness.com/"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 13454380447,
+   "city": "Miami",
+   "lat": 25.8942333,
+   "lon": -80.1619543,
+   "tags": {
+    "addr:city": "North Miami",
+    "addr:housenumber": "12739",
+    "addr:postcode": "33181",
+    "addr:state": "FL",
+    "addr:street": "Biscayne Boulevard",
+    "leisure": "fitness_centre",
+    "name": "Kung Fu Connection",
+    "phone": "+13058958326",
+    "website": "https://www.kungfuconnection.com/"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 13525456251,
+   "city": "Miami",
+   "lat": 25.7453846,
+   "lon": -80.2572736,
+   "tags": {
+    "addr:housenumber": "111",
+    "leisure": "fitness_centre",
+    "name": "Rumble Boxing",
+    "sport": "boxing"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 13583984801,
+   "city": "Miami",
+   "lat": 25.7504489,
+   "lon": -80.2489138,
+   "tags": {
+    "addr:city": "Miami",
+    "addr:housenumber": "3301",
+    "addr:postcode": "33145",
+    "addr:state": "FL",
+    "addr:street": "Southwest 22nd Street",
+    "brand": "LA Fitness",
+    "brand:wikidata": "Q6457180",
+    "leisure": "fitness_centre",
+    "name": "LA Fitness"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 13596869257,
+   "city": "Miami",
+   "lat": 25.7831906,
+   "lon": -80.3268729,
+   "tags": {
+    "addr:city": "Doral",
+    "addr:housenumber": "8181",
+    "addr:postcode": "33126",
+    "addr:state": "FL",
+    "addr:street": "Northwest 12th Street",
+    "leisure": "fitness_centre",
+    "name": "Amped Fitness",
+    "website": "https://ampedfitness.com/"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 13606526501,
+   "city": "Miami",
+   "lat": 25.7650054,
+   "lon": -80.1940151,
+   "tags": {
+    "addr:city": "Miami",
+    "addr:housenumber": "900",
+    "addr:postcode": "33130",
+    "addr:state": "FL",
+    "addr:street": "South Miami Avenue",
+    "addr:unit": "236",
+    "brand": "LA Fitness",
+    "brand:wikidata": "Q6457180",
+    "leisure": "fitness_centre",
+    "name": "LA Fitness",
+    "opening_hours": "Mo-Fr 05:00-22:00; Sa-Su 08:00-19:00",
+    "phone": "+1-786-718-1750",
+    "website": "https://www.lafitness.com/Pages/clubhome.aspx?clubid=553"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 13686331496,
+   "city": "Miami",
+   "lat": 25.7444315,
+   "lon": -80.260343,
+   "tags": {
+    "addr:city": "Coral Gables",
+    "addr:housenumber": "3009",
+    "addr:postcode": "33134",
+    "addr:state": "FL",
+    "addr:street": "Salzedo Street",
+    "check_date": "2026-03-28",
+    "contact:email": "ignitefitmiami@gmail.com",
+    "contact:facebook": "https://www.facebook.com/ignitefittraining/",
+    "contact:instagram": "https://www.instagram.com/ignitefittraining/",
+    "currency:XBT": "yes",
+    "leisure": "fitness_centre",
+    "name": "Ignite Fit Training",
+    "opening_hours": "Mo-Fr 05:00-21:00; Sa 06:30-16:00",
+    "payment:lightning": "yes",
+    "payment:lightning:operator": "square",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "no",
+    "phone": "+1-786-873-6007",
+    "sport": "fitness",
+    "website": "https://ignitefittraining.com/"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 14051631591,
+   "city": "Miami",
+   "lat": 25.7747561,
+   "lon": -80.1357955,
+   "tags": {
+    "brand": "Stretch Zone",
+    "brand:wikidata": "Q108863105",
+    "leisure": "fitness_centre",
+    "name": "Stretch Zone"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 14051985870,
+   "city": "Miami",
+   "lat": 25.78556,
+   "lon": -80.2197305,
+   "tags": {
+    "addr:city": "Miami",
+    "addr:housenumber": "1440",
+    "addr:postcode": "33125",
+    "addr:state": "FL",
+    "addr:street": "Northwest North River Drive",
+    "addr:unit": "440",
+    "brand": "Planet Fitness",
+    "brand:wikidata": "Q7201095",
+    "leisure": "fitness_centre",
+    "name": "Planet Fitness",
+    "phone": "+13055046980",
+    "website": "https://www.planetfitness.com/gyms/miami-allapattah-fl"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 14052142025,
+   "city": "Miami",
+   "lat": 25.8488351,
+   "lon": -80.2445218,
+   "tags": {
+    "addr:city": "Miami",
+    "addr:housenumber": "7900",
+    "addr:postcode": "33147",
+    "addr:state": "FL",
+    "addr:street": "Northwest 27th Avenue",
+    "addr:unit": "200",
+    "brand": "Planet Fitness",
+    "brand:wikidata": "Q7201095",
+    "leisure": "fitness_centre",
+    "name": "Planet Fitness",
+    "phone": "+13053571685",
+    "website": "https://www.planetfitness.com/gyms/miami-northside-fl"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 14306754680,
+   "city": "Miami",
+   "lat": 25.766059,
+   "lon": -80.1924017,
+   "tags": {
+    "addr:city": "Miami",
+    "addr:housenumber": "96",
+    "addr:postcode": "33131",
+    "addr:state": "FL",
+    "addr:street": "Southeast 8th Street",
+    "email": "brickell@studiothree.com",
+    "leisure": "fitness_centre",
+    "name": "Studio Three Brickell",
+    "website": "https://studiothree.com/studio/brickell/"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 350186367,
+   "city": "Miami",
+   "lat": 25.7774652,
+   "lon": -80.1331672,
+   "tags": {
+    "addr:city": "Miami Beach",
+    "addr:housenumber": "723;715",
+    "addr:postcode": "33139",
+    "addr:state": "FL",
+    "addr:street": "Washington Avenue",
+    "building": "commercial",
+    "leisure": "fitness_centre",
+    "name": "South Beach Boxing",
+    "source": "Bing",
+    "sport": "boxing"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 435234364,
+   "city": "Miami",
+   "lat": 25.8902802,
+   "lon": -80.1800407,
+   "tags": {
+    "addr:city": "North Miami",
+    "addr:housenumber": "900",
+    "addr:postcode": "33161",
+    "addr:state": "FL",
+    "addr:street": "Northeast 125th Street",
+    "brand": "Planet Fitness",
+    "brand:wikidata": "Q7201095",
+    "building": "yes",
+    "height": "13.7",
+    "leisure": "fitness_centre",
+    "name": "Planet Fitness",
+    "opening_hours": "Mo 05:00-24:00; Tu-Th 00:00-24:00; Fr 00:00-21:00; Sa-Su 07:00-21:00",
+    "phone": "+13058849771",
+    "ref:miabldg": "617",
+    "website": "https://www.planetfitness.com/gyms/north-miami-fl"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 435379002,
+   "city": "Miami",
+   "lat": 25.8900599,
+   "lon": -80.1705164,
+   "tags": {
+    "addr:city": "North Miami",
+    "addr:housenumber": "1400",
+    "addr:postcode": "33161",
+    "addr:street": "Northeast 125th Street",
+    "building": "yes",
+    "height": "12.3",
+    "leisure": "fitness_centre",
+    "name": "CrossFit ARMED",
+    "ref:miabldg": "6940",
+    "sport": "crossfit"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 435807592,
+   "city": "Miami",
+   "lat": 25.7662963,
+   "lon": -80.20688,
+   "tags": {
+    "addr:city": "Miami",
+    "addr:housenumber": "775",
+    "addr:postcode": "33130",
+    "addr:state": "FL",
+    "addr:street": "Southwest 8th Street",
+    "brand": "Planet Fitness",
+    "brand:wikidata": "Q7201095",
+    "building": "yes",
+    "height": "11.8",
+    "leisure": "fitness_centre",
+    "name": "Planet Fitness",
+    "phone": "+13058582249",
+    "ref:miabldg": "63089",
+    "website": "https://www.planetfitness.com/gyms/little-havana-fl"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 444351428,
+   "city": "Miami",
+   "lat": 25.7872237,
+   "lon": -80.1921108,
+   "tags": {
+    "addr:city": "Miami",
+    "addr:housenumber": "1311",
+    "addr:postcode": "33132",
+    "addr:street": "Northeast 1st Avenue",
+    "branch": "Downtown Miami",
+    "brand": "CrossFit",
+    "brand:wikidata": "Q2072840",
+    "building": "commercial",
+    "height": "9.6",
+    "leisure": "fitness_centre",
+    "name": "CrossFit",
+    "ref:miaaddr": "7118",
+    "ref:miabldg": "57869"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 736627162,
+   "city": "Miami",
+   "lat": 25.8956678,
+   "lon": -80.1635797,
+   "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "US 1 Fitness"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 1178446536,
+   "city": "Miami",
+   "lat": 25.7918004,
+   "lon": -80.1417592,
+   "tags": {
+    "building:part": "retail",
+    "leisure": "fitness_centre",
+    "name": "Rumble",
+    "sport": "boxing"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 1178550293,
+   "city": "Miami",
+   "lat": 25.7764027,
+   "lon": -80.1328414,
+   "tags": {
+    "addr:city": "Miami Beach",
+    "addr:housenumber": "644",
+    "addr:postcode": "33139",
+    "addr:state": "FL",
+    "addr:street": "Collins Avenue",
+    "building:part": "retail",
+    "leisure": "fitness_centre",
+    "level": "0",
+    "name": "Yoga Lab",
+    "sport": "yoga"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 1180472158,
+   "city": "Miami",
+   "lat": 25.7838156,
+   "lon": -80.1318353,
+   "tags": {
+    "addr:city": "Miami Beach",
+    "addr:housenumber": "1259",
+    "addr:postcode": "33139",
+    "addr:state": "FL",
+    "addr:street": "Washington Avenue",
+    "branch": "South Beach",
+    "brand": "Crunch Fitness",
+    "brand:wikidata": "Q5190093",
+    "building": "yes",
+    "building:part": "yes",
+    "leisure": "fitness_centre",
+    "level": "1",
+    "name": "Crunch Fitness",
+    "opening_hours": "Mo-Th 05:30-23:00; Fr 05:30-22:00; Sa-Su 08:00-21:00",
+    "phone": "+1-305-674-8222",
+    "sport": "fitness",
+    "website": "https://www.crunch.com/locations/south-beach"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 1209768489,
+   "city": "Miami",
+   "lat": 25.813684,
+   "lon": -80.1347211,
+   "tags": {
+    "addr:city": "Miami Beach",
+    "addr:housenumber": "923",
+    "addr:postcode": "33140",
+    "addr:state": "FL",
+    "addr:street": "West 41st Street",
+    "building:part": "yes",
+    "leisure": "fitness_centre",
+    "name": "Prototype Gym",
+    "opening_hours": "24/7",
+    "phone": "+13056193908"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 1297375221,
+   "city": "Miami",
+   "lat": 25.8141075,
+   "lon": -80.1288823,
+   "tags": {
+    "addr:city": "Miami Beach",
+    "addr:housenumber": "465",
+    "addr:postcode": "33140",
+    "addr:state": "FL",
+    "addr:street": "West 41st Street",
+    "building:part": "retail",
+    "leisure": "fitness_centre",
+    "name": "Hiperfit"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 1548363041,
+   "city": "Orlando",
+   "lat": 28.4526169,
+   "lon": -81.4766799,
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "7733",
+    "addr:postcode": "32819",
+    "addr:state": "FL",
+    "addr:street": "Turkey Lake Road",
+    "leisure": "fitness_centre",
+    "name": "CF Fitness - Orlando Dr Phillips",
+    "phone": "+1-407-226-9996",
+    "source:addr:housenumber": "Orange County GIS data"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 2843255960,
+   "city": "Orlando",
+   "lat": 28.5551055,
+   "lon": -81.3467417,
+   "tags": {
+    "brand": "LA Fitness",
+    "brand:wikidata": "Q6457180",
+    "leisure": "fitness_centre",
+    "name": "LA Fitness",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 5323192121,
+   "city": "Orlando",
+   "lat": 28.3966902,
+   "lon": -81.4030333,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Crossfit Taino"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 5446332155,
+   "city": "Orlando",
+   "lat": 28.543736,
+   "lon": -81.5593945,
+   "tags": {
+    "addr:housenumber": "100",
+    "addr:street": "Windermere Road",
+    "description": "Aquatics, health and wellness, group classes.",
+    "leisure": "fitness_centre",
+    "name": "Roper YMCA Fitness",
+    "opening_hours": "Mo-Th 05:00-21:30; Fr 05:00-20:30; Sa 07:00-17:00; Su 13:00-18:00",
+    "phone": "+1-407-656-6430",
+    "website": "https://ymcacentralflorida.com"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 5473310503,
+   "city": "Orlando",
+   "lat": 28.6712741,
+   "lon": -81.3405657,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Nismo's Gym"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 5536645393,
+   "city": "Orlando",
+   "lat": 28.6460752,
+   "lon": -81.3539576,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Legacy Gymnastics Center",
+    "sport": "gymnastics"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 5536645396,
+   "city": "Orlando",
+   "lat": 28.6460664,
+   "lon": -81.3541474,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Box Hit Fitness Forma"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 5733961193,
+   "city": "Orlando",
+   "lat": 28.4259927,
+   "lon": -81.4339622,
+   "tags": {
+    "leisure": "fitness_centre",
+    "level": "0",
+    "name": "Fitness Spa"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 6418280612,
+   "city": "Orlando",
+   "lat": 28.5171972,
+   "lon": -81.4615651,
+   "tags": {
+    "brand": "Planet Fitness",
+    "brand:wikidata": "Q7201095",
+    "leisure": "fitness_centre",
+    "name": "Planet Fitness"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 6468723567,
+   "city": "Orlando",
+   "lat": 28.4658458,
+   "lon": -81.4738491,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Jack LaLanne Physical Fitness Studio"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 6512156973,
+   "city": "Orlando",
+   "lat": 28.4668256,
+   "lon": -81.4708964,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Kalina Health & Fitness"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 6960738569,
+   "city": "Orlando",
+   "lat": 28.5567944,
+   "lon": -81.2025932,
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "815",
+    "addr:postcode": "32828",
+    "addr:state": "FL",
+    "addr:street": "Alafaya Trail",
+    "brand": "LA Fitness",
+    "brand:wikidata": "Q6457180",
+    "internet_access": "wlan",
+    "leisure": "fitness_centre",
+    "name": "LA Fitness",
+    "sport": "swimming;weightlifting;racquetball;basketball;fitness"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 7835750846,
+   "city": "Orlando",
+   "lat": 28.6245639,
+   "lon": -81.3132156,
+   "tags": {
+    "brand": "Esporta Fitness",
+    "brand:wikidata": "Q109354882",
+    "leisure": "fitness_centre",
+    "name": "Esporta Fitness"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 8450963237,
+   "city": "Orlando",
+   "lat": 28.4916587,
+   "lon": -81.5108868,
+   "tags": {
+    "brand": "LA Fitness",
+    "brand:wikidata": "Q6457180",
+    "leisure": "fitness_centre",
+    "name": "LA Fitness",
+    "source:uri": "http://or.occompt.com/recorder/eagleweb/viewDoc.jsp?node=DOC854S17068"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 8693675258,
+   "city": "Orlando",
+   "lat": 28.4689239,
+   "lon": -81.4534348,
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:postcode": "32819",
+    "addr:state": "FL",
+    "addr:street": "International Drive",
+    "leisure": "fitness_centre",
+    "name": "Iron Religion Gym",
+    "opening_hours": "Mo-Th 11:00-20:00, Fr-Sa 10:00-21:00, Su 11:00-19:00",
+    "phone": "+1 407 530 9009"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 8943127711,
+   "city": "Orlando",
+   "lat": 28.5196219,
+   "lon": -81.4645048,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Fitness Center",
+    "opening_hours": "Mo-Fr 13:00-19:00"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 9054969927,
+   "city": "Orlando",
+   "lat": 28.6632472,
+   "lon": -81.3859912,
+   "tags": {
+    "addr:city": "Altamonte Springs",
+    "addr:housenumber": "140",
+    "addr:postcode": "32701",
+    "addr:state": "FL",
+    "addr:street": "Cranes Roost Boulevard",
+    "leisure": "fitness_centre",
+    "name": "YouFit Health Clubs",
+    "phone": "+1-407-571-1748",
+    "website": "https://youfit.com/gym/altamonte-cranes-roost-blvd-7460"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 12288919201,
+   "city": "Orlando",
+   "lat": 28.5127011,
+   "lon": -81.3775594,
+   "tags": {
+    "addr:housenumber": "28",
+    "addr:postcode": "32806",
+    "addr:street": "Michigan Street",
+    "internet_access": "wlan",
+    "leisure": "fitness_centre",
+    "name": "Orlando Brazilian Jiu-Jitsu",
+    "opening_hours": "Mo-Fr 06:30-21:00; Sa 08:30-13:00; Su 09:30-12:00",
+    "phone": "+1-407-694-9727",
+    "website": "https://www.orlandobjj.com/"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 12677519601,
+   "city": "Orlando",
+   "lat": 28.4472614,
+   "lon": -81.3884907,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Power Strength Gym"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 13022495545,
+   "city": "Orlando",
+   "lat": 28.5855228,
+   "lon": -81.3642208,
+   "tags": {
+    "addr:city": "Winter Park",
+    "addr:housenumber": "1152",
+    "addr:postcode": "32789",
+    "addr:state": "FL",
+    "addr:street": "Harmon Avenue",
+    "contact:instagram": "https://www.instagram.com/all_inclusive_crossfit/",
+    "leisure": "fitness_centre",
+    "name": "All Inclusive Crossfit",
+    "sport": "crossfit",
+    "start_date": "2025-05-24"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 13107850992,
+   "city": "Orlando",
+   "lat": 28.4623518,
+   "lon": -81.2740816,
+   "tags": {
+    "brand": "9Round",
+    "brand:wikidata": "Q120122534",
+    "leisure": "fitness_centre",
+    "name": "9Round",
+    "sport": "kickboxing"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 13115425101,
+   "city": "Orlando",
+   "lat": 28.6732478,
+   "lon": -81.4509113,
+   "tags": {
+    "addr:housenumber": "480",
+    "addr:postcode": "32703",
+    "addr:street": "Hunt Club Boulevard",
+    "leisure": "fitness_centre",
+    "name": "Amped Fitness",
+    "opening_hours": "24/7",
+    "phone": "+1-321-972-5989",
+    "website": "https://ampedfitness.com/"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 13585484536,
+   "city": "Orlando",
+   "lat": 28.5226118,
+   "lon": -81.3520666,
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "1700",
+    "addr:postcode": "32806-3202",
+    "addr:state": "FL",
+    "addr:street": "South Bumby Avenue",
+    "check_date": "2026-02-20",
+    "contact:email": "maureen@clarityglobal.org",
+    "contact:instagram": "https://www.instagram.com/ashtangaorlando",
+    "currency:XBT": "yes",
+    "leisure": "fitness_centre",
+    "name": "Ashtanga Orlando",
+    "opening_hours": "Tu,Th 06:15-08:15; Sa 07:00-08:45",
+    "payment:lightning": "yes",
+    "payment:lightning:operator": "square",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "no",
+    "phone": "+1-507-400-0775",
+    "sport": "yoga",
+    "website": "https://ashtangaorlando.square.site"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 13784038785,
+   "city": "Orlando",
+   "lat": 28.4546128,
+   "lon": -81.490384,
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "7506",
+    "addr:postcode": "32819",
+    "addr:state": "FL",
+    "addr:street": "Doctor Phillips Boulevard",
+    "brand": "Crunch Fitness",
+    "brand:wikidata": "Q5190093",
+    "leisure": "fitness_centre",
+    "name": "Crunch Fitness",
+    "phone": "+1-407-309-3950",
+    "sport": "fitness",
+    "website": "https://crunch.com"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 13784053701,
+   "city": "Orlando",
+   "lat": 28.4441045,
+   "lon": -81.4756623,
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "8956",
+    "addr:postcode": "32819",
+    "addr:state": "Fl",
+    "addr:street": "Turkey Lake Road",
+    "addr:unit": "1000",
+    "brand": "Planet Fitness",
+    "brand:wikidata": "Q7201095",
+    "leisure": "fitness_centre",
+    "name": "Planet Fitness",
+    "phone": "+1-407-608-7700"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 13903140040,
+   "city": "Orlando",
+   "lat": 28.5961592,
+   "lon": -81.2837197,
+   "tags": {
+    "brand": "YouFit",
+    "brand:wikidata": "Q16908569",
+    "leisure": "fitness_centre",
+    "name": "YouFit",
+    "opening_hours": "Mo-Th 05:00-23:00; Fr 05:00-22:00; Sa,Su 08:00-19:00"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 13947648608,
+   "city": "Orlando",
+   "lat": 28.5672751,
+   "lon": -81.3274945,
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "4841",
+    "addr:postcode": "32814",
+    "addr:state": "FL",
+    "addr:street": "New Broad Street",
+    "brand": "F45 Training",
+    "brand:wikidata": "Q64390973",
+    "leisure": "fitness_centre",
+    "name": "F45 Training",
+    "short_name": "F45"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 13970326101,
+   "city": "Orlando",
+   "lat": 28.4770154,
+   "lon": -81.2873281,
+   "tags": {
+    "addr:housenumber": "5915",
+    "addr:postcode": "32822",
+    "addr:street": "South Goldenrod Road",
+    "leisure": "fitness_centre",
+    "name": "LA Fitness"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 14089975915,
+   "city": "Orlando",
+   "lat": 28.4341988,
+   "lon": -81.2563626,
+   "tags": {
+    "brand": "Orangetheory Fitness",
+    "brand:wikidata": "Q25005163",
+    "leisure": "fitness_centre",
+    "name": "Orangetheory Fitness"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 14089983637,
+   "city": "Orlando",
+   "lat": 28.4355328,
+   "lon": -81.256388,
+   "tags": {
+    "brand": "Hotworx",
+    "brand:wikidata": "Q115527690",
+    "leisure": "fitness_centre",
+    "name": "Hotworx"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 14134267808,
+   "city": "Orlando",
+   "lat": 28.677933,
+   "lon": -81.3347589,
+   "tags": {
+    "addr:city": "Casselberry",
+    "addr:housenumber": "3385",
+    "addr:postcode": "32707",
+    "addr:state": "FL",
+    "addr:street": "South US Highway 17/92",
+    "leisure": "fitness_centre",
+    "name": "Sasaki Judo"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 14372807401,
+   "city": "Orlando",
+   "lat": 28.5421532,
+   "lon": -81.3718427,
+   "tags": {
+    "addr:housenumber": "426",
+    "addr:postcode": "32801",
+    "addr:street": "East Central Boulevard",
+    "leisure": "fitness_centre",
+    "name": "Devotion Yoga",
+    "phone": "+1-855-338-9642",
+    "website": "https://devotion-yoga.com/"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 14390752001,
+   "city": "Orlando",
+   "lat": 28.4485971,
+   "lon": -81.4044384,
+   "tags": {
+    "addr:housenumber": "1766",
+    "addr:postcode": "32809",
+    "addr:street": "Sand Lake Road",
+    "leisure": "fitness_centre",
+    "name": "Central Rock Boulder Gym"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 238143082,
+   "city": "Orlando",
+   "lat": 28.4923057,
+   "lon": -81.4607078,
+   "tags": {
+    "brand": "LA Fitness",
+    "brand:wikidata": "Q6457180",
+    "building": "commercial",
+    "leisure": "fitness_centre",
+    "name": "LA Fitness"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 531184542,
+   "city": "Orlando",
+   "lat": 28.5594782,
+   "lon": -81.4015704,
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "1602",
+    "addr:postcode": "32804",
+    "addr:state": "FL",
+    "addr:street": "Country Club Drive",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "Wellness Center"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 547672491,
+   "city": "Orlando",
+   "lat": 28.5970812,
+   "lon": -81.2185058,
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "11650",
+    "addr:postcode": "32817",
+    "addr:state": "FL",
+    "addr:street": "University Boulevard",
+    "brand": "Hotworx",
+    "brand:wikidata": "Q115527690",
+    "building": "commercial",
+    "check_date": "2026-09-30",
+    "leisure": "fitness_centre",
+    "name": "Hotworx",
+    "phone": "+1-407-376-6773",
+    "website": "https://www.hotworx.net/studio/orlando-universityblvd"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 548391007,
+   "city": "Orlando",
+   "lat": 28.6117196,
+   "lon": -81.27207,
+   "tags": {
+    "building": "school",
+    "leisure": "fitness_centre",
+    "name": "Race Athletic Center"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 784809676,
+   "city": "Orlando",
+   "lat": 28.5681173,
+   "lon": -81.1994487,
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "12187",
+    "addr:postcode": "32826",
+    "addr:state": "FL",
+    "addr:street": "East Colonial Drive",
+    "branch": "Orlando Park",
+    "brand": "Crunch Fitness",
+    "brand:wikidata": "Q5190093",
+    "building": "yes",
+    "check_date": "2026-01-28",
+    "contact:facebook": "https://www.facebook.com/crunch/",
+    "email": "info@crunchorlandopark.com",
+    "fee": "yes",
+    "leisure": "fitness_centre",
+    "name": "Crunch Fitness",
+    "opening_hours": "24/7",
+    "phone": "+1-321-332-9704",
+    "sport": "swimming;weightlifting;yoga",
+    "website": "https://www.crunch.com/locations/orlando-park"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 794603349,
+   "city": "Orlando",
+   "lat": 28.6822388,
+   "lon": -81.4168708,
+   "tags": {
+    "addr:city": "Altamonte Springs",
+    "addr:housenumber": "951",
+    "addr:postcode": "32714",
+    "addr:state": "FL",
+    "addr:street": "North State Road",
+    "branch": "Altamonte Springs",
+    "brand": "Crunch Fitness",
+    "brand:wikidata": "Q5190093",
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/CrunchAltamonteSprings/",
+    "email": "info@crunchaltamontesprings.com",
+    "fee": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "leisure": "fitness_centre",
+    "name": "Crunch Fitness",
+    "opening_hours": "Mo-Th 05:00-23:00, Fr 05:00-22:00, Sa-Su 07:00-19:00",
+    "phone": "+1-407-449-7500",
+    "website": "https://www.crunch.com/locations/altamonte-springs",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 832051562,
+   "city": "Orlando",
+   "lat": 28.4790865,
+   "lon": -81.3323031,
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "4400",
+    "addr:postcode": "32812",
+    "addr:state": "FL",
+    "addr:street": "Hoffner Avenue",
+    "brand": "Crunch Fitness",
+    "brand:wikidata": "Q5190093",
+    "building": "yes",
+    "building:levels": "2",
+    "leisure": "fitness_centre",
+    "name": "Crunch Fitness",
+    "phone": "+1 407 278 7044",
+    "website": "https://www.crunch.com/locations/belle-isle"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 870398947,
+   "city": "Orlando",
+   "lat": 28.5424439,
+   "lon": -81.2840816,
+   "tags": {
+    "brand": "Esporta Fitness",
+    "brand:wikidata": "Q109354882",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "Esporta Fitness"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 942924204,
+   "city": "Orlando",
+   "lat": 28.5266751,
+   "lon": -81.4616946,
+   "tags": {
+    "brand": "Crunch Fitness",
+    "brand:wikidata": "Q5190093",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "Crunch Fitness"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 961795833,
+   "city": "Orlando",
+   "lat": 28.5562294,
+   "lon": -81.2875637,
+   "tags": {
+    "building": "yes",
+    "layer": "-1",
+    "leisure": "fitness_centre",
+    "name": "Adele Place Crossfit Gym"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 1088278385,
+   "city": "Orlando",
+   "lat": 28.6720755,
+   "lon": -81.4511868,
+   "tags": {
+    "addr:city": "Apopka",
+    "addr:country": "US",
+    "addr:housenumber": "528",
+    "addr:postcode": "32703",
+    "addr:street": "S Hunt Club Boulevard",
+    "brand": "Burn Boot Camp",
+    "brand:wikidata": "Q83375810",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "Burn Boot Camp",
+    "opening_hours": "Mo-Th 05:00-10:30,15:00-19:30; Fr 05:00-10:30,15:00-18:30; Sa 08:15-10:30",
+    "phone": "+1-407-840-0432",
+    "website": "https://burnbootcamp.com/locations/apopka-fl/"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 1299088196,
+   "city": "Orlando",
+   "lat": 28.6435327,
+   "lon": -81.3209052,
+   "tags": {
+    "addr:city": "Casselberry",
+    "addr:housenumber": "204",
+    "addr:postcode": "32707",
+    "addr:state": "FL",
+    "addr:street": "Sausalito Boulevard",
+    "brand": "Planet Fitness",
+    "brand:wikidata": "Q7201095",
+    "building:part": "yes",
+    "leisure": "fitness_centre",
+    "name": "Planet Fitness",
+    "opening_hours": "Mo-Th 00:00-00:00; Fr 12:00-21:00; Sa, Su 07:00-19:00",
+    "phone": "+1-407-755-6740",
+    "website": "https://www.planetfitness.com/gyms/casselberry-fl"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 1382021287,
+   "city": "Orlando",
+   "lat": 28.6107437,
+   "lon": -81.3213863,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Wellness Center"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 4733181642,
+   "city": "Daytona Beach",
+   "lat": 29.2852844,
+   "lon": -81.0564743,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Lotus Yoga & Fitness",
+    "sport": "yoga"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 4733251771,
+   "city": "Daytona Beach",
+   "lat": 29.2835363,
+   "lon": -81.0595258,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "We are Yoga",
+    "sport": "yoga"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 4733251800,
+   "city": "Daytona Beach",
+   "lat": 29.2823781,
+   "lon": -81.0658602,
+   "tags": {
+    "addr:city": "Ormond Beach",
+    "addr:housenumber": "333",
+    "addr:postcode": "32174",
+    "addr:state": "FL",
+    "addr:street": "Granada Boulevard",
+    "brand": "Gold's Gym",
+    "brand:wikidata": "Q1536234",
+    "email": "rkremer@goldsgymfl.com",
+    "leisure": "fitness_centre",
+    "name": "Gold's Gym",
+    "opening_hours": "Mo-Fr 05:00-21:00, Sa 07:00-17:00, Su 08:00-17:00",
+    "phone": "+1 386 677 4949",
+    "website": "https://www.goldsgym.com/ormondbeachfl/"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 4733322887,
+   "city": "Daytona Beach",
+   "lat": 29.278439,
+   "lon": -81.0601736,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Revive Fitness & Lifestyle Management"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 4733394336,
+   "city": "Daytona Beach",
+   "lat": 29.2825989,
+   "lon": -81.0738411,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Ormond Beach YMCA"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 8032544205,
+   "city": "Daytona Beach",
+   "lat": 29.2095193,
+   "lon": -81.0182822,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Renew Yoga Studio & Boutique",
+    "sport": "yoga"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 8630133320,
+   "city": "Daytona Beach",
+   "lat": 29.1478766,
+   "lon": -80.9677657,
+   "tags": {
+    "addr:city": "Daytona Beach Shores",
+    "addr:postcode": "32118",
+    "addr:state": "FL",
+    "addr:street": "South Atlantic Avenue",
+    "leisure": "fitness_centre",
+    "name": "Fitness"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 8641452762,
+   "city": "Daytona Beach",
+   "lat": 29.172585,
+   "lon": -81.0044582,
+   "tags": {
+    "addr:city": "South Daytona",
+    "addr:housenumber": "2014",
+    "addr:postcode": "32119",
+    "addr:street": "South Ridgewood Avenue",
+    "brand": "Club Fitness",
+    "brand:wikidata": "Q123014490",
+    "leisure": "fitness_centre",
+    "name": "Club Fitness",
+    "opening_hours": "Mo-Fr 05:00-22:00, Sa 08:00-20:00, Su 10:00-18:00",
+    "phone": "+1 386 763 9250",
+    "website": "https://daytona.goclubfitness.com/"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 8857621719,
+   "city": "Daytona Beach",
+   "lat": 29.1944038,
+   "lon": -81.0682413,
+   "tags": {
+    "addr:city": "Daytona Beach",
+    "addr:housenumber": "1808",
+    "addr:postcode": "32114",
+    "addr:state": "FL",
+    "addr:street": "West International Speedway Boulevard",
+    "addr:unit": "601",
+    "brand": "Gold's Gym",
+    "brand:wikidata": "Q1536234",
+    "leisure": "fitness_centre",
+    "name": "Gold's Gym",
+    "opening_hours": "Mo-Fr 05:00-22:00, Sa-Su 07:00-19:00",
+    "phone": "+1 386 281 5959",
+    "website": "https://goldsgym.com/daytona-beach-fl"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 9355723933,
+   "city": "Daytona Beach",
+   "lat": 29.1098046,
+   "lon": -81.0318962,
+   "tags": {
+    "addr:city": "Port Orange",
+    "addr:housenumber": "5537",
+    "addr:postcode": "32128",
+    "addr:state": "FL",
+    "addr:street": "South Williamson Boulevard",
+    "addr:unit": "753",
+    "leisure": "fitness_centre",
+    "name": "Kula Yoga Studio",
+    "opening_hours": "Tu 05:30-20:30, We 05:30-17:00, Th-Fr 05:30-20:30, Sa-Mo 09:00-18:30",
+    "phone": "+1 386 872 3569",
+    "sport": "yoga",
+    "website": "https://www.thepavilionatportorange.com/store/kula_yoga_studio"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 9383718337,
+   "city": "Daytona Beach",
+   "lat": 29.1313551,
+   "lon": -81.0059092,
+   "tags": {
+    "addr:city": "Port Orange",
+    "addr:housenumber": "3761",
+    "addr:postcode": "32129",
+    "addr:state": "FL",
+    "addr:street": "South Nova Road",
+    "addr:unit": "E",
+    "branch": "Port Orange",
+    "brand": "Anytime Fitness",
+    "brand:wikidata": "Q4778364",
+    "leisure": "fitness_centre",
+    "name": "Anytime Fitness",
+    "opening_hours": "24/7",
+    "phone": "+1 386-243-5640",
+    "ref": "3296",
+    "website": "https://www.anytimefitness.com/gyms/3296/port-orange-fl-32129/"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 10538341413,
+   "city": "Daytona Beach",
+   "lat": 29.1785448,
+   "lon": -81.0270422,
+   "tags": {
+    "brand": "Planet Fitness",
+    "brand:wikidata": "Q7201095",
+    "leisure": "fitness_centre",
+    "name": "Planet Fitness",
+    "phone": "+1-386-253-4300",
+    "website": "https://www.planetfitness.com/gyms/daytona-beach-fl-454"
+   }
+  },
+  {
+   "osm_type": "node",
+   "osm_id": 11894603108,
+   "city": "Daytona Beach",
+   "lat": 29.2127498,
+   "lon": -81.0199362,
+   "tags": {
+    "addr:city": "Daytona Beach",
+    "addr:housenumber": "124",
+    "addr:postcode": "32114",
+    "addr:state": "FL",
+    "addr:street": "North Beach Street",
+    "leisure": "fitness_centre",
+    "name": "Sharper Edge Fitness"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 556089325,
+   "city": "Daytona Beach",
+   "lat": 29.2679711,
+   "lon": -81.0292986,
+   "tags": {
+    "addr:city": "Ormond Beach",
+    "addr:housenumber": "910",
+    "addr:postcode": "32176",
+    "addr:state": "FL",
+    "addr:street": "South Atlantic Avenue",
+    "brand": "Planet Fitness",
+    "brand:wikidata": "Q7201095",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "Planet Fitness"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 697512757,
+   "city": "Daytona Beach",
+   "lat": 29.1829557,
+   "lon": -81.009275,
+   "tags": {
+    "addr:city": "South Daytona",
+    "addr:housenumber": "333",
+    "addr:postcode": "32119",
+    "addr:state": "FL",
+    "addr:street": "Beville Road",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "G Fitness"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 940170952,
+   "city": "Daytona Beach",
+   "lat": 29.2700243,
+   "lon": -81.0977705,
+   "tags": {
+    "addr:city": "Ormond Beach",
+    "addr:housenumber": "1140",
+    "addr:postcode": "32174",
+    "addr:state": "FL",
+    "addr:street": "West Granada Boulevard",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "Bodez Fitness"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 1023706749,
+   "city": "Daytona Beach",
+   "lat": 29.1546458,
+   "lon": -80.9954778,
+   "tags": {
+    "addr:city": "South Daytona",
+    "addr:housenumber": "3000",
+    "addr:postcode": "32119",
+    "addr:state": "FL",
+    "addr:street": "Opportunity Court",
+    "branch": "Port Orange",
+    "brand": "CrossFit",
+    "brand:wikidata": "Q2072840",
+    "building": "yes",
+    "fee": "yes",
+    "leisure": "fitness_centre",
+    "name": "CrossFit",
+    "website": "https://crossfit-portorange.com/group-training/"
+   }
+  },
+  {
+   "osm_type": "relation",
+   "osm_id": 14692660,
+   "city": "Daytona Beach",
+   "lat": 29.1083057,
+   "lon": -81.0238574,
+   "tags": {
+    "addr:city": "Port Orange",
+    "addr:housenumber": "1810",
+    "addr:postcode": "32127",
+    "addr:street": "Dunlawton Avenue",
+    "brand": "LA Fitness",
+    "brand:wikidata": "Q6457180",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "LA Fitness",
+    "type": "multipolygon"
+   }
+  }
+ ]
+}

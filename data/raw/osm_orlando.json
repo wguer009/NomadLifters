@@ -1,0 +1,951 @@
+{
+ "version": 0.6,
+ "generator": "Overpass API 0.7.62.11 87bfad18",
+ "osm3s": {
+  "timestamp_osm_base": "2026-12-02T06:38:01Z",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+ },
+ "elements": [
+  {
+   "type": "node",
+   "id": 1548363041,
+   "lat": 28.4526169,
+   "lon": -81.4766799,
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "7733",
+    "addr:postcode": "32819",
+    "addr:state": "FL",
+    "addr:street": "Turkey Lake Road",
+    "leisure": "fitness_centre",
+    "name": "CF Fitness - Orlando Dr Phillips",
+    "phone": "+1-407-226-9996",
+    "source:addr:housenumber": "Orange County GIS data"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2843255960,
+   "lat": 28.5551055,
+   "lon": -81.3467417,
+   "tags": {
+    "brand": "LA Fitness",
+    "brand:wikidata": "Q6457180",
+    "leisure": "fitness_centre",
+    "name": "LA Fitness",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5323192121,
+   "lat": 28.3966902,
+   "lon": -81.4030333,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Crossfit Taino"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5446332155,
+   "lat": 28.543736,
+   "lon": -81.5593945,
+   "tags": {
+    "addr:housenumber": "100",
+    "addr:street": "Windermere Road",
+    "description": "Aquatics, health and wellness, group classes.",
+    "leisure": "fitness_centre",
+    "name": "Roper YMCA Fitness",
+    "opening_hours": "Mo-Th 05:00-21:30; Fr 05:00-20:30; Sa 07:00-17:00; Su 13:00-18:00",
+    "phone": "+1-407-656-6430",
+    "website": "https://ymcacentralflorida.com"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5473310503,
+   "lat": 28.6712741,
+   "lon": -81.3405657,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Nismo's Gym"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5536645393,
+   "lat": 28.6460752,
+   "lon": -81.3539576,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Legacy Gymnastics Center",
+    "sport": "gymnastics"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5536645396,
+   "lat": 28.6460664,
+   "lon": -81.3541474,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Box Hit Fitness Forma"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5598465080,
+   "lat": 28.4559459,
+   "lon": -81.2888024,
+   "tags": {
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5686337717,
+   "lat": 28.5685638,
+   "lon": -81.3892655,
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "1837",
+    "addr:postcode": "32804",
+    "addr:state": "FL",
+    "addr:street": "Edgewater Drive",
+    "leisure": "fitness_centre",
+    "name": "College Park Yoga",
+    "phone": "+1-407-999-7871",
+    "sport": "yoga"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5733961193,
+   "lat": 28.4259927,
+   "lon": -81.4339622,
+   "tags": {
+    "leisure": "fitness_centre",
+    "level": "0",
+    "name": "Fitness Spa"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6418280612,
+   "lat": 28.5171972,
+   "lon": -81.4615651,
+   "tags": {
+    "brand": "Planet Fitness",
+    "brand:wikidata": "Q7201095",
+    "leisure": "fitness_centre",
+    "name": "Planet Fitness"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6468723567,
+   "lat": 28.4658458,
+   "lon": -81.4738491,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Jack LaLanne Physical Fitness Studio"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6512156973,
+   "lat": 28.4668256,
+   "lon": -81.4708964,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Kalina Health & Fitness"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6960738569,
+   "lat": 28.5567944,
+   "lon": -81.2025932,
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "815",
+    "addr:postcode": "32828",
+    "addr:state": "FL",
+    "addr:street": "Alafaya Trail",
+    "brand": "LA Fitness",
+    "brand:wikidata": "Q6457180",
+    "internet_access": "wlan",
+    "leisure": "fitness_centre",
+    "name": "LA Fitness",
+    "sport": "swimming;weightlifting;racquetball;basketball;fitness"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7835750846,
+   "lat": 28.6245639,
+   "lon": -81.3132156,
+   "tags": {
+    "brand": "Esporta Fitness",
+    "brand:wikidata": "Q109354882",
+    "leisure": "fitness_centre",
+    "name": "Esporta Fitness"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8450963237,
+   "lat": 28.4916587,
+   "lon": -81.5108868,
+   "tags": {
+    "brand": "LA Fitness",
+    "brand:wikidata": "Q6457180",
+    "leisure": "fitness_centre",
+    "name": "LA Fitness",
+    "source:uri": "http://or.occompt.com/recorder/eagleweb/viewDoc.jsp?node=DOC854S17068"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8693675258,
+   "lat": 28.4689239,
+   "lon": -81.4534348,
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:postcode": "32819",
+    "addr:state": "FL",
+    "addr:street": "International Drive",
+    "leisure": "fitness_centre",
+    "name": "Iron Religion Gym",
+    "opening_hours": "Mo-Th 11:00-20:00, Fr-Sa 10:00-21:00, Su 11:00-19:00",
+    "phone": "+1 407 530 9009"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8943127711,
+   "lat": 28.5196219,
+   "lon": -81.4645048,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Fitness Center",
+    "opening_hours": "Mo-Fr 13:00-19:00"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9054969927,
+   "lat": 28.6632472,
+   "lon": -81.3859912,
+   "tags": {
+    "addr:city": "Altamonte Springs",
+    "addr:housenumber": "140",
+    "addr:postcode": "32701",
+    "addr:state": "FL",
+    "addr:street": "Cranes Roost Boulevard",
+    "leisure": "fitness_centre",
+    "name": "YouFit Health Clubs",
+    "phone": "+1-407-571-1748",
+    "website": "https://youfit.com/gym/altamonte-cranes-roost-blvd-7460"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11009435714,
+   "lat": 28.5559152,
+   "lon": -81.2877178,
+   "tags": {
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12288919201,
+   "lat": 28.5127011,
+   "lon": -81.3775594,
+   "tags": {
+    "addr:housenumber": "28",
+    "addr:postcode": "32806",
+    "addr:street": "Michigan Street",
+    "internet_access": "wlan",
+    "leisure": "fitness_centre",
+    "name": "Orlando Brazilian Jiu-Jitsu",
+    "opening_hours": "Mo-Fr 06:30-21:00; Sa 08:30-13:00; Su 09:30-12:00",
+    "phone": "+1-407-694-9727",
+    "website": "https://www.orlandobjj.com/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12551274267,
+   "lat": 28.4244735,
+   "lon": -81.4649493,
+   "tags": {
+    "charge": "10 USD/day;15 USD/stay",
+    "fee": "yes",
+    "leisure": "fitness_centre",
+    "level": "0",
+    "opening_hours": "24/7",
+    "website": "https://spaatrosencentre.com/fitness-center/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12557331917,
+   "lat": 28.4298082,
+   "lon": -81.4715111,
+   "tags": {
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12677519601,
+   "lat": 28.4472614,
+   "lon": -81.3884907,
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Power Strength Gym"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13022495545,
+   "lat": 28.5855228,
+   "lon": -81.3642208,
+   "tags": {
+    "addr:city": "Winter Park",
+    "addr:housenumber": "1152",
+    "addr:postcode": "32789",
+    "addr:state": "FL",
+    "addr:street": "Harmon Avenue",
+    "contact:instagram": "https://www.instagram.com/all_inclusive_crossfit/",
+    "leisure": "fitness_centre",
+    "name": "All Inclusive Crossfit",
+    "sport": "crossfit",
+    "start_date": "2025-05-24"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13107850992,
+   "lat": 28.4623518,
+   "lon": -81.2740816,
+   "tags": {
+    "brand": "9Round",
+    "brand:wikidata": "Q120122534",
+    "leisure": "fitness_centre",
+    "name": "9Round",
+    "sport": "kickboxing"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13115425101,
+   "lat": 28.6732478,
+   "lon": -81.4509113,
+   "tags": {
+    "addr:housenumber": "480",
+    "addr:postcode": "32703",
+    "addr:street": "Hunt Club Boulevard",
+    "leisure": "fitness_centre",
+    "name": "Amped Fitness",
+    "opening_hours": "24/7",
+    "phone": "+1-321-972-5989",
+    "website": "https://ampedfitness.com/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13273276214,
+   "lat": 28.396991,
+   "lon": -81.4552526,
+   "tags": {
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13585484536,
+   "lat": 28.5226118,
+   "lon": -81.3520666,
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "1700",
+    "addr:postcode": "32806-3202",
+    "addr:state": "FL",
+    "addr:street": "South Bumby Avenue",
+    "check_date": "2026-02-20",
+    "contact:email": "maureen@clarityglobal.org",
+    "contact:instagram": "https://www.instagram.com/ashtangaorlando",
+    "currency:XBT": "yes",
+    "leisure": "fitness_centre",
+    "name": "Ashtanga Orlando",
+    "opening_hours": "Tu,Th 06:15-08:15; Sa 07:00-08:45",
+    "payment:lightning": "yes",
+    "payment:lightning:operator": "square",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "no",
+    "phone": "+1-507-400-0775",
+    "sport": "yoga",
+    "website": "https://ashtangaorlando.square.site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13784038785,
+   "lat": 28.4546128,
+   "lon": -81.490384,
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "7506",
+    "addr:postcode": "32819",
+    "addr:state": "FL",
+    "addr:street": "Doctor Phillips Boulevard",
+    "brand": "Crunch Fitness",
+    "brand:wikidata": "Q5190093",
+    "leisure": "fitness_centre",
+    "name": "Crunch Fitness",
+    "phone": "+1-407-309-3950",
+    "sport": "fitness",
+    "website": "https://crunch.com"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13784053701,
+   "lat": 28.4441045,
+   "lon": -81.4756623,
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "8956",
+    "addr:postcode": "32819",
+    "addr:state": "Fl",
+    "addr:street": "Turkey Lake Road",
+    "addr:unit": "1000",
+    "brand": "Planet Fitness",
+    "brand:wikidata": "Q7201095",
+    "leisure": "fitness_centre",
+    "name": "Planet Fitness",
+    "phone": "+1-407-608-7700"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13903140040,
+   "lat": 28.5961592,
+   "lon": -81.2837197,
+   "tags": {
+    "brand": "YouFit",
+    "brand:wikidata": "Q16908569",
+    "leisure": "fitness_centre",
+    "name": "YouFit",
+    "opening_hours": "Mo-Th 05:00-23:00; Fr 05:00-22:00; Sa,Su 08:00-19:00"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13947648608,
+   "lat": 28.5672751,
+   "lon": -81.3274945,
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "4841",
+    "addr:postcode": "32814",
+    "addr:state": "FL",
+    "addr:street": "New Broad Street",
+    "brand": "F45 Training",
+    "brand:wikidata": "Q64390973",
+    "leisure": "fitness_centre",
+    "name": "F45 Training",
+    "short_name": "F45"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13970326101,
+   "lat": 28.4770154,
+   "lon": -81.2873281,
+   "tags": {
+    "addr:housenumber": "5915",
+    "addr:postcode": "32822",
+    "addr:street": "South Goldenrod Road",
+    "leisure": "fitness_centre",
+    "name": "LA Fitness"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14005436009,
+   "lat": 28.5119237,
+   "lon": -81.4689915,
+   "tags": {
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14089975915,
+   "lat": 28.4341988,
+   "lon": -81.2563626,
+   "tags": {
+    "brand": "Orangetheory Fitness",
+    "brand:wikidata": "Q25005163",
+    "leisure": "fitness_centre",
+    "name": "Orangetheory Fitness"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14089983637,
+   "lat": 28.4355328,
+   "lon": -81.256388,
+   "tags": {
+    "brand": "Hotworx",
+    "brand:wikidata": "Q115527690",
+    "leisure": "fitness_centre",
+    "name": "Hotworx"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14134267808,
+   "lat": 28.677933,
+   "lon": -81.3347589,
+   "tags": {
+    "addr:city": "Casselberry",
+    "addr:housenumber": "3385",
+    "addr:postcode": "32707",
+    "addr:state": "FL",
+    "addr:street": "South US Highway 17/92",
+    "leisure": "fitness_centre",
+    "name": "Sasaki Judo"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14174387153,
+   "lat": 28.5585136,
+   "lon": -81.2010808,
+   "tags": {
+    "access": "private",
+    "leisure": "fitness_centre",
+    "noname": "yes",
+    "opening_hours": "24/7",
+    "private": "residents",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14246160675,
+   "lat": 28.4309256,
+   "lon": -81.2583515,
+   "tags": {
+    "access": "private",
+    "check_date": "2026-10-03",
+    "leisure": "fitness_centre",
+    "name": "Nona Park Village Fitness Center",
+    "opening_hours": "24/7",
+    "website": "https://www.nonaparkvillageapts.com/amenities"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14372807401,
+   "lat": 28.5421532,
+   "lon": -81.3718427,
+   "tags": {
+    "addr:housenumber": "426",
+    "addr:postcode": "32801",
+    "addr:street": "East Central Boulevard",
+    "leisure": "fitness_centre",
+    "name": "Devotion Yoga",
+    "phone": "+1-855-338-9642",
+    "website": "https://devotion-yoga.com/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14390752001,
+   "lat": 28.4485971,
+   "lon": -81.4044384,
+   "tags": {
+    "addr:housenumber": "1766",
+    "addr:postcode": "32809",
+    "addr:street": "Sand Lake Road",
+    "leisure": "fitness_centre",
+    "name": "Central Rock Boulder Gym"
+   }
+  },
+  {
+   "type": "way",
+   "id": 130422362,
+   "center": {
+    "lat": 28.4015046,
+    "lon": -81.4733289
+   },
+   "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "type": "way",
+   "id": 238143082,
+   "center": {
+    "lat": 28.4923057,
+    "lon": -81.4607078
+   },
+   "tags": {
+    "brand": "LA Fitness",
+    "brand:wikidata": "Q6457180",
+    "building": "commercial",
+    "leisure": "fitness_centre",
+    "name": "LA Fitness"
+   }
+  },
+  {
+   "type": "way",
+   "id": 531184542,
+   "center": {
+    "lat": 28.5594782,
+    "lon": -81.4015704
+   },
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "1602",
+    "addr:postcode": "32804",
+    "addr:state": "FL",
+    "addr:street": "Country Club Drive",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "Wellness Center"
+   }
+  },
+  {
+   "type": "way",
+   "id": 538094861,
+   "center": {
+    "lat": 28.593176,
+    "lon": -81.3464818
+   },
+   "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "Harold and Ted Alfond Sports Center"
+   }
+  },
+  {
+   "type": "way",
+   "id": 541064883,
+   "center": {
+    "lat": 28.5882853,
+    "lon": -81.3913531
+   },
+   "tags": {
+    "building": "school",
+    "leisure": "fitness_centre",
+    "name": "Bishop Moore Gymnasium"
+   }
+  },
+  {
+   "type": "way",
+   "id": 547672491,
+   "center": {
+    "lat": 28.5970812,
+    "lon": -81.2185058
+   },
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "11650",
+    "addr:postcode": "32817",
+    "addr:state": "FL",
+    "addr:street": "University Boulevard",
+    "brand": "Hotworx",
+    "brand:wikidata": "Q115527690",
+    "building": "commercial",
+    "check_date": "2026-09-30",
+    "leisure": "fitness_centre",
+    "name": "Hotworx",
+    "phone": "+1-407-376-6773",
+    "website": "https://www.hotworx.net/studio/orlando-universityblvd"
+   }
+  },
+  {
+   "type": "way",
+   "id": 548391007,
+   "center": {
+    "lat": 28.6117196,
+    "lon": -81.27207
+   },
+   "tags": {
+    "building": "school",
+    "leisure": "fitness_centre",
+    "name": "Race Athletic Center"
+   }
+  },
+  {
+   "type": "way",
+   "id": 647601773,
+   "center": {
+    "lat": 28.5747241,
+    "lon": -81.3733362
+   },
+   "tags": {
+    "addr:housenumber": "2520",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "Florida Hospital Health Village Fitness Center"
+   }
+  },
+  {
+   "type": "way",
+   "id": 722071705,
+   "center": {
+    "lat": 28.6417482,
+    "lon": -81.3271459
+   },
+   "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "type": "way",
+   "id": 734702799,
+   "center": {
+    "lat": 28.4994087,
+    "lon": -81.4406157
+   },
+   "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "type": "way",
+   "id": 784809676,
+   "center": {
+    "lat": 28.5681173,
+    "lon": -81.1994487
+   },
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "12187",
+    "addr:postcode": "32826",
+    "addr:state": "FL",
+    "addr:street": "East Colonial Drive",
+    "branch": "Orlando Park",
+    "brand": "Crunch Fitness",
+    "brand:wikidata": "Q5190093",
+    "building": "yes",
+    "check_date": "2026-01-28",
+    "contact:facebook": "https://www.facebook.com/crunch/",
+    "email": "info@crunchorlandopark.com",
+    "fee": "yes",
+    "leisure": "fitness_centre",
+    "name": "Crunch Fitness",
+    "opening_hours": "24/7",
+    "phone": "+1-321-332-9704",
+    "sport": "swimming;weightlifting;yoga",
+    "website": "https://www.crunch.com/locations/orlando-park"
+   }
+  },
+  {
+   "type": "way",
+   "id": 794603349,
+   "center": {
+    "lat": 28.6822388,
+    "lon": -81.4168708
+   },
+   "tags": {
+    "addr:city": "Altamonte Springs",
+    "addr:housenumber": "951",
+    "addr:postcode": "32714",
+    "addr:state": "FL",
+    "addr:street": "North State Road",
+    "branch": "Altamonte Springs",
+    "brand": "Crunch Fitness",
+    "brand:wikidata": "Q5190093",
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/CrunchAltamonteSprings/",
+    "email": "info@crunchaltamontesprings.com",
+    "fee": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "leisure": "fitness_centre",
+    "name": "Crunch Fitness",
+    "opening_hours": "Mo-Th 05:00-23:00, Fr 05:00-22:00, Sa-Su 07:00-19:00",
+    "phone": "+1-407-449-7500",
+    "website": "https://www.crunch.com/locations/altamonte-springs",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "way",
+   "id": 832051562,
+   "center": {
+    "lat": 28.4790865,
+    "lon": -81.3323031
+   },
+   "tags": {
+    "addr:city": "Orlando",
+    "addr:housenumber": "4400",
+    "addr:postcode": "32812",
+    "addr:state": "FL",
+    "addr:street": "Hoffner Avenue",
+    "brand": "Crunch Fitness",
+    "brand:wikidata": "Q5190093",
+    "building": "yes",
+    "building:levels": "2",
+    "leisure": "fitness_centre",
+    "name": "Crunch Fitness",
+    "phone": "+1 407 278 7044",
+    "website": "https://www.crunch.com/locations/belle-isle"
+   }
+  },
+  {
+   "type": "way",
+   "id": 870398947,
+   "center": {
+    "lat": 28.5424439,
+    "lon": -81.2840816
+   },
+   "tags": {
+    "brand": "Esporta Fitness",
+    "brand:wikidata": "Q109354882",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "Esporta Fitness"
+   }
+  },
+  {
+   "type": "way",
+   "id": 942924204,
+   "center": {
+    "lat": 28.5266751,
+    "lon": -81.4616946
+   },
+   "tags": {
+    "brand": "Crunch Fitness",
+    "brand:wikidata": "Q5190093",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "Crunch Fitness"
+   }
+  },
+  {
+   "type": "way",
+   "id": 961795833,
+   "center": {
+    "lat": 28.5562294,
+    "lon": -81.2875637
+   },
+   "tags": {
+    "building": "yes",
+    "layer": "-1",
+    "leisure": "fitness_centre",
+    "name": "Adele Place Crossfit Gym"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1018554698,
+   "center": {
+    "lat": 28.6037043,
+    "lon": -81.2887925
+   },
+   "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1088278385,
+   "center": {
+    "lat": 28.6720755,
+    "lon": -81.4511868
+   },
+   "tags": {
+    "addr:city": "Apopka",
+    "addr:country": "US",
+    "addr:housenumber": "528",
+    "addr:postcode": "32703",
+    "addr:street": "S Hunt Club Boulevard",
+    "brand": "Burn Boot Camp",
+    "brand:wikidata": "Q83375810",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "Burn Boot Camp",
+    "opening_hours": "Mo-Th 05:00-10:30,15:00-19:30; Fr 05:00-10:30,15:00-18:30; Sa 08:15-10:30",
+    "phone": "+1-407-840-0432",
+    "website": "https://burnbootcamp.com/locations/apopka-fl/"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1155814968,
+   "center": {
+    "lat": 28.6025147,
+    "lon": -81.3502046
+   },
+   "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "Saint Margaret Mary Gym"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1299088196,
+   "center": {
+    "lat": 28.6435327,
+    "lon": -81.3209052
+   },
+   "tags": {
+    "addr:city": "Casselberry",
+    "addr:housenumber": "204",
+    "addr:postcode": "32707",
+    "addr:state": "FL",
+    "addr:street": "Sausalito Boulevard",
+    "brand": "Planet Fitness",
+    "brand:wikidata": "Q7201095",
+    "building:part": "yes",
+    "leisure": "fitness_centre",
+    "name": "Planet Fitness",
+    "opening_hours": "Mo-Th 00:00-00:00; Fr 12:00-21:00; Sa, Su 07:00-19:00",
+    "phone": "+1-407-755-6740",
+    "website": "https://www.planetfitness.com/gyms/casselberry-fl"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1356793000,
+   "center": {
+    "lat": 28.4323343,
+    "lon": -81.4735108
+   },
+   "tags": {
+    "building": "yes",
+    "image": "https://image-tc.galaxy.tf/wijpeg-cllq2ipcdhxs17rtqaopife0l/fitness-center-1-opt.jpg",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1382021287,
+   "center": {
+    "lat": 28.6107437,
+    "lon": -81.3213863
+   },
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Wellness Center"
+   }
+  }
+ ],
+ "nomadlifters_radius_m": 18000
+}

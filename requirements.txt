@@ -1,4 +1,5 @@
 # Installed automatically by Netlify at build time (repo root). Nothing here runs in the browser.
 nltk==3.9.1
+click  # spaCy CLI dependency sometimes missing with newer typer
 spacy==3.8.7
 en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
