@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resources — Nomad Lifters</title>
+  <meta name="description" content="Every document, library and data source Nomad Lifters relies on: NLTK, spaCy, Pyodide, Netlify, OpenStreetMap and Claude Code.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">NL</span>
+        <span class="brand-name">Nomad Lifters</span>
+      </a>
+      <nav aria-label="Main">
+        <a class="nav-link" href="index.html">Find a gym</a>
+      </nav>
+    </div>
+    <div class="wrap">
+      <p class="tagline">Find a gym you can walk into today — day passes, hours and amenities for travelers who lift.</p>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <h1>Resources</h1>
+    <p class="muted">Every link this project relies on, grouped by what it's used for.</p>
+
+    <section class="res-group" aria-labelledby="r-nltk">
+      <h2 id="r-nltk">NLTK <span class="badge badge-nltk">NLTK</span></h2>
+      <ul class="res-list">
+        <li><a href="https://www.nltk.org/">nltk.org</a><p>Natural Language Toolkit home and documentation.</p></li>
+        <li><a href="https://www.nltk.org/api/nltk.tokenize.html">nltk.tokenize</a><p>Word and sentence tokenizers used for vibe words and price mentions.</p></li>
+        <li><a href="https://www.nltk.org/howto/collocations.html">Collocations how-to</a><p>BigramCollocationFinder behind the “key phrases”.</p></li>
+        <li><a href="https://www.nltk.org/howto/sentiment.html">Sentiment analysis / VADER</a><p>VADER scores the tone of each gym's website copy.</p></li>
+        <li><a href="https://www.nltk.org/data.html">Installing NLTK data</a><p>How stopwords and the VADER lexicon are vendored so builds never download.</p></li>
+      </ul>
+    </section>
+
+    <section class="res-group" aria-labelledby="r-spacy">
+      <h2 id="r-spacy">spaCy <span class="badge badge-spacy">spaCy</span></h2>
+      <ul class="res-list">
+        <li><a href="https://spacy.io/">spacy.io</a><p>Industrial-strength NLP library used at build time.</p></li>
+        <li><a href="https://spacy.io/usage/linguistic-features">Linguistic features</a><p>Named entities (MONEY, TIME), noun chunks and dependency parses.</p></li>
+        <li><a href="https://spacy.io/usage/rule-based-matching">Rule-based matching &amp; EntityRuler</a><p>Phrase patterns for amenities and pass types (day pass, drop-in, guest pass).</p></li>
+        <li><a href="https://spacy.io/models/en#en_core_web_sm">en_core_web_sm model</a><p>The small English pipeline installed on Netlify.</p></li>
+      </ul>
+    </section>
+
+    <section class="res-group" aria-labelledby="r-pyodide">
+      <h2 id="r-pyodide">Pyodide (NLTK in the browser)</h2>
+      <ul class="res-list">
+        <li><a href="https://pyodide.org/">pyodide.org</a><p>CPython compiled to WebAssembly; runs the live “Check any gym” box.</p></li>
+        <li><a href="https://pyodide.org/en/stable/usage/packages-in-pyodide.html">Packages built in Pyodide</a><p>Confirms NLTK is available (spaCy is not).</p></li>
+      </ul>
+    </section>
+
+    <section class="res-group" aria-labelledby="r-netlify">
+      <h2 id="r-netlify">Netlify</h2>
+      <ul class="res-list">
+        <li><a href="https://docs.netlify.com/configure-builds/file-based-configuration/">File-based configuration (netlify.toml)</a><p>Build command, publish directory and environment.</p></li>
+        <li><a href="https://docs.netlify.com/configure-builds/manage-dependencies/#python">Python dependencies</a><p>How the build image installs requirements.txt and picks the Python version.</p></li>
+      </ul>
+    </section>
+
+    <section class="res-group" aria-labelledby="r-osm">
+      <h2 id="r-osm">OpenStreetMap <span class="badge badge-osm">OpenStreetMap</span></h2>
+      <ul class="res-list">
+        <li><a href="https://wiki.openstreetmap.org/wiki/Overpass_API">Overpass API</a><p>Query service used to list gyms in each city.</p></li>
+        <li><a href="https://wiki.openstreetmap.org/wiki/Tag:leisure%3Dfitness_centre">leisure=fitness_centre</a><p>The OSM tag that defines a gym.</p></li>
+        <li><a href="https://www.openstreetmap.org/copyright">Copyright &amp; ODbL license</a><p>Attribution rules for the map data we use.</p></li>
+      </ul>
+    </section>
+
+    <section class="res-group" aria-labelledby="r-claude">
+      <h2 id="r-claude">Claude Code &amp; the agent team</h2>
+      <ul class="res-list">
+        <li><a href="https://code.claude.com/docs/en/sub-agents">Claude Code sub-agents</a><p>How the 13 specialist agents are defined.</p></li>
+        <li><a href="https://code.claude.com/docs/en/skills">Claude Code skills</a><p>Shared skills the agents load (contract, accessibility, NLP recipes).</p></li>
+        <li><a href="https://claude.ai/artifact/K55JqCeSxXULMmzki6yv73">Step-by-step build guide</a><p>Walkthrough of building Nomad Lifters with an agent team.</p></li>
+        <li><a href="https://claude.ai/artifact/NTCut33EUofio3qY7ZNCXQ">Agent assignment guide</a><p>Which agent owns which file, and the skills each one uses.</p></li>
+      </ul>
+    </section>
+
+    <section class="res-group" aria-labelledby="r-web">
+      <h2 id="r-web">Project &amp; web platform</h2>
+      <ul class="res-list">
+        <li><a href="https://github.com/wguer009/NomadLifters">GitHub repository</a><p>Source code, data snapshot, tests and evaluation reports.</p></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API">MDN Geolocation API</a><p>Powers the “Near me” button; your location never leaves your device.</p></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Gym data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL) + text from each gym's own website.</p>
+      <p>
+        <a href="https://github.com/wguer009/NomadLifters">GitHub</a>
+        <span aria-hidden="true">·</span>
+        <a href="resources.html" aria-current="page">Resources</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

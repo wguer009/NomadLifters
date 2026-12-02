@@ -1,0 +1,639 @@
+[
+ {
+  "id": "sample-mia-1",
+  "name": "Sample Iron Bay Strength",
+  "city": "Miami",
+  "lat": 25.7617,
+  "lon": -80.1918,
+  "address": "100 Example Ave, Miami, FL",
+  "website": "https://example.com/iron-bay",
+  "phone": "+1 305 555 0101",
+  "osm_hours": "Mo-Fr 05:00-23:00; Sa-Su 07:00-20:00",
+  "text_chars": 4200,
+  "nltk": {
+   "vibe_words": [
+    [
+     "racks",
+     9
+    ],
+    [
+     "platforms",
+     6
+    ],
+    [
+     "strength",
+     6
+    ],
+    [
+     "coaching",
+     4
+    ],
+    [
+     "community",
+     3
+    ]
+   ],
+   "key_phrases": [
+    "squat racks",
+    "deadlift platforms",
+    "day pass"
+   ],
+   "tone": {
+    "compound": 0.82,
+    "label": "positive"
+   },
+   "style_tags": [
+    "powerlifting"
+   ]
+  },
+  "spacy": {
+   "day_pass": {
+    "price": 20,
+    "currency": "USD",
+    "pass_type": "day pass",
+    "evidence": "Day passes are $20 and include full access to racks and platforms."
+   },
+   "prices": [
+    {
+     "amount": 20,
+     "context": "Day passes are $20",
+     "kind": "day pass"
+    },
+    {
+     "amount": 89,
+     "context": "$89 per month",
+     "kind": "recurring"
+    }
+   ],
+   "pass_types": [
+    "day pass",
+    "membership"
+   ],
+   "no_day_pass": false,
+   "amenities": [
+    "squat racks",
+    "free weights",
+    "showers",
+    "lockers",
+    "chalk"
+   ],
+   "hours_text": [],
+   "is_24h": false,
+   "noun_phrases": [
+    "calibrated plates",
+    "competition benches"
+   ],
+   "entity_counts": {
+    "MONEY": 2,
+    "TIME": 0
+   }
+  }
+ },
+ {
+  "id": "sample-mia-2",
+  "name": "Sample Brickell Fit Club",
+  "city": "Miami",
+  "lat": 25.765,
+  "lon": -80.1936,
+  "address": "200 Example St, Miami, FL",
+  "website": "https://example.com/brickell-fit",
+  "phone": "+1 305 555 0102",
+  "osm_hours": "",
+  "text_chars": 6100,
+  "nltk": {
+   "vibe_words": [
+    [
+     "classes",
+     8
+    ],
+    [
+     "spa",
+     5
+    ],
+    [
+     "luxury",
+     4
+    ],
+    [
+     "towel",
+     3
+    ],
+    [
+     "recovery",
+     3
+    ]
+   ],
+   "key_phrases": [
+    "towel service",
+    "recovery lounge"
+   ],
+   "tone": {
+    "compound": 0.91,
+    "label": "positive"
+   },
+   "style_tags": [
+    "boutique"
+   ]
+  },
+  "spacy": {
+   "day_pass": {
+    "price": 35,
+    "currency": "USD",
+    "pass_type": "guest pass",
+    "evidence": "Guest passes are available for $35 per visit."
+   },
+   "prices": [
+    {
+     "amount": 35,
+     "context": "Guest passes are available for $35",
+     "kind": "day pass"
+    },
+    {
+     "amount": 199,
+     "context": "$199 a month",
+     "kind": "recurring"
+    }
+   ],
+   "pass_types": [
+    "guest pass"
+   ],
+   "no_day_pass": false,
+   "amenities": [
+    "showers",
+    "lockers",
+    "towels",
+    "sauna",
+    "classes",
+    "pool"
+   ],
+   "hours_text": [
+    "5AM - 10PM weekdays"
+   ],
+   "is_24h": false,
+   "noun_phrases": [
+    "eucalyptus towels",
+    "infrared sauna"
+   ],
+   "entity_counts": {
+    "MONEY": 2,
+    "TIME": 1
+   }
+  }
+ },
+ {
+  "id": "sample-mia-3",
+  "name": "Sample South Beach 24 Gym",
+  "city": "Miami",
+  "lat": 25.7907,
+  "lon": -80.13,
+  "address": "300 Example Dr, Miami Beach, FL",
+  "website": "https://example.com/sb24",
+  "phone": "",
+  "osm_hours": "24/7",
+  "text_chars": 1800,
+  "nltk": {
+   "vibe_words": [
+    [
+     "open",
+     4
+    ],
+    [
+     "machines",
+     3
+    ],
+    [
+     "cardio",
+     3
+    ]
+   ],
+   "key_phrases": [
+    "open 24"
+   ],
+   "tone": {
+    "compound": 0.4,
+    "label": "positive"
+   },
+   "style_tags": [
+    "big-box"
+   ]
+  },
+  "spacy": {
+   "day_pass": null,
+   "prices": [
+    {
+     "amount": 10,
+     "context": "$10 a month",
+     "kind": "recurring"
+    }
+   ],
+   "pass_types": [
+    "membership"
+   ],
+   "no_day_pass": false,
+   "amenities": [
+    "free weights",
+    "lockers",
+    "showers"
+   ],
+   "hours_text": [
+    "open 24/7"
+   ],
+   "is_24h": true,
+   "noun_phrases": [
+    "cardio machines"
+   ],
+   "entity_counts": {
+    "MONEY": 1,
+    "TIME": 1
+   }
+  }
+ },
+ {
+  "id": "sample-orl-1",
+  "name": "Sample Lake Eola CrossFit",
+  "city": "Orlando",
+  "lat": 28.5434,
+  "lon": -81.3733,
+  "address": "10 Example Blvd, Orlando, FL",
+  "website": "https://example.com/eola-cf",
+  "phone": "+1 407 555 0111",
+  "osm_hours": "Mo-Fr 05:30-20:00; Sa 08:00-12:00",
+  "text_chars": 3500,
+  "nltk": {
+   "vibe_words": [
+    [
+     "wod",
+     7
+    ],
+    [
+     "drop",
+     5
+    ],
+    [
+     "community",
+     5
+    ],
+    [
+     "coaches",
+     4
+    ]
+   ],
+   "key_phrases": [
+    "drop in",
+    "open gym"
+   ],
+   "tone": {
+    "compound": 0.77,
+    "label": "positive"
+   },
+   "style_tags": [
+    "crossfit"
+   ]
+  },
+  "spacy": {
+   "day_pass": {
+    "price": 25,
+    "currency": "USD",
+    "pass_type": "drop-in",
+    "evidence": "Drop-ins are welcome for $25 \u2014 just sign the waiver."
+   },
+   "prices": [
+    {
+     "amount": 25,
+     "context": "Drop-ins are welcome for $25",
+     "kind": "day pass"
+    }
+   ],
+   "pass_types": [
+    "drop-in"
+   ],
+   "no_day_pass": false,
+   "amenities": [
+    "squat racks",
+    "free weights",
+    "rowers",
+    "showers"
+   ],
+   "hours_text": [],
+   "is_24h": false,
+   "noun_phrases": [
+    "rowing machines",
+    "Olympic barbells"
+   ],
+   "entity_counts": {
+    "MONEY": 1,
+    "TIME": 0
+   }
+  }
+ },
+ {
+  "id": "sample-orl-2",
+  "name": "Sample Parkway Mega Gym",
+  "city": "Orlando",
+  "lat": 28.489,
+  "lon": -81.43,
+  "address": "20 Example Pkwy, Orlando, FL",
+  "website": "https://example.com/parkway",
+  "phone": "+1 407 555 0112",
+  "osm_hours": "",
+  "text_chars": 900,
+  "nltk": {
+   "vibe_words": [
+    [
+     "members",
+     3
+    ],
+    [
+     "join",
+     3
+    ]
+   ],
+   "key_phrases": [],
+   "tone": {
+    "compound": 0.65,
+    "label": "positive"
+   },
+   "style_tags": [
+    "big-box"
+   ]
+  },
+  "spacy": {
+   "day_pass": null,
+   "prices": [],
+   "pass_types": [],
+   "no_day_pass": true,
+   "amenities": [
+    "pool",
+    "sauna",
+    "lockers"
+   ],
+   "hours_text": [],
+   "is_24h": false,
+   "noun_phrases": [],
+   "entity_counts": {
+    "MONEY": 0,
+    "TIME": 0
+   }
+  }
+ },
+ {
+  "id": "sample-orl-3",
+  "name": "Sample Thornton Yoga & Barbell",
+  "city": "Orlando",
+  "lat": 28.548,
+  "lon": -81.361,
+  "address": "30 Example Ln, Orlando, FL",
+  "website": "https://example.com/thornton",
+  "phone": "",
+  "osm_hours": "",
+  "text_chars": 0,
+  "nltk": {
+   "vibe_words": [],
+   "key_phrases": [],
+   "tone": {
+    "compound": 0.0,
+    "label": "neutral"
+   },
+   "style_tags": []
+  },
+  "spacy": {
+   "day_pass": null,
+   "prices": [],
+   "pass_types": [],
+   "no_day_pass": false,
+   "amenities": [],
+   "hours_text": [],
+   "is_24h": false,
+   "noun_phrases": [],
+   "entity_counts": {
+    "MONEY": 0,
+    "TIME": 0
+   }
+  }
+ },
+ {
+  "id": "sample-day-1",
+  "name": "Sample Boardwalk Barbell",
+  "city": "Daytona Beach",
+  "lat": 29.228,
+  "lon": -81.005,
+  "address": "1 Example Ocean Ave, Daytona Beach, FL",
+  "website": "https://example.com/boardwalk",
+  "phone": "+1 386 555 0121",
+  "osm_hours": "Mo-Su 06:00-22:00",
+  "text_chars": 2800,
+  "nltk": {
+   "vibe_words": [
+    [
+     "beach",
+     6
+    ],
+    [
+     "lifting",
+     5
+    ],
+    [
+     "friendly",
+     4
+    ],
+    [
+     "visitors",
+     3
+    ]
+   ],
+   "key_phrases": [
+    "week pass",
+    "beach crowd"
+   ],
+   "tone": {
+    "compound": 0.88,
+    "label": "positive"
+   },
+   "style_tags": [
+    "powerlifting",
+    "big-box"
+   ]
+  },
+  "spacy": {
+   "day_pass": {
+    "price": 15,
+    "currency": "USD",
+    "pass_type": "day pass",
+    "evidence": "Visitors can grab a day pass for $15 or a week pass for $40."
+   },
+   "prices": [
+    {
+     "amount": 15,
+     "context": "a day pass for $15",
+     "kind": "day pass"
+    },
+    {
+     "amount": 40,
+     "context": "a week pass for $40",
+     "kind": "day pass"
+    }
+   ],
+   "pass_types": [
+    "day pass",
+    "week pass"
+   ],
+   "no_day_pass": false,
+   "amenities": [
+    "squat racks",
+    "free weights",
+    "showers",
+    "lockers",
+    "towels"
+   ],
+   "hours_text": [],
+   "is_24h": false,
+   "noun_phrases": [
+    "ocean view",
+    "dumbbells up to 150 lbs"
+   ],
+   "entity_counts": {
+    "MONEY": 2,
+    "TIME": 0
+   }
+  }
+ },
+ {
+  "id": "sample-day-2",
+  "name": "Sample Speedway Fitness",
+  "city": "Daytona Beach",
+  "lat": 29.186,
+  "lon": -81.07,
+  "address": "2 Example Intl Speedway Blvd, Daytona Beach, FL",
+  "website": "https://example.com/speedway",
+  "phone": "+1 386 555 0122",
+  "osm_hours": "",
+  "text_chars": 2100,
+  "nltk": {
+   "vibe_words": [
+    [
+     "open",
+     4
+    ],
+    [
+     "cardio",
+     4
+    ],
+    [
+     "tanning",
+     2
+    ]
+   ],
+   "key_phrases": [
+    "24 hour"
+   ],
+   "tone": {
+    "compound": 0.55,
+    "label": "positive"
+   },
+   "style_tags": [
+    "big-box"
+   ]
+  },
+  "spacy": {
+   "day_pass": null,
+   "prices": [
+    {
+     "amount": 29,
+     "context": "$29 per month",
+     "kind": "recurring"
+    }
+   ],
+   "pass_types": [
+    "membership"
+   ],
+   "no_day_pass": false,
+   "amenities": [
+    "lockers",
+    "free weights"
+   ],
+   "hours_text": [
+    "Open 24 hours"
+   ],
+   "is_24h": true,
+   "noun_phrases": [
+    "tanning beds"
+   ],
+   "entity_counts": {
+    "MONEY": 1,
+    "TIME": 1
+   }
+  }
+ },
+ {
+  "id": "sample-day-3",
+  "name": "Sample Riverside Boxing Club",
+  "city": "Daytona Beach",
+  "lat": 29.2108,
+  "lon": -81.0228,
+  "address": "3 Example Beach St, Daytona Beach, FL",
+  "website": "https://example.com/riverside-boxing",
+  "phone": "+1 386 555 0123",
+  "osm_hours": "",
+  "text_chars": 1500,
+  "nltk": {
+   "vibe_words": [
+    [
+     "boxing",
+     8
+    ],
+    [
+     "bags",
+     4
+    ],
+    [
+     "sparring",
+     3
+    ]
+   ],
+   "key_phrases": [
+    "heavy bags"
+   ],
+   "tone": {
+    "compound": -0.12,
+    "label": "negative"
+   },
+   "style_tags": [
+    "boxing"
+   ]
+  },
+  "spacy": {
+   "day_pass": {
+    "price": 12,
+    "currency": "USD",
+    "pass_type": "drop-in",
+    "evidence": "Drop-in class $12."
+   },
+   "prices": [
+    {
+     "amount": 12,
+     "context": "Drop-in class $12",
+     "kind": "day pass"
+    }
+   ],
+   "pass_types": [
+    "drop-in"
+   ],
+   "no_day_pass": false,
+   "amenities": [
+    "showers"
+   ],
+   "hours_text": [
+    "Mon-Fri 6PM-9PM"
+   ],
+   "is_24h": false,
+   "noun_phrases": [
+    "heavy bags",
+    "boxing ring"
+   ],
+   "entity_counts": {
+    "MONEY": 1,
+    "TIME": 1
+   }
+  }
+ }
+]

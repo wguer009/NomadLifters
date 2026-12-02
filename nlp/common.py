@@ -14,11 +14,11 @@ AMENITIES = {
     "pool": ["pool", "pools", "lap pool", "swimming pool"],
     "hot tub": ["hot tub", "whirlpool", "jacuzzi", "spa tub"],
     "free weights": ["free weights", "free weight", "dumbbell", "dumbbells", "barbell", "barbells", "kettlebell", "kettlebells"],
-    "squat racks": ["squat rack", "squat racks", "power rack", "power racks", "half rack", "half racks", "rig", "rigs"],
-    "platforms": ["platform", "platforms", "lifting platform", "olympic platform", "deadlift platform"],
+    "squat racks": ["squat rack", "squat racks", "power rack", "power racks", "half rack", "half racks", "squat rig"],
+    "platforms": ["lifting platform", "lifting platforms", "olympic platforms", "olympic platform", "deadlift platform"],
     "cardio": ["cardio", "treadmill", "treadmills", "elliptical", "ellipticals", "stair climber", "stairmaster", "rower", "rowers", "assault bike", "spin bike"],
     "turf": ["turf", "sled track", "turf area"],
-    "group classes": ["group class", "group classes", "group fitness", "classes"],
+    "group classes": ["group class", "group classes", "group fitness", "fitness classes"],
     "personal training": ["personal training", "personal trainer", "personal trainers"],
     "24-hour access": ["24/7", "24 hours", "24-hour", "24 hour", "open 24"],
     "parking": ["parking", "free parking", "parking lot"],
@@ -30,7 +30,7 @@ AMENITIES = {
     "yoga": ["yoga", "pilates", "hot yoga"],
     "crossfit": ["crossfit", "wod"],
     "smoothie bar": ["smoothie", "smoothies", "juice bar", "smoothie bar"],
-    "recovery": ["recovery", "massage chair", "hydromassage", "compression", "red light"],
+    "recovery": ["recovery room", "recovery zone", "massage chair", "hydromassage", "compression boots", "red light therapy"],
 }
 
 # Phrases that name a short-term pass (the thing a traveler buys).
@@ -58,7 +58,7 @@ STYLE_KEYWORDS = {
     "boutique / classes": ["studio", "boutique", "classes", "instructor", "spin", "barre", "cycle"],
     "yoga / pilates": ["yoga", "pilates", "reformer", "mindfulness", "meditation"],
     "boxing / mma": ["boxing", "mma", "muay", "jiu", "jitsu", "kickboxing", "martial"],
-    "olympic lifting": ["olympic", "weightlifting", "snatch", "clean", "jerk"],
+    "olympic lifting": ["olympic", "weightlifting", "snatch", "jerk", "weightlifter"],
 }
 
 # Website boilerplate that would otherwise dominate word counts.
@@ -69,5 +69,5 @@ DOMAIN_STOPWORDS = {
     "inc", "llc", "copyright", "rights", "reserved", "javascript", "browser", "subscribe", "newsletter",
     "facebook", "instagram", "twitter", "youtube", "tiktok", "linkedin", "app", "download", "location",
     "locations", "find", "near", "get", "us", "one", "also", "may", "today", "new", "please", "view", "info",
-    "submit", "mon", "tue", "wed", "thu", "fri", "sat", "sun", "am", "pm", "st", "ave", "blvd", "rd", "suite",
+    "submit", "per", "dollars", "mon", "tue", "wed", "thu", "fri", "sat", "sun", "am", "pm", "st", "ave", "blvd", "rd", "suite",
 }

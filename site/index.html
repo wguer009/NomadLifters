@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nomad Lifters — day-pass gyms in Miami, Orlando &amp; Daytona Beach</title>
+  <meta name="description" content="Find a gym you can walk into today: day-pass prices, hours and amenities for gyms in Miami, Orlando and Daytona Beach, extracted with spaCy and NLTK.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to gyms</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">NL</span>
+        <span class="brand-name">Nomad Lifters</span>
+      </a>
+      <nav aria-label="Main">
+        <a class="nav-link" href="resources.html">Resources</a>
+      </nav>
+    </div>
+    <div class="wrap">
+      <p class="tagline">Find a gym you can walk into today — day passes, hours and amenities for travelers who lift.</p>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <p id="data-banner" class="banner" hidden></p>
+
+    <section class="controls" aria-labelledby="controls-title">
+      <h2 id="controls-title" class="visually-hidden">Choose a city and filter gyms</h2>
+
+      <div class="city-row" role="group" aria-label="City">
+        <button type="button" class="city-btn" data-city="Miami" aria-pressed="true">Miami</button>
+        <button type="button" class="city-btn" data-city="Orlando" aria-pressed="false">Orlando</button>
+        <button type="button" class="city-btn" data-city="Daytona Beach" aria-pressed="false">Daytona Beach</button>
+      </div>
+
+      <div class="near-row">
+        <button type="button" id="near-me" class="btn btn-primary">
+          <span aria-hidden="true">◎</span> Near me
+        </button>
+        <p id="geo-status" class="geo-status" aria-live="polite"></p>
+      </div>
+
+      <details class="filters" open>
+        <summary>Filters &amp; sort</summary>
+        <div class="filter-body">
+          <div class="toggle-row">
+            <label class="check"><input type="checkbox" id="f-price"> Has day-pass price</label>
+            <label class="check"><input type="checkbox" id="f-24h"> Open 24/7</label>
+          </div>
+          <fieldset class="amenity-filter">
+            <legend>Must have <span class="badge badge-spacy">spaCy</span></legend>
+            <div id="amenity-chips" class="chip-row"></div>
+          </fieldset>
+          <div class="sort-row">
+            <label for="sort">Sort by</label>
+            <select id="sort">
+              <option value="distance">Distance</option>
+              <option value="price">Day-pass price</option>
+              <option value="name">Name</option>
+            </select>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <section id="summary" class="summary" aria-labelledby="summary-title">
+      <h2 id="summary-title">City summary</h2>
+      <div id="summary-body"><p class="muted">Loading…</p></div>
+    </section>
+
+    <section class="results" aria-labelledby="results-title">
+      <div class="results-head">
+        <h2 id="results-title">Gyms</h2>
+        <p id="result-count" class="muted" aria-live="polite"></p>
+      </div>
+      <ol id="gym-list" class="gym-list"></ol>
+    </section>
+
+    <section id="live" class="live" aria-labelledby="live-title">
+      <h2 id="live-title">Check any gym (NLTK live in your browser)</h2>
+      <p class="muted">Paste a gym's page or a review you're reading — NLTK runs right here in your browser via Pyodide; nothing is sent anywhere.</p>
+      <label for="live-input" class="visually-hidden">Gym page or review text</label>
+      <textarea id="live-input" rows="6" placeholder="e.g. Day passes are $20. Clean locker rooms with showers, 6 squat racks, friendly staff…"></textarea>
+      <button type="button" id="live-run" class="btn btn-primary">Analyze with NLTK</button>
+      <p id="live-status" aria-live="polite" class="live-status"></p>
+      <div id="live-output" class="live-output"></div>
+    </section>
+
+    <section class="how" aria-labelledby="how-title">
+      <h2 id="how-title">How it works</h2>
+      <ol class="how-steps">
+        <li><strong>OpenStreetMap</strong> gives us gyms (<code>leisure=fitness_centre</code>), location, website and sometimes hours.</li>
+        <li>We read the text of each gym's own website (politely, as a committed snapshot).</li>
+        <li>At build time on Netlify, <span class="badge badge-spacy">spaCy</span> extracts prices, pass types, hours and amenities, and <span class="badge badge-nltk">NLTK</span> finds vibe words, key phrases, style and the tone of the copy.</li>
+        <li>The results are saved as static JSON that this page reads — no server, no API keys.</li>
+        <li>The live box above loads NLTK in your browser with Pyodide (spaCy can't run there).</li>
+      </ol>
+      <p><strong>Known limits:</strong> sites built mostly with JavaScript give us little text, many gyms don't publish a day-pass price (we say “not listed” instead of guessing), and website tone is about the copy, not the gym's quality. Always call ahead.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Gym data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL) + text from each gym's own website.</p>
+      <p>
+        <a href="https://github.com/wguer009/NomadLifters">GitHub</a>
+        <span aria-hidden="true">·</span>
+        <a href="resources.html">Resources</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="live.js" defer></script>
+</body>
+</html>

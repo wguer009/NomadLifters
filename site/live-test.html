@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>live.js dev test</title>
+<meta name="robots" content="noindex">
+<style>body{font:16px system-ui,sans-serif;max-width:720px;margin:1rem auto;padding:0 16px}textarea{width:100%;min-height:8rem}.badge{font-size:.7rem;padding:1px 6px;border-radius:8px;background:#eee}.badge-nltk{background:#dbeafe}.chip-list{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0}.chip{background:#f3f4f6;padding:2px 8px;border-radius:12px}.is-error{color:#b91c1c}</style>
+</head>
+<body>
+<!-- Dev-only page for site/live.js (not linked from the app). -->
+<h1>live.js test</h1>
+<label for="live-input">Gym text</label>
+<textarea id="live-input" placeholder="Paste gym page text (Ctrl/Cmd+Enter to run)"></textarea>
+<button id="live-run" type="button">Check with NLTK</button>
+<p id="live-status" aria-live="polite"></p>
+<div id="live-output"></div>
+<script src="live.js"></script>
+</body>
+</html>

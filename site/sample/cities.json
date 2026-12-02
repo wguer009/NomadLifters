@@ -1,0 +1,247 @@
+{
+ "generated_at": "2026-12-02T00:00:00Z",
+ "sample": true,
+ "cities": {
+  "Miami": {
+   "gyms": 3,
+   "with_text": 3,
+   "with_day_pass_price": 2,
+   "median_day_pass": 27.5,
+   "top_amenities": [
+    [
+     "showers",
+     3
+    ],
+    [
+     "lockers",
+     3
+    ],
+    [
+     "free weights",
+     2
+    ],
+    [
+     "squat racks",
+     1
+    ],
+    [
+     "chalk",
+     1
+    ],
+    [
+     "towels",
+     1
+    ],
+    [
+     "sauna",
+     1
+    ],
+    [
+     "classes",
+     1
+    ]
+   ],
+   "vibe_words": [
+    [
+     "racks",
+     9
+    ],
+    [
+     "classes",
+     8
+    ],
+    [
+     "platforms",
+     6
+    ],
+    [
+     "strength",
+     6
+    ],
+    [
+     "spa",
+     5
+    ],
+    [
+     "coaching",
+     4
+    ],
+    [
+     "luxury",
+     4
+    ],
+    [
+     "open",
+     4
+    ],
+    [
+     "community",
+     3
+    ],
+    [
+     "towel",
+     3
+    ],
+    [
+     "recovery",
+     3
+    ],
+    [
+     "machines",
+     3
+    ]
+   ],
+   "key_phrases": [
+    "squat racks",
+    "deadlift platforms",
+    "day pass",
+    "towel service",
+    "recovery lounge",
+    "open 24"
+   ]
+  },
+  "Orlando": {
+   "gyms": 3,
+   "with_text": 2,
+   "with_day_pass_price": 1,
+   "median_day_pass": 25,
+   "top_amenities": [
+    [
+     "squat racks",
+     1
+    ],
+    [
+     "free weights",
+     1
+    ],
+    [
+     "rowers",
+     1
+    ],
+    [
+     "showers",
+     1
+    ],
+    [
+     "pool",
+     1
+    ],
+    [
+     "sauna",
+     1
+    ],
+    [
+     "lockers",
+     1
+    ]
+   ],
+   "vibe_words": [
+    [
+     "wod",
+     7
+    ],
+    [
+     "drop",
+     5
+    ],
+    [
+     "community",
+     5
+    ],
+    [
+     "coaches",
+     4
+    ],
+    [
+     "members",
+     3
+    ],
+    [
+     "join",
+     3
+    ]
+   ],
+   "key_phrases": [
+    "drop in",
+    "open gym"
+   ]
+  },
+  "Daytona Beach": {
+   "gyms": 3,
+   "with_text": 3,
+   "with_day_pass_price": 2,
+   "median_day_pass": 13.5,
+   "top_amenities": [
+    [
+     "free weights",
+     2
+    ],
+    [
+     "showers",
+     2
+    ],
+    [
+     "lockers",
+     2
+    ],
+    [
+     "squat racks",
+     1
+    ],
+    [
+     "towels",
+     1
+    ]
+   ],
+   "vibe_words": [
+    [
+     "boxing",
+     8
+    ],
+    [
+     "beach",
+     6
+    ],
+    [
+     "lifting",
+     5
+    ],
+    [
+     "friendly",
+     4
+    ],
+    [
+     "open",
+     4
+    ],
+    [
+     "cardio",
+     4
+    ],
+    [
+     "bags",
+     4
+    ],
+    [
+     "visitors",
+     3
+    ],
+    [
+     "sparring",
+     3
+    ],
+    [
+     "tanning",
+     2
+    ]
+   ],
+   "key_phrases": [
+    "week pass",
+    "beach crowd",
+    "24 hour",
+    "heavy bags"
+   ]
+  }
+ },
+ "attribution": "SAMPLE fixture \u2014 made-up gyms for layout testing. Real data: \u00a9 OpenStreetMap contributors (ODbL) + text from each gym's own website."
+}
