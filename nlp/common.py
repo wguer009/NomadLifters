@@ -18,29 +18,50 @@ AMENITIES = {
     "platforms": ["lifting platform", "lifting platforms", "olympic platforms", "olympic platform", "deadlift platform"],
     "cardio": ["cardio", "treadmill", "treadmills", "elliptical", "ellipticals", "stair climber", "stairmaster", "rower", "rowers", "assault bike", "spin bike"],
     "turf": ["turf", "sled track", "turf area"],
-    "group classes": ["group class", "group classes", "group fitness", "fitness classes"],
-    "personal training": ["personal training", "personal trainer", "personal trainers"],
+    "group classes": ["group class", "group classes", "group fitness", "fitness classes", "group training",
+                      "class schedule", "class schedules", "bootcamp", "boot camp", "bootcamps"],
+    "personal training": ["personal training", "personal trainer", "personal trainers", "private coaching",
+                          "1:1 coaching", "one-on-one coaching", "one-on-one training", "private training",
+                          "private lessons", "private sessions"],
     "24-hour access": ["24/7", "24 hours", "24-hour", "24 hour", "open 24"],
     "parking": ["parking", "free parking", "parking lot"],
     "wifi": ["wifi", "wi-fi"],
-    "basketball court": ["basketball", "basketball court"],
+    "basketball court": ["basketball court", "basketball courts", "basketball gym", "full-court basketball",
+                         "half-court basketball", "pickup basketball", "open basketball"],
     "tanning": ["tanning", "tanning bed", "tanning beds"],
-    "childcare": ["childcare", "child care", "kids club", "kid's club"],
+    "childcare": ["childcare", "child care", "kids club", "kid's club", "kids klub", "kids zone", "kid zone",
+                  "babysitting", "nursery"],
     "boxing": ["boxing", "boxing ring", "heavy bag", "heavy bags", "kickboxing", "mma", "muay thai"],
     "yoga": ["yoga", "pilates", "hot yoga"],
     "crossfit": ["crossfit", "wod"],
     "smoothie bar": ["smoothie", "smoothies", "juice bar", "smoothie bar"],
-    "recovery": ["recovery room", "recovery zone", "massage chair", "hydromassage", "compression boots", "red light therapy"],
+    "recovery": ["recovery room", "recovery zone", "recovery lounge", "recovery area", "recovery space",
+                 "recovery spaces", "recovery studio", "recovery suite", "massage chair", "hydromassage",
+                 "compression boots", "red light therapy", "cryotherapy", "contrast therapy"],
 }
 
 # Phrases that name a short-term pass (the thing a traveler buys).
 PASS_TYPES = {
-    "day pass": ["day pass", "day passes", "daily pass", "1-day pass", "one day pass", "one-day pass", "day rate", "daily rate", "day use"],
+    "day pass": ["day pass", "day passes", "daily pass", "1-day pass", "one day pass", "one-day pass", "day rate", "daily rate", "day use",
+                 "single visit", "1 visit", "one visit", "per visit", "single entry", "1 pass", "single pass"],
     "drop-in": ["drop-in", "drop in", "drop-ins", "drop ins", "walk-in", "walk in"],
-    "guest pass": ["guest pass", "guest passes", "guest fee", "guest visit"],
+    "guest pass": ["guest pass", "guest passes", "guest fee", "guest visit", "visitor pass", "visitor passes",
+                   "visitor gym pass", "visitor gym passes", "tourist pass"],
     "week pass": ["week pass", "weekly pass", "7-day pass", "7 day pass", "one week pass"],
+    "month pass": ["month pass", "monthly pass", "30-day pass", "30 day pass", "one month pass"],
     "class pack": ["class pack", "punch card", "punch pass", "single class", "intro class"],
     "free trial": ["free trial", "free day", "free pass", "free week", "trial pass"],
+}
+
+# A bare "class"/"classes" counts as the "group classes" amenity only next to one of these words
+# ("yoga classes", "classes included", "class times"); a lone nav-bar "Classes" does not.
+CLASS_CONTEXT_WORDS = {
+    "group", "fitness", "yoga", "pilates", "boxing", "kickboxing", "spin", "spinning", "cycling", "cycle",
+    "hiit", "zumba", "barre", "dance", "strength", "conditioning", "bootcamp", "trx", "martial", "arts",
+    "mma", "muay", "jiu", "jitsu", "bjj", "aqua", "aerobics", "circuit", "kids", "climbing", "senior",
+    "schedule", "schedules", "times", "timetable", "calendar", "included", "includes", "unlimited",
+    "available", "offered", "daily", "weekly", "variety", "dozens", "hundreds", "every", "hourly",
+    "conducts", "led", "taught", "offer", "offers", "host", "hosts",
 }
 
 # Words near a price that mean it is NOT a one-time day price.

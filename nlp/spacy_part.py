@@ -19,9 +19,11 @@ import spacy
 from spacy.language import Language
 
 try:
-    from nlp.common import AMENITIES, DOMAIN_STOPWORDS, PASS_TYPES, RECURRING_PRICE_WORDS
+    from nlp.common import (AMENITIES, CLASS_CONTEXT_WORDS, DOMAIN_STOPWORDS, PASS_TYPES,
+                            RECURRING_PRICE_WORDS)
 except ImportError:  # running from inside nlp/
-    from common import AMENITIES, DOMAIN_STOPWORDS, PASS_TYPES, RECURRING_PRICE_WORDS
+    from common import (AMENITIES, CLASS_CONTEXT_WORDS, DOMAIN_STOPWORDS, PASS_TYPES,
+                        RECURRING_PRICE_WORDS)
 
 MODEL = "en_core_web_sm"
 MAX_CHARS = 100_000  # keep well under nlp.max_length (1,000,000) and memory-friendly
@@ -41,14 +43,41 @@ FREE_TRIAL_EXTRA = ["free day pass", "free day passes", "free guest pass", "free
 
 FREE = "free trial"
 # Lower rank = better evidence of a one-time day price.
-PASS_RANK = {"day pass": 0, "drop-in": 0, "guest pass": 0, "week pass": 1, "class pack": 1}
+PASS_RANK = {"day pass": 0, "drop-in": 0, "guest pass": 0, "week pass": 1, "class pack": 1, "month pass": 2}
+# Generic "<N> day pass" / "<N>-day passes": N=1 is a day pass, N<=13 a week pass, longer a month pass.
+MULTI_DAY = "multi-day pass"
+WORD_NUMS = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "ten": 10,
+             "fourteen": 14, "thirty": 30}
+# Weak pass phrases ("$25 per visit", "1 Pass") lose ties against a named pass ("Guest passes").
+WEAK_PASS_PHRASES = {"per visit", "1 pass", "single pass", "1 visit", "one visit", "single visit", "single entry"}
+BEFORE_PENALTY = 1.5  # pricing tables read "Day Pass: $20", so a price after the pass wins ties
+BEFORE_GAP_WORDS = {"for", "a", "an", "per", "each", "the", "/"}  # "$15 for a day pass"
+SEGMENT_END = {".", "!", "?", "…"}
+CLASS_PRICE_PENALTY = 15  # a price labelled "Classes $35" loses to a gym-access price for the same pass
+GROUP_CLASSES = "group classes"
+# A 24/7 mention counts as opening hours only near one of these words (not "24 hours in advance").
+H24_CONTEXT = {"open", "opened", "access", "accessible", "hours", "gym", "gyms", "club", "facility", "location",
+               "locations", "membership", "memberships", "members", "member", "key", "keycard", "fob", "card",
+               "entry", "staffed", "unstaffed", "train", "training", "workout", "workouts", "lift", "fitness"}
+H24_REJECT = {"advance", "notice", "prior", "before", "cancel", "cancellation", "support", "online",
+              "content", "on-demand", "app", "virtual", "streaming", "customer", "service"}
+H24_WINDOW = 5
+# A bare "basketball" (common.py lists only "basketball court" etc.) is an amenity unless it names a
+# program or people: "Youth Basketball", "Basketball Players", "basketball leagues".
+# "drop-in child care", "a walk in the park" are not passes.
+DROPIN_REJECT_NEXT = {"the", "child", "childcare", "kids", "kid", "care", "babysitting", "nursery", "closet", "cooler"}
+BASKETBALL = "basketball court"
+BASKETBALL_REJECT_NEXT = {"player", "players", "league", "leagues", "team", "teams", "camp", "camps",
+                          "program", "programs", "clinic", "clinics", "game", "games", "season", "coach"}
+BASKETBALL_REJECT_PREV = {"youth", "kids", "junior", "watch", "nba", "college"}
 DAYLIKE = {k for k, r in PASS_RANK.items() if r == 0}
 NO_PASS_TYPES = {"day pass", "drop-in", "guest pass", "week pass"}  # what "no day pass" means
 
 MIN_DAY_PRICE, MAX_DAY_PRICE = 3.0, 150.0
-RECURRING_WINDOW = 4   # tokens either side of the price
-MAX_LINK_DISTANCE = 30
-SHORT_LINE = 12  # tokens; shorter lines are never split by the parser  # tokens between PASS_TYPE and price in the same sentence
+RECURRING_WINDOW = 4   # tokens before the price ("Monthly membership $59")
+RECURRING_AFTER = 3    # tokens after it ("$59/month", "$29 a month"); further right is the next label
+MAX_LINK_DISTANCE = 30  # tokens between PASS_TYPE and price in the same sentence
+SHORT_LINE = 12  # tokens; shorter lines are never split by the parser
 
 NEG_PHRASES = re.compile(
     r"\b(no|not|don'?t|doesn'?t|do not|does not|cannot|can'?t|never)\s+"
@@ -109,6 +138,25 @@ def newline_sentences(doc):
     return doc
 
 
+@Language.component("fix_multi_day")
+def fix_multi_day(doc):
+    """'$20 Day Pass': the number is a price, not '20-day'. Shrink the span to 'Day Pass' so NER can
+    still tag 20 as MONEY."""
+    from spacy.tokens import Span
+
+    ents, changed = [], False
+    for ent in doc.ents:
+        if ent.ent_id_ == MULTI_DAY and ent.start > 0 and doc[ent.start - 1].text == "$":
+            start = ent.start + 1 + int(doc[ent.start + 1].text == "-")
+            ents.append(Span(doc, start, ent.end, label="PASS_TYPE", span_id="day pass"))
+            changed = True
+        else:
+            ents.append(ent)
+    if changed:
+        doc.ents = ents
+    return doc
+
+
 @lru_cache(maxsize=1)
 def build_nlp():
     """en_core_web_sm + EntityRuler(PASS_TYPE, AMENITY, HOURS_24) before 'ner'. Cached."""
@@ -123,7 +171,12 @@ def build_nlp():
         if canonical != H24_AMENITY:
             patterns += _phrase_patterns(nlp, "AMENITY", canonical, phrases)
     patterns += _phrase_patterns(nlp, "HOURS_24", H24_AMENITY, HOURS_24_PHRASES)
+    patterns.append({"label": "AMENITY", "id": BASKETBALL, "pattern": [{"LOWER": "basketball"}]})
+    patterns.append({"label": "PASS_TYPE", "id": MULTI_DAY, "pattern": [
+        {"LIKE_NUM": True}, {"ORTH": "-", "OP": "?"}, {"LOWER": {"IN": ["day", "days"]}},
+        {"LOWER": {"IN": ["pass", "passes"]}}]})
     ruler.add_patterns(patterns)
+    nlp.add_pipe("fix_multi_day", after="entity_ruler")
     return nlp
 
 
@@ -177,9 +230,9 @@ def _price_spans(doc):
 
 def _is_recurring(doc, start: int, end: int) -> bool:
     sent = doc[start].sent
-    lo, hi = max(sent.start, start - RECURRING_WINDOW), min(sent.end, end + RECURRING_WINDOW)
+    lo, hi = max(sent.start, start - RECURRING_WINDOW), min(sent.end, end + RECURRING_AFTER)
     for t in doc[lo:hi]:
-        if start <= t.i < end:
+        if start <= t.i < end or t.ent_type_ == "PASS_TYPE":  # "Monthly Pass" is a pass label, judged by its own price
             continue
         word = t.lower_
         if word in RECURRING_PRICE_WORDS or t.lemma_.lower() in RECURRING_PRICE_WORDS:
@@ -265,6 +318,93 @@ def _noun_phrases(doc, limit: int = 8) -> list[str]:
     return ranked[:limit]
 
 
+def _pass_key(ent) -> str:
+    """Canonical pass type of a PASS_TYPE entity ('7 Day Pass' -> week pass, '30 Day Pass' -> month pass)."""
+    if ent.ent_id_ != MULTI_DAY:
+        return ent.ent_id_
+    first = ent[0].lower_
+    n = WORD_NUMS.get(first)
+    if n is None:
+        try:
+            n = int(float(first))
+        except ValueError:
+            n = 7
+    return "day pass" if n <= 1 else "week pass" if n <= 13 else "month pass"
+
+
+def _is_weak(ent) -> bool:
+    return " ".join(t.lower_ for t in ent) in WEAK_PASS_PHRASES
+
+
+def _class_priced(doc, s: int) -> bool:
+    """'Classes $35': the price is labelled as a class price by the word right before it."""
+    return s > 0 and doc[s - 1].lower_ in {"class", "classes"}  # s is the "$" (or the number)
+
+
+def _segments(doc) -> list[int]:
+    """Segment id per token: segments end only at . ! ? or a line break. More robust than parser
+    sentences on flattened pricing tables (the parser splits 'RATES Day | Pass: $20')."""
+    seg, cur = [], 0
+    for tok in doc:
+        seg.append(cur)
+        if tok.text in SEGMENT_END or "\n" in tok.whitespace_ or (tok.is_space and "\n" in tok.text):
+            cur += 1
+    return seg
+
+
+def _before_ok(doc, s_end: int, p_start: int) -> bool:
+    """A price before the pass links only if adjacent or joined by 'for a', 'per', '/'."""
+    return all(t.lower_ in BEFORE_GAP_WORDS for t in doc[s_end:p_start])
+
+
+def _is_real_24h(ent) -> bool:
+    """'Open 24/7', '24 hour access' count; '24 hours in advance', 'content available 24/7' do not."""
+    doc = ent.doc
+    if ent[0].lower_ == "open" or (ent.start > 0 and doc[ent.start - 1].lower_ in {"open", "opened"}):
+        return True
+    lo, hi = max(ent.sent.start, ent.start - H24_WINDOW), min(ent.sent.end, ent.end + H24_WINDOW)
+    words = {t.lower_ for t in doc[lo:hi]} | {t.lemma_.lower() for t in doc[lo:hi]}
+    if words & H24_REJECT:
+        return False
+    return bool(words & H24_CONTEXT)
+
+
+def _has_group_classes(doc) -> bool:
+    """A bare 'class(es)' next to a class-type or schedule word ('Boxing Classes', 'classes included')."""
+    for tok in doc:
+        if tok.lower_ not in {"class", "classes"} or tok.ent_type_ == "PASS_TYPE":
+            continue
+        nb = [doc[j].lower_ for j in (tok.i - 2, tok.i - 1, tok.i + 1) if 0 <= j < len(doc)]
+        if any(w in CLASS_CONTEXT_WORDS for w in nb):
+            return True
+    return False
+
+
+def _pass_ok(ent) -> bool:
+    if ent.ent_id_ == "drop-in" and ent.end < len(ent.doc):
+        return ent.doc[ent.end].lower_ not in DROPIN_REJECT_NEXT
+    return True
+
+
+def _amenity_ok(ent) -> bool:
+    if ent.ent_id_ == BASKETBALL and len(ent) == 1:
+        doc = ent.doc
+        nxt = doc[ent.end].lower_ if ent.end < len(doc) else ""
+        prv = doc[ent.start - 1].lower_ if ent.start > 0 else ""
+        return nxt not in BASKETBALL_REJECT_NEXT and prv not in BASKETBALL_REJECT_PREV
+    return True
+
+
+def _evidence(doc, seg, ent, s: int, e: int) -> str:
+    lo, hi = min(ent.start, s), max(ent.end, e)
+    sid = seg[s]
+    while lo > 0 and seg[lo - 1] == sid and hi - lo < 30:
+        lo -= 1
+    while hi < len(doc) and seg[hi] == sid and hi - lo < 36:
+        hi += 1
+    return _trim(doc[lo:hi].text, 200)
+
+
 # ---------------------------------------------------------------- main
 
 def _analyze_doc(doc) -> dict:
@@ -274,49 +414,53 @@ def _analyze_doc(doc) -> dict:
 
     res["entity_counts"] = dict(Counter(e.label_ for e in doc.ents))
 
-    pass_ents = [e for e in doc.ents if e.label_ == "PASS_TYPE"]
-    res["pass_types"] = list(dict.fromkeys(e.ent_id_ for e in pass_ents))
-    res["amenities"] = sorted({e.ent_id_ for e in doc.ents if e.label_ == "AMENITY"})
-    res["is_24h"] = any(e.label_ == "HOURS_24" for e in doc.ents)
+    pass_ents = [e for e in doc.ents if e.label_ == "PASS_TYPE" and _pass_ok(e)]
+    res["pass_types"] = list(dict.fromkeys(_pass_key(e) for e in pass_ents))
+    amen = {e.ent_id_ for e in doc.ents if e.label_ == "AMENITY" and _amenity_ok(e)}
+    if _has_group_classes(doc):
+        amen.add(GROUP_CLASSES)
+    res["is_24h"] = any(e.label_ == "HOURS_24" and _is_real_24h(e) for e in doc.ents)
     if res["is_24h"]:
-        res["amenities"] = sorted(set(res["amenities"]) | {H24_AMENITY})
+        amen.add(H24_AMENITY)
+    res["amenities"] = sorted(amen)
 
     prices = _price_spans(doc)
     recurring = {(s, e): _is_recurring(doc, s, e) for s, e, _ in prices}
 
-    # Link prices to pass types within the same sentence.
-    best = None  # (rank, distance, order, pass_ent, price)
+    # 1) Each plausible price belongs to its nearest pass-type entity in the same sentence (so in
+    #    "Day Pass: $20 7 Day Pass: $52.19" the $52.19 belongs to the week pass). A price after the
+    #    pass ("Day Pass: $20") wins ties over one before it.
+    # 2) The day pass is the best (pass rank, weak phrase, distance + class-price penalty) pair
+    #    among prices owned by a day-like pass.
+    seg = _segments(doc)
+    best = None
     day_linked = set()
-    for order, ent in enumerate(pass_ents):
-        if ent.ent_id_ == FREE:
-            continue
-        sent = ent.sent
-        for s, e, amt in prices:
-            if not (sent.start <= s < sent.end):
-                continue
-            if recurring[(s, e)] or not (MIN_DAY_PRICE <= amt <= MAX_DAY_PRICE):
-                continue
-            dist = _distance(ent.start, ent.end, s, e)
-            if dist > MAX_LINK_DISTANCE:
-                continue
-            rank = PASS_RANK.get(ent.ent_id_, 2)
-            cand = (rank, dist, order, ent, (s, e, amt))
-            if best is None or cand[:3] < best[:3]:
-                best = cand
-    # Each price is attributed to its closest pass type (for the "kind" field).
+    order = {ent.start: i for i, ent in enumerate(pass_ents)}
     for s, e, amt in prices:
         if recurring[(s, e)] or not (MIN_DAY_PRICE <= amt <= MAX_DAY_PRICE):
             continue
-        same = [p for p in pass_ents if p.ent_id_ != FREE and p.sent.start <= s < p.sent.end]
-        if same:
-            closest = min(same, key=lambda p: _distance(p.start, p.end, s, e))
-            if closest.ent_id_ in DAYLIKE and _distance(closest.start, closest.end, s, e) <= MAX_LINK_DISTANCE:
-                day_linked.add((s, e))
+        same = [p for p in pass_ents if seg[p.start] == seg[s] and (p.end <= s or _before_ok(doc, e, p.start))]
+        if not same:
+            continue
+
+        def eff(p):
+            return _distance(p.start, p.end, s, e) + (BEFORE_PENALTY if e <= p.start else 0.0)
+
+        owner = min(same, key=lambda p: (eff(p) + (2 if _is_weak(p) else 0), order[p.start]))
+        key = _pass_key(owner)
+        if key == FREE or _distance(owner.start, owner.end, s, e) > MAX_LINK_DISTANCE:
+            continue
+        if key in DAYLIKE:
+            day_linked.add((s, e))
+        score = (PASS_RANK.get(key, 3), int(_is_weak(owner)),
+                 eff(owner) + (CLASS_PRICE_PENALTY if _class_priced(doc, s) else 0), order[owner.start])
+        if key in DAYLIKE and (best is None or score < best[0]):
+            best = (score, owner, key, (s, e, amt))
 
     if best is not None:
-        _, _, _, ent, (s, e, amt) = best
-        res["day_pass"] = {"price": amt, "currency": CURRENCY, "pass_type": ent.ent_id_,
-                           "evidence": _trim(ent.sent.text, 200)}
+        _, ent, key, (s, e, amt) = best
+        res["day_pass"] = {"price": amt, "currency": CURRENCY, "pass_type": key,
+                           "evidence": _evidence(doc, seg, ent, s, e)}
         day_linked.add((s, e))
 
     seen_amt = {}
@@ -335,7 +479,7 @@ def _analyze_doc(doc) -> dict:
     # Negation: a non-free pass type in a negated sentence. Only reported when no day-pass price was found.
     if res["day_pass"] is None:
         res["no_day_pass"] = any(
-            ent.ent_id_ in NO_PASS_TYPES and _is_negated(ent, ent.sent) for ent in pass_ents
+            _pass_key(ent) in NO_PASS_TYPES and _is_negated(ent, ent.sent) for ent in pass_ents
         )
 
     res["hours_text"] = _hours_snippets(doc)

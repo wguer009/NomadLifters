@@ -101,3 +101,73 @@ def test_multiline_pricing_table(nlp):
     kinds = {p["amount"]: p["kind"] for p in r["prices"]}
     assert kinds == {59.0: "recurring", 20.0: "day pass", 45.0: "other"}
     assert {"day pass", "week pass", "free trial"} <= set(r["pass_types"])
+
+
+# --- rules added after the first evaluation on real pages (generic phrasings, not the eval strings) ---
+
+@pytest.mark.parametrize("text, price, pass_type", [
+    # table-like text: each price belongs to the pass name right before it; "N day pass" is not a day pass
+    ("RATES Day Pass: $12 3 Day Pass: $30 14 Day Pass: $55", 12.0, "day pass"),
+    ("Weekly Pass: $40 Daily Pass: $10 Monthly Pass: $60", 10.0, "day pass"),
+    # visitor / single-visit phrasings
+    ("Visitor passes are $22 for tourists.", 22.0, "guest pass"),
+    ("PRICING 1 MONTH $70 1 WEEK $35 1 VISIT $14 card or cash", 14.0, "day pass"),
+    ("Options for a single visit: $17 plus tax.", 17.0, "day pass"),
+    # a class-labelled price loses to the gym-access price for the same pass
+    ("1 Pass Classes $40 Gym Only $28 valid for 1 week", 28.0, "day pass"),
+    # "$20 Day Pass" is a price before a day pass, not a 20-day pass
+    ("Single Class $12 $20 Day Pass (unlimited)", 20.0, "day pass"),
+])
+def test_day_pass_table_rules(nlp, text, price, pass_type):
+    r = analyze_text(text, nlp)
+    assert r["day_pass"] is not None, r
+    assert (r["day_pass"]["price"], r["day_pass"]["pass_type"]) == (price, pass_type)
+
+
+def test_multi_day_pass_types(nlp):
+    r = analyze_text("Day Pass: $12 3 Day Pass: $30 30-day pass: $80", nlp)
+    assert r["pass_types"] == ["day pass", "week pass", "month pass"]
+
+
+def test_footnote_price_not_linked_backwards(nlp):
+    r = analyze_text("Gloves rental $5 *Drop-in rates are for visitors only.", nlp)
+    assert r["day_pass"] is None
+
+
+@pytest.mark.parametrize("text, expected", [
+    ("Open 24/7 for members.", True),
+    ("24 hour access with your key fob", True),
+    ("Requests must be sent at least 24 hours in advance.", False),
+    ("On-demand videos available 24/7 in our app.", False),
+])
+def test_24h_context(nlp, text, expected):
+    r = analyze_text(text, nlp)
+    assert r["is_24h"] is expected
+    assert ("24-hour access" in r["amenities"]) is expected
+
+
+@pytest.mark.parametrize("text, expected", [
+    ("We offer boxing classes and yoga classes.", True),
+    ("Our coaches teach classes every hour.", True),
+    ("Check the class schedule online.", True),
+    ("Home About Classes Pricing Contact", False),
+])
+def test_group_classes_context(nlp, text, expected):
+    assert ("group classes" in analyze_text(text, nlp)["amenities"]) is expected
+
+
+@pytest.mark.parametrize("text, expected", [
+    ("Amenities: Sauna, Basketball, Indoor Pool", True),
+    ("Famous visitors include basketball players and boxers.", False),
+    ("Register for Youth Basketball today!", False),
+])
+def test_basketball_context(nlp, text, expected):
+    assert ("basketball court" in analyze_text(text, nlp)["amenities"]) is expected
+
+
+@pytest.mark.parametrize("text", [
+    "Members get two hours of drop-in child care.",
+    "Getting fit won't be a walk in the park.",
+])
+def test_drop_in_false_positives(nlp, text):
+    assert "drop-in" not in analyze_text(text, nlp)["pass_types"]

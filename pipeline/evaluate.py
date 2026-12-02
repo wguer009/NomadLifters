@@ -1,43 +1,26 @@
 """NLP quality report (owner: nlp-evaluator). Compares site/data/gyms.json with data/eval/labels.json.
 
-Writes reports/evaluation.md and reports/evaluation.json.
+Writes reports/evaluation.json and the generated block of reports/evaluation.md. If evaluation.md
+already contains the markers <!-- AUTO:START --> / <!-- AUTO:END -->, only the text between them is
+replaced, so the hand-written analysis around it survives every build. Otherwise the whole file is
+written.
+
+Counting rules (see knowledge/nlp-evaluator/precision-recall-f1.md):
+- day-pass price: one value per gym; TP when |pred - gold| <= $1. A wrong price counts as FP *and* FN.
+  Gym with no gold and no prediction = true negative (not in P/R).
+- amenities: micro-summed set comparison over gyms (TP = predicted and gold, FP = extra, FN = missed).
+- day-pass mention: spaCy found a day-like pass type (day pass, drop-in, guest pass, free trial)
+  vs. the label `has_day_pass_mention`.
 """
 import json
-import sys
+import re
+from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-gyms = {g["id"]: g for g in json.loads((ROOT / "site/data/gyms.json").read_text())}
-labels = json.loads((ROOT / "data/eval/labels.json").read_text())
-if isinstance(labels, list):
-    labels = {x["id"]: x for x in labels}
+START, END = "<!-- AUTO:START -->", "<!-- AUTO:END -->"
+MENTION_TYPES = {"day pass", "drop-in", "guest pass", "free trial"}
 
-
-tp = fp = fn = tn = 0
-price_errors = []
-a_tp = a_fp = a_fn = 0
-amen_errors = []
-for gid, lab in labels.items():
-    g = gyms.get(gid)
-    if not g:
-        continue
-    pred = (g["spacy"]["day_pass"] or {}).get("price")
-    gold = lab.get("day_pass_price")
-    if pred is not None and gold is not None and abs(pred - gold) <= 1:
-        tp += 1
-    else:
-        if pred is not None:
-            fp += 1
-        if gold is not None:
-            fn += 1
-        if pred is None and gold is None:
-            tn += 1
-        else:
-            price_errors.append((g["name"], gold, pred, (g["spacy"]["day_pass"] or {}).get("evidence", "")))
-    P, G = set(g["spacy"]["amenities"]), set(lab.get("amenities", []))
-    a_tp += len(P & G); a_fp += len(P - G); a_fn += len(G - P)
-    if P != G:
-        amen_errors.append((g["name"], sorted(G - P), sorted(P - G)))
 
 def prf(tp, fp, fn):
     p = tp / (tp + fp) if tp + fp else 0.0
@@ -45,21 +28,119 @@ def prf(tp, fp, fn):
     f = 2 * p * r / (p + r) if p + r else 0.0
     return round(p, 3), round(r, 3), round(f, 3)
 
-n = sum(1 for k in labels if k in gyms)
-pp, pr, pf = prf(tp, fp, fn)
-ap, ar, af = prf(a_tp, a_fp, a_fn)
-res = {"n_labeled": n, "day_pass_price": {"precision": pp, "recall": pr, "f1": pf, "tp": tp, "fp": fp, "fn": fn, "both_none": tn},
-       "amenities_micro": {"precision": ap, "recall": ar, "f1": af}}
-(ROOT / "reports").mkdir(exist_ok=True)
-(ROOT / "reports/evaluation.json").write_text(json.dumps(res, indent=1))
-lines = [f"# NLP evaluation (spaCy extraction vs. {n} hand-labeled gyms)", "",
-         "| Task | Precision | Recall | F1 |", "|---|---|---|---|",
-         f"| Day-pass price (within $1) | {pp} | {pr} | {pf} |",
-         f"| Amenities (micro) | {ap} | {ar} | {af} |", "",
-         f"Day-pass: {tp} correct, {fp} wrong/extra, {fn} missed, {tn} correctly 'not listed'.", "",
-         "## Price errors (gold vs. predicted)", ""]
-lines += [f"- **{nm}**: gold {gold}, predicted {pred}. Evidence: “{ev[:140]}”" for nm, gold, pred, ev in price_errors[:12]] or ["- none"]
-lines += ["", "## Amenity errors (missed / extra)", ""]
-lines += [f"- **{nm}**: missed {m or '—'}; extra {x or '—'}" for nm, m, x in amen_errors[:12]] or ["- none"]
-(ROOT / "reports/evaluation.md").write_text("\n".join(lines) + "\n")
-print("\n".join(lines[:8]))
+
+def evaluate(gyms, labels):
+    price = Counter()
+    price_errors, price_hits = [], []
+    amen = Counter()
+    amen_errors = []
+    per_amen = defaultdict(Counter)
+    per_city = defaultdict(Counter)
+    mention = Counter()
+    n = 0
+    for gid, lab in labels.items():
+        g = gyms.get(gid)
+        if not g:
+            continue
+        n += 1
+        sp = g["spacy"]
+        dp = sp["day_pass"] or {}
+        pred, gold = dp.get("price"), lab.get("day_pass_price")
+        city = g.get("city", "?")
+        per_city[city]["n"] += 1
+        if pred is not None and gold is not None and abs(pred - gold) <= 1:
+            price["tp"] += 1
+            per_city[city]["price_tp"] += 1
+            price_hits.append((g["name"], gold, dp.get("pass_type"), dp.get("evidence", "")))
+        else:
+            if pred is not None:
+                price["fp"] += 1
+                per_city[city]["price_fp"] += 1
+            if gold is not None:
+                price["fn"] += 1
+                per_city[city]["price_fn"] += 1
+            if pred is None and gold is None:
+                price["tn"] += 1
+            else:
+                price_errors.append((g["name"], gold, pred, dp.get("evidence", "")))
+
+        P, G = set(sp["amenities"]), set(lab.get("amenities", []))
+        amen["tp"] += len(P & G)
+        amen["fp"] += len(P - G)
+        amen["fn"] += len(G - P)
+        for a in P & G:
+            per_amen[a]["tp"] += 1
+        for a in P - G:
+            per_amen[a]["fp"] += 1
+        for a in G - P:
+            per_amen[a]["fn"] += 1
+        if P != G:
+            amen_errors.append((g["name"], sorted(G - P), sorted(P - G)))
+
+        if "has_day_pass_mention" in lab:
+            pm = bool(MENTION_TYPES & set(sp["pass_types"]))
+            gm = bool(lab["has_day_pass_mention"])
+            mention["tp" if pm and gm else "fp" if pm else "fn" if gm else "tn"] += 1
+    return dict(n=n, price=price, price_errors=price_errors, price_hits=price_hits, amen=amen,
+                amen_errors=amen_errors, per_amen=per_amen, per_city=per_city, mention=mention)
+
+
+def render(r):
+    pp, pr, pf = prf(r["price"]["tp"], r["price"]["fp"], r["price"]["fn"])
+    ap, ar, af = prf(r["amen"]["tp"], r["amen"]["fp"], r["amen"]["fn"])
+    mp, mr, mf = prf(r["mention"]["tp"], r["mention"]["fp"], r["mention"]["fn"])
+    pc, ac, mc = r["price"], r["amen"], r["mention"]
+    L = [f"### Current scores (generated by `pipeline/evaluate.py`, n = {r['n']} labeled gyms)", "",
+         "| Task | Precision | Recall | F1 | TP | FP | FN |", "|---|---|---|---|---|---|---|",
+         f"| Day-pass price (within $1) | {pp} | {pr} | {pf} | {pc['tp']} | {pc['fp']} | {pc['fn']} |",
+         f"| Day-pass mention (pass type found) | {mp} | {mr} | {mf} | {mc['tp']} | {mc['fp']} | {mc['fn']} |",
+         f"| Amenities (micro) | {ap} | {ar} | {af} | {ac['tp']} | {ac['fp']} | {ac['fn']} |", "",
+         f"Day-pass price: {pc['tp']} correct, {pc['fp']} wrong/extra, {pc['fn']} missed, "
+         f"{pc['tn']} correctly 'not listed'.", "",
+         "Per city (price TP / FP / FN):", ""]
+    for city, c in sorted(r["per_city"].items()):
+        L.append(f"- {city}: n={c['n']}, price {c['price_tp']} / {c['price_fp']} / {c['price_fn']}")
+    L += ["", "#### Price predictions that matched gold", ""]
+    L += [f"- **{nm}**: ${gold:g} ({pt}). Evidence: “{ev[:140]}”" for nm, gold, pt, ev in r["price_hits"]] or ["- none"]
+    L += ["", "#### Price errors (gold vs. predicted)", ""]
+    L += [f"- **{nm}**: gold {gold}, predicted {pred}. Evidence: “{ev[:140]}”"
+          for nm, gold, pred, ev in r["price_errors"]] or ["- none"]
+    L += ["", "#### Amenities with errors (TP / FP / FN)", "", "| Amenity | TP | FP | FN |", "|---|---|---|---|"]
+    for a, c in sorted(r["per_amen"].items(), key=lambda kv: (-(kv[1]["fp"] + kv[1]["fn"]), kv[0])):
+        if c["fp"] or c["fn"]:
+            L.append(f"| {a} | {c['tp']} | {c['fp']} | {c['fn']} |")
+    L += ["", "#### Amenity errors per gym (missed / extra)", ""]
+    L += [f"- **{nm}**: missed {m or '—'}; extra {x or '—'}" for nm, m, x in r["amen_errors"]] or ["- none"]
+    summary = {"n_labeled": r["n"],
+               "day_pass_price": {"precision": pp, "recall": pr, "f1": pf, "tp": pc["tp"], "fp": pc["fp"],
+                                  "fn": pc["fn"], "both_none": pc["tn"]},
+               "day_pass_mention": {"precision": mp, "recall": mr, "f1": mf,
+                                    **{k: mc[k] for k in ("tp", "fp", "fn", "tn")}},
+               "amenities_micro": {"precision": ap, "recall": ar, "f1": af,
+                                   **{k: ac[k] for k in ("tp", "fp", "fn")}}}
+    return "\n".join(L), summary
+
+
+def main():
+    gyms = {g["id"]: g for g in json.loads((ROOT / "site/data/gyms.json").read_text())}
+    labels = json.loads((ROOT / "data/eval/labels.json").read_text())
+    if isinstance(labels, list):
+        labels = {x["id"]: x for x in labels}
+    block, summary = render(evaluate(gyms, labels))
+
+    out = ROOT / "reports"
+    out.mkdir(exist_ok=True)
+    (out / "evaluation.json").write_text(json.dumps(summary, indent=1))
+    md = out / "evaluation.md"
+    old = md.read_text() if md.exists() else ""
+    auto = f"{START}\n{block}\n{END}"
+    if START in old and END in old:
+        new = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda _: auto, old, flags=re.S)
+    else:
+        new = f"# NLP evaluation (spaCy extraction vs. {summary['n_labeled']} hand-labeled gyms)\n\n{auto}\n"
+    md.write_text(new)
+    print(block.split("\n\n#### ")[0])
+
+
+if __name__ == "__main__":
+    main()
