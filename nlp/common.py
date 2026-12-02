@@ -92,3 +92,14 @@ DOMAIN_STOPWORDS = {
     "locations", "find", "near", "get", "us", "one", "also", "may", "today", "new", "please", "view", "info",
     "submit", "per", "dollars", "mon", "tue", "wed", "thu", "fri", "sat", "sun", "am", "pm", "st", "ave", "blvd", "rd", "suite",
 }
+
+# Generic gym/sales words and street words that flood city-level counts (orchestrator, after first deploy).
+DOMAIN_STOPWORDS |= {
+    "pass", "passes", "membership", "memberships", "member", "members", 
+    "road", "street", "drive", "avenue", "highway", "week", "month", "year",
+    "price", "prices", "offer", "offers", "start", "started", "now", "visit", "workout", "workouts",
+    "crunch", "planet", "anytime", "equinox", "orangetheory", "youfit", "amped", "lifetime", "life", "time",
+    "schedule", "book", "online", "trial", "plan", "plans", "per", "every", "more", "best",
+    "north", "south", "east", "west", "usd", "first", "available", "bring", "launching", "soon",
+    "perk", "redeem", "availability", "confirmation", "code", "apple",
+}
