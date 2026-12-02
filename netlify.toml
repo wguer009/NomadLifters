@@ -1,0 +1,16 @@
+# Owner: netlify-engineer. Static site: Python runs only in this build step.
+[build]
+  # NLTK + spaCy over the committed gym snapshot -> site/data/*.json (+ NLTK data for the browser)
+  command = "python pipeline/build.py"
+  publish = "site"
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
+  # Vendored NLTK data (committed): the build never calls nltk.download().
+  NLTK_DATA = "/opt/build/repo/nltk_data"
+  PIP_DISABLE_PIP_VERSION_CHECK = "1"
+
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=300, must-revalidate"
